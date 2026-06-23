@@ -64,3 +64,5 @@ agent：agents/
 
 9.通过metabot访问的会发，在agents文件下下都有对应的agent人设，记得读取
 
+10.本地语音转录默认走 whisper-cpp + large-v3-turbo（`C:\Users\16008\whisper-cpp\models\ggml-large-v3-turbo.bin`），helper 在 `skills/whisper-transcribe/transcribe.sh`。**不要下载 openai-whisper / faster-whisper 的 base/small/medium** —— 用户已下好完整模型，禁止重复下载浪费时间和带宽。
+

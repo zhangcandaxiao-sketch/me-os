@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "prompt": "夸克一条龙跑一下这两个：https://pan.quark.cn/s/abc123 https://pan.quark.cn/s/def456",
+    "expected_trigger": true,
+    "note": "显式关键词「一条龙」+ 多条链接，应触发 quark-yitiaolong"
+  },
+  {
+    "id": 2,
+    "prompt": "把这几个链接存到我网盘再发我新链接 https://pan.quark.cn/s/xxx https://pan.quark.cn/s/yyy",
+    "expected_trigger": true,
+    "note": "含「存了再发新链接」意图 + 多条链接，应触发本 skill"
+  },
+  {
+    "id": 3,
+    "prompt": "帮我转存到夸克网盘 https://pan.quark.cn/s/abc",
+    "expected_trigger": false,
+    "note": "纯转存场景，应走 quark-baocun 而非本 skill（避免抢活）"
+  }
+]
