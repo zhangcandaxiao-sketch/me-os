@@ -1,0 +1,124 @@
+{
+  "decisions": [
+    {
+      "candidate_id": "clippings-path",
+      "action": "supersede",
+      "existing_id": "clippings-path",
+      "new_version": 2,
+      "headline": "飞书图片直接原文保存到指定 Clippings 目录",
+      "content": "飞书图片直接以原文方式保存到 E:\\Desktop\\大灿的知识库\\Clippings 目录，而非中间路径 kb/clippings。用户明确要求 FDE 案例保留原文风格，反对总结式改写；保存后由 path-sync 规则同步到记忆/索引三处路径。",
+      "change_reason": "路径纠正：kb/clippings → E:\\Desktop\\大灿的知识库\\Clippings，并固化原文保存偏好",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "path-sync",
+      "action": "ignore",
+      "existing_id": "path-sync",
+      "new_version": null,
+      "headline": "记忆/索引三处路径同步规则",
+      "content": "记忆/索引三处路径同步规则已与现有记录一致，本次仅按规则完成 clippings-path 的三处同步，无新规则变更。",
+      "change_reason": "新信息与现有同步规则一致，仅为规则执行确认",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "batch-fail-handling",
+      "action": "supersede",
+      "existing_id": "batch-fail-handling",
+      "new_version": 2,
+      "headline": "批处理失败时降级为前台可见模式",
+      "content": "批处理（尤其闲鱼/夸克抓转存链路）失败时按以下方案降级：1）切到前台窗口执行以避开无头模式风控；2）超时阈值延长；3）增加新提示词让模型在批失败时主动上报。新事实：当日闲鱼转存出现多次 TIMEOUT，疑似限流，需要按降级方案处理。",
+      "change_reason": "补充具体风控降级方案（前台窗口+超时延长+新提示）并关联 TIMEOUT 案例",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "xianyu-paqu-skill",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "闲鱼抓取技能升级含文案润色",
+      "content": "闲鱼抓取技能在本日完成升级：opencli 抓取链路增加文案润色环节，使商品描述更自然可读。该技能与 quark-baocun 配合使用，组成 xianyu-quark-bridge 完整链路。",
+      "change_reason": "新主题：现有列表中无 xianyu-paqu-skill 同名条目",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "quark-baocun",
+      "action": "supersede",
+      "existing_id": "quark-baocun",
+      "new_version": 4,
+      "headline": "夸克网盘批量转存与抓取",
+      "content": "夸克网盘转存能力升级至 v4，新增：1）批量转存流程支持；2）当日文件夹结构（按主题/日期组织）；3）已知形近字缺陷（需在转存时人工核对）。实际运行中闲鱼→夸克转存出现多次 TIMEOUT，疑似平台限流，需结合 batch-fail-handling 降级方案处理。",
+      "change_reason": "新增批量转存流程、当日文件夹结构、形近字缺陷以及 TIMEOUT 限流事实",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "xianyu-quark-bridge",
+      "action": "mark-pending-verify",
+      "existing_id": "xianyu-quark-bridge",
+      "new_version": null,
+      "headline": "opencli 闲鱼抓取与夸克 Bridge 转存链路",
+      "content": "opencli 闲鱼抓取 → 夸克 Bridge 转存链路：当日抓取有成功案例，也出现多次 TIMEOUT（疑似限流），风控排查状态进行中。需进一步验证：1）限流阈值与重试间隔；2）前台窗口降级是否生效；3）文案润色环节是否影响抓取稳定性。",
+      "change_reason": "新增抓取成功/超时案例与风控排查状态，但限流原因未最终确认",
+      "confidence": "medium"
+    },
+    {
+      "candidate_id": "night-dreaming-pipeline",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "每晚记忆总结 5 步结构化流水线",
+      "content": "每晚执行的结构化记忆总结流水线（5 步）：1）清洗 → 2）冲突检测 → 3）主题分类 → 4）整合写入 → 5）验证一致性。该流程与每日会话的 daily-summary-7steps（7 步）不同，night-dreaming-pipeline 聚焦夜间批量处理，daily-summary-7steps 聚焦单日摘要与早报推送。",
+      "change_reason": "新主题：现有列表中无 night-dreaming-pipeline 同名条目；与 daily-summary-7steps 是不同节奏的流程",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "daily-summary-7steps",
+      "action": "ignore",
+      "existing_id": "daily-summary-7steps",
+      "new_version": null,
+      "headline": "每日记忆 7 步流程与会话摘要早报",
+      "content": "每日记忆 7 步流程已通过实操验证：18 条摘要 + 早报多日推送均按原样执行，规则稳定无变更。",
+      "change_reason": "新信息是流程执行的确认，无新事实补充",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "nightly-compress-cron",
+      "action": "supersede",
+      "existing_id": "nightly-compress-cron",
+      "new_version": 2,
+      "headline": "00:00 定时执行 nightly-compress.js 已实际创建",
+      "content": "每天 00:00 执行 nightly-compress.js 的定时任务已从规划变为已实际创建状态：cron 任务已写入并获得任务 id cd758ee2，可视为已生效。后续观察点：1）首次执行是否成功；2）与 night-dreaming-pipeline 5 步流水线的衔接。",
+      "change_reason": "定时任务状态从规划/待创建 → 已实际创建并获得 id，重大事实变更",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "youtube-download",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "YouTube 视频下载能力盘点",
+      "content": "YouTube 视频下载能力盘点：当前可借助 aria2c 作为底层下载器，配合 yt-dlp 类工具完成视频抓取；如需进一步归档（如 jakadofsky-jet-engines 频道批量下载），可与现有 transfer-sh 分享能力配合。该条目用于记录 YouTube 下载相关的工具链与场景。",
+      "change_reason": "新主题：现有列表中无 youtube-download 同名条目",
+      "confidence": "medium"
+    },
+    {
+      "candidate_id": "english-teacher-role",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "英语学习老师 AI 编程英语课程",
+      "content": "新项目：让 Clawdia 扮演英语学习老师角色，专门辅导张业灿的 AI 编程英语课程（如阅读英文文档、撰写英文 issue、面试英语等）。教学模式与具体教材待后续细化。",
+      "change_reason": "新主题：现有列表中无 english-teacher-role 同名条目",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "jakadofsky-jet-engines",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "Jakadofsky 喷气发动机 YouTube 频道归档",
+      "content": "项目：对 Jakadofsky 喷气发动机 YouTube 频道的视频进行批量归档/下载，配合 youtube-download 能力使用。归档结构与用途（学习/资料库）待后续补充。",
+      "change_reason": "新主题：现有列表中无 jakadofsky-jet-engines 同名条目",
+      "confidence": "medium"
+    }
+  ]
+}

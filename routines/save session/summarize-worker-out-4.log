@@ -1,0 +1,1484 @@
+[2026-06-06T05:59:43.064Z] 🚀 summarize-worker 启动
+[2026-06-06T05:59:43.065Z]   ME_OS_ROOT: E:\Desktop\me-os
+[2026-06-06T05:59:43.065Z]   DAILY_DIR:  E:\Desktop\me-os\memory\daily
+[2026-06-06T05:59:43.065Z]   QUEUE_DIR:  E:\Desktop\me-os\routines\save session\queue
+[2026-06-06T05:59:43.065Z]   模型:       MiniMax-M3-highspeed
+[2026-06-06T05:59:43.065Z]   端点:       https://api.minimaxi.com/anthropic
+[2026-06-06T05:59:43.066Z] 👀 监听 queue/ 中...
+[2026-06-06T06:00:24.138Z] 队列: 1 个待处理
+[2026-06-06T06:00:24.152Z] ▶ 处理 session=74d2501d hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\74d2501d-096e-4aa6-af0c-b915ddfa4699.jsonl
+[2026-06-06T06:00:24.160Z]   提取 Q&A: 2 轮
+[2026-06-06T06:00:42.527Z]   ✅ LLM 摘要完成（603 字符）
+[2026-06-06T06:00:42.528Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T06:05:02.211Z] 队列: 1 个待处理
+[2026-06-06T06:05:02.226Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-06T06:05:02.241Z]   提取 Q&A: 25 轮
+[2026-06-06T06:05:20.883Z]   ✅ LLM 摘要完成（665 字符）
+[2026-06-06T06:05:20.884Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T06:12:50.564Z] 队列: 1 个待处理
+[2026-06-06T06:12:50.577Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-06T06:12:50.578Z]   提取 Q&A: 0 轮
+[2026-06-06T06:12:50.579Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T06:15:17.492Z] 队列: 1 个待处理
+[2026-06-06T06:15:17.507Z] ▶ 处理 session=74d2501d hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\74d2501d-096e-4aa6-af0c-b915ddfa4699.jsonl
+[2026-06-06T06:15:17.525Z]   提取 Q&A: 5 轮
+[2026-06-06T06:15:40.282Z]   ✅ LLM 摘要完成（641 字符）
+[2026-06-06T06:15:40.283Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T06:20:10.299Z] 队列: 1 个待处理
+[2026-06-06T06:20:10.310Z] ▶ 处理 session=815502eb hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-metabot\815502eb-8c49-4fcc-8386-760b977c6e20.jsonl
+[2026-06-06T06:20:10.315Z]   提取 Q&A: 5 轮
+[2026-06-06T06:20:30.365Z]   ✅ LLM 摘要完成（612 字符）
+[2026-06-06T06:20:30.367Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T06:22:59.146Z] 队列: 1 个待处理
+[2026-06-06T06:22:59.164Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-06T06:22:59.166Z]   提取 Q&A: 1 轮
+[2026-06-06T06:23:12.974Z]   ✅ LLM 摘要完成（405 字符）
+[2026-06-06T06:23:12.975Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T06:25:42.372Z] 队列: 1 个待处理
+[2026-06-06T06:25:42.384Z] ▶ 处理 session=815502eb hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-metabot\815502eb-8c49-4fcc-8386-760b977c6e20.jsonl
+[2026-06-06T06:25:42.388Z]   提取 Q&A: 6 轮
+[2026-06-06T06:25:57.933Z]   ✅ LLM 摘要完成（475 字符）
+[2026-06-06T06:25:57.935Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T06:26:24.709Z] 队列: 1 个待处理
+[2026-06-06T06:26:24.721Z] ▶ 处理 session=test-std hook=Stop transcript=C:/Users/16008/.claude/projects/E--Desktop-me-os/74d2501d-096e-4aa6-af0c-b915ddfa4699.jsonl
+[2026-06-06T06:26:24.733Z]   提取 Q&A: 6 轮
+[2026-06-06T06:26:41.766Z]   ✅ LLM 摘要完成（502 字符）
+[2026-06-06T06:26:41.767Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T07:11:20.677Z] 🚀 summarize-worker 启动
+[2026-06-06T07:11:20.681Z]   ME_OS_ROOT: E:\Desktop\me-os
+[2026-06-06T07:11:20.682Z]   DAILY_DIR:  E:\Desktop\me-os\memory\daily
+[2026-06-06T07:11:20.682Z]   QUEUE_DIR:  E:\Desktop\me-os\routines\save session\queue
+[2026-06-06T07:11:20.682Z]   模型:       MiniMax-M3-highspeed
+[2026-06-06T07:11:20.682Z]   端点:       https://api.minimaxi.com/anthropic
+[2026-06-06T07:11:20.682Z] 👀 监听 queue/ 中...
+[2026-06-06T07:14:44.815Z] 队列: 1 个待处理
+[2026-06-06T07:14:44.831Z] ▶ 处理 session=test-fix hook=Stop transcript=C:/Users/16008/.claude/projects/E--Desktop-me-os/74d2501d-096e-4aa6-af0c-b915ddfa4699.jsonl
+[2026-06-06T07:14:44.845Z]   提取 Q&A: 6 轮
+[2026-06-06T07:15:03.308Z]   ✅ LLM 摘要完成（541 字符）
+[2026-06-06T07:15:03.309Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T07:15:03.613Z] 队列: 1 个待处理
+[2026-06-06T07:15:03.626Z] ▶ 处理 session=422fd8cf hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\422fd8cf-83c7-4d64-9119-cfab032b965e.jsonl
+[2026-06-06T07:15:03.627Z]   提取 Q&A: 1 轮
+[2026-06-06T07:15:12.661Z]   ✅ LLM 摘要完成（254 字符）
+[2026-06-06T07:15:12.661Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T07:15:26.485Z] 队列: 1 个待处理
+[2026-06-06T07:15:26.495Z] ▶ 处理 session=test-fix hook=Stop transcript=C:/Users/16008/.claude/projects/E--Desktop-me-os/74d2501d-096e-4aa6-af0c-b915ddfa4699.jsonl
+[2026-06-06T07:15:26.505Z]   提取 Q&A: 6 轮
+[2026-06-06T07:15:46.616Z]   ✅ LLM 摘要完成（709 字符）
+[2026-06-06T07:15:46.617Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T07:15:57.518Z] 队列: 1 个待处理
+[2026-06-06T07:15:57.531Z] ▶ 处理 session=test-reg hook=Stop transcript=C:/Users/16008/.claude/projects/E--Desktop-me-os/74d2501d-096e-4aa6-af0c-b915ddfa4699.jsonl
+[2026-06-06T07:15:57.551Z]   提取 Q&A: 6 轮
+[2026-06-06T07:16:16.162Z]   ✅ LLM 摘要完成（613 字符）
+[2026-06-06T07:16:16.164Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T07:16:31.897Z] 队列: 1 个待处理
+[2026-06-06T07:16:31.909Z] ▶ 处理 session=ee233b76 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\ee233b76-8c47-4485-8b31-076a7b684901.jsonl
+[2026-06-06T07:16:31.913Z]   提取 Q&A: 1 轮
+[2026-06-06T07:16:42.228Z]   ✅ LLM 摘要完成（273 字符）
+[2026-06-06T07:16:42.228Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T07:23:03.552Z] 队列: 1 个待处理
+[2026-06-06T07:23:03.573Z] ▶ 处理 session=422fd8cf hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\422fd8cf-83c7-4d64-9119-cfab032b965e.jsonl
+[2026-06-06T07:23:03.576Z]   提取 Q&A: 2 轮
+[2026-06-06T07:23:12.932Z]   ✅ LLM 摘要完成（195 字符）
+[2026-06-06T07:23:12.933Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T07:39:45.765Z] 队列: 1 个待处理
+[2026-06-06T07:39:45.787Z] ▶ 处理 session=ee233b76 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\ee233b76-8c47-4485-8b31-076a7b684901.jsonl
+[2026-06-06T07:39:45.798Z]   提取 Q&A: 1 轮
+[2026-06-06T07:39:56.302Z]   ✅ LLM 摘要完成（315 字符）
+[2026-06-06T07:39:56.303Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T07:41:46.913Z] 队列: 1 个待处理
+[2026-06-06T07:41:46.924Z] ▶ 处理 session=ee233b76 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\ee233b76-8c47-4485-8b31-076a7b684901.jsonl
+[2026-06-06T07:41:46.933Z]   提取 Q&A: 2 轮
+[2026-06-06T07:42:03.559Z]   ✅ LLM 摘要完成（467 字符）
+[2026-06-06T07:42:03.560Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T07:42:47.925Z] 队列: 1 个待处理
+[2026-06-06T07:42:47.941Z] ▶ 处理 session=2f84a2a9 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\2f84a2a9-5363-4bb0-9f37-617ead0ff89c.jsonl
+[2026-06-06T07:42:47.942Z]   提取 Q&A: 1 轮
+[2026-06-06T07:42:58.487Z]   ✅ LLM 摘要完成（318 字符）
+[2026-06-06T07:42:58.488Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T08:02:27.367Z] 队列: 1 个待处理
+[2026-06-06T08:02:27.370Z] ▶ 处理 session=2f84a2a9 hook=Test transcript=C:/Users/16008/.claude/projects/E--Desktop-me-os/2f84a2a9-5363-4bb0-9f37-617ead0ff89c.jsonl
+[2026-06-06T08:02:27.372Z]   提取 Q&A: 1 轮
+[2026-06-06T08:02:37.181Z]   ✅ LLM 摘要完成（280 字符）
+[2026-06-06T08:02:37.182Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T08:03:09.968Z] 队列: 1 个待处理
+[2026-06-06T08:03:09.983Z] ▶ 处理 session=ee233b76 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\ee233b76-8c47-4485-8b31-076a7b684901.jsonl
+[2026-06-06T08:03:09.998Z]   提取 Q&A: 4 轮
+[2026-06-06T08:03:21.362Z]   ✅ LLM 摘要完成（626 字符）
+[2026-06-06T08:03:21.363Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T08:20:44.393Z] 队列: 1 个待处理
+[2026-06-06T08:20:44.418Z] ▶ 处理 session=b3d4e5f6 hook=Stop transcript=C:/Users/16008/.claude/projects/E--Desktop-me-os/test-fresh-b3d4e5f6.jsonl
+[2026-06-06T08:20:44.423Z]   提取 Q&A: 1 轮
+[2026-06-06T08:20:56.573Z]   ✅ LLM 摘要完成（246 字符）
+[2026-06-06T08:20:56.575Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T08:21:47.410Z] 🚀 summarize-worker 启动
+[2026-06-06T08:21:47.419Z]   ME_OS_ROOT: E:\Desktop\me-os
+[2026-06-06T08:21:47.420Z]   DAILY_DIR:  E:\Desktop\me-os\memory\daily
+[2026-06-06T08:21:47.420Z]   QUEUE_DIR:  E:\Desktop\me-os\routines\save session\queue
+[2026-06-06T08:21:47.420Z]   模型:       MiniMax-M3-highspeed
+[2026-06-06T08:21:47.420Z]   端点:       https://api.minimaxi.com/anthropic
+[2026-06-06T08:21:47.420Z] 👀 监听 queue/ 中...
+[2026-06-06T08:22:38.784Z] 队列: 1 个待处理
+[2026-06-06T08:22:38.797Z] ▶ 处理 session=b3d4e5f6 hook=Stop transcript=C:/Users/16008/.claude/projects/E--Desktop-me-os/test-fresh-b3d4e5f6.jsonl
+[2026-06-06T08:22:38.799Z]   提取 Q&A: 1 轮
+[2026-06-06T08:22:52.511Z]   ✅ LLM 摘要完成（287 字符）
+[2026-06-06T08:22:52.512Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T08:23:39.607Z] 队列: 1 个待处理
+[2026-06-06T08:23:39.620Z] ▶ 处理 session=ee233b76 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\ee233b76-8c47-4485-8b31-076a7b684901.jsonl
+[2026-06-06T08:23:39.643Z]   提取 Q&A: 5 轮
+[2026-06-06T08:23:59.723Z]   ✅ LLM 摘要完成（840 字符）
+[2026-06-06T08:23:59.724Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T08:25:05.128Z] 🚀 summarize-worker 启动
+[2026-06-06T08:25:05.129Z]   ME_OS_ROOT: E:\Desktop\me-os
+[2026-06-06T08:25:05.129Z]   DAILY_DIR:  E:\Desktop\me-os\memory\daily
+[2026-06-06T08:25:05.129Z]   QUEUE_DIR:  E:\Desktop\me-os\routines\save session\queue
+[2026-06-06T08:25:05.129Z]   模型:       MiniMax-M3-highspeed
+[2026-06-06T08:25:05.129Z]   端点:       https://api.minimaxi.com/anthropic
+[2026-06-06T08:25:05.130Z] 👀 监听 queue/ 中...
+[2026-06-06T08:25:57.895Z] 队列: 1 个待处理
+[2026-06-06T08:25:57.911Z] ▶ 处理 session=c4e5f6a7 hook=Stop transcript=C:/Users/16008/.claude/projects/E--Desktop-me-os/test-second-run-c4e5f6a7.jsonl
+[2026-06-06T08:25:57.912Z]   提取 Q&A: 1 轮
+[2026-06-06T08:26:10.366Z]   ✅ LLM 摘要完成（356 字符）
+[2026-06-06T08:26:10.367Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T08:26:46.146Z] 队列: 1 个待处理
+[2026-06-06T08:26:46.161Z] ▶ 处理 session=ee233b76 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\ee233b76-8c47-4485-8b31-076a7b684901.jsonl
+[2026-06-06T08:26:46.170Z]   提取 Q&A: 6 轮
+[2026-06-06T08:27:06.979Z]   ✅ LLM 摘要完成（823 字符）
+[2026-06-06T08:27:06.980Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T08:41:23.269Z] 队列: 1 个待处理
+[2026-06-06T08:41:23.280Z] ▶ 处理 session=2f84a2a9 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\2f84a2a9-5363-4bb0-9f37-617ead0ff89c.jsonl
+[2026-06-06T08:41:23.282Z]   提取 Q&A: 3 轮
+[2026-06-06T08:41:39.093Z]   ✅ LLM 摘要完成（500 字符）
+[2026-06-06T08:41:39.094Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T08:46:37.845Z] 队列: 1 个待处理
+[2026-06-06T08:46:37.858Z] ▶ 处理 session=ee233b76 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\ee233b76-8c47-4485-8b31-076a7b684901.jsonl
+[2026-06-06T08:46:37.870Z]   提取 Q&A: 7 轮
+[2026-06-06T08:46:58.988Z]   ✅ LLM 摘要完成（783 字符）
+[2026-06-06T08:46:58.989Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T09:32:57.847Z] 队列: 1 个待处理
+[2026-06-06T09:32:57.875Z] ▶ 处理 session=ee233b76 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\ee233b76-8c47-4485-8b31-076a7b684901.jsonl
+[2026-06-06T09:32:57.895Z]   提取 Q&A: 8 轮
+[2026-06-06T09:33:33.138Z]   ✅ LLM 摘要完成（748 字符）
+[2026-06-06T09:33:33.138Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T09:39:31.640Z] 队列: 1 个待处理
+[2026-06-06T09:39:31.653Z] ▶ 处理 session=58e8d756 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-project\58e8d756-bbe4-47c3-8ef9-ef6964498ac6.jsonl
+[2026-06-06T09:39:31.659Z]   提取 Q&A: 2 轮
+[2026-06-06T09:39:39.497Z]   ✅ LLM 摘要完成（217 字符）
+[2026-06-06T09:39:39.499Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T09:41:09.366Z] 队列: 1 个待处理
+[2026-06-06T09:41:09.383Z] ▶ 处理 session=2f84a2a9 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\2f84a2a9-5363-4bb0-9f37-617ead0ff89c.jsonl
+[2026-06-06T09:41:09.384Z]   提取 Q&A: 4 轮
+[2026-06-06T09:41:27.034Z]   ✅ LLM 摘要完成（676 字符）
+[2026-06-06T09:41:27.035Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T09:43:11.171Z] 队列: 1 个待处理
+[2026-06-06T09:43:11.192Z] ▶ 处理 session=58e8d756 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-project\58e8d756-bbe4-47c3-8ef9-ef6964498ac6.jsonl
+[2026-06-06T09:43:11.199Z]   提取 Q&A: 3 轮
+[2026-06-06T09:43:20.065Z]   ✅ LLM 摘要完成（251 字符）
+[2026-06-06T09:43:20.066Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T09:46:40.605Z] 队列: 1 个待处理
+[2026-06-06T09:46:40.618Z] ▶ 处理 session=2f84a2a9 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\2f84a2a9-5363-4bb0-9f37-617ead0ff89c.jsonl
+[2026-06-06T09:46:40.622Z]   提取 Q&A: 5 轮
+[2026-06-06T09:46:58.061Z]   ✅ LLM 摘要完成（794 字符）
+[2026-06-06T09:46:58.062Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T09:51:18.918Z] 队列: 1 个待处理
+[2026-06-06T09:51:18.928Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-06T09:51:18.935Z]   提取 Q&A: 4 轮
+[2026-06-06T09:51:40.932Z]   ✅ LLM 摘要完成（467 字符）
+[2026-06-06T09:51:40.933Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T09:57:56.116Z] 队列: 1 个待处理
+[2026-06-06T09:57:56.131Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-06T09:57:56.139Z]   提取 Q&A: 5 轮
+[2026-06-06T09:58:10.720Z]   ✅ LLM 摘要完成（527 字符）
+[2026-06-06T09:58:10.721Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T10:00:05.921Z] 队列: 1 个待处理
+[2026-06-06T10:00:05.931Z] ▶ 处理 session=2e80d16b hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-project\2e80d16b-1605-4da4-a341-01472be2b6f9.jsonl
+[2026-06-06T10:00:05.932Z]   提取 Q&A: 1 轮
+[2026-06-06T10:00:18.192Z]   ✅ LLM 摘要完成（346 字符）
+[2026-06-06T10:00:18.194Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T10:04:17.906Z] 队列: 1 个待处理
+[2026-06-06T10:04:17.917Z] ▶ 处理 session=2e80d16b hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-project\2e80d16b-1605-4da4-a341-01472be2b6f9.jsonl
+[2026-06-06T10:04:17.918Z]   提取 Q&A: 2 轮
+[2026-06-06T10:04:29.293Z]   ✅ LLM 摘要完成（453 字符）
+[2026-06-06T10:04:29.294Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T10:05:42.467Z] 队列: 1 个待处理
+[2026-06-06T10:05:42.484Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-06T10:05:42.490Z]   提取 Q&A: 6 轮
+[2026-06-06T10:06:02.494Z]   ✅ LLM 摘要完成（672 字符）
+[2026-06-06T10:06:02.496Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T10:09:03.387Z] 队列: 1 个待处理
+[2026-06-06T10:09:03.399Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-06T10:09:03.406Z]   提取 Q&A: 6 轮
+[2026-06-06T10:09:35.345Z]   ✅ LLM 摘要完成（661 字符）
+[2026-06-06T10:09:35.346Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T10:12:03.883Z] 队列: 1 个待处理
+[2026-06-06T10:12:03.893Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-06T10:12:03.902Z]   提取 Q&A: 6 轮
+[2026-06-06T10:12:18.447Z]   ✅ LLM 摘要完成（495 字符）
+[2026-06-06T10:12:18.449Z]   ✅ 已写入 2026-06-06.md
+[2026-06-06T10:58:07.661Z] 队列: 1 个待处理
+[2026-06-06T10:58:07.673Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-06T10:58:07.678Z]   提取 Q&A: 7 轮
+[2026-06-06T10:58:22.830Z]   ✅ LLM 摘要完成（685 字符）
+[2026-06-06T10:58:22.832Z]   ✅ 已写入 2026-06-06.md
+[2026-06-07T13:15:15.802Z] 队列: 1 个待处理
+[2026-06-07T13:15:15.840Z] ▶ 处理 session=2f916b78 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\2f916b78-852d-48cc-9590-687fd4b95807.jsonl
+[2026-06-07T13:15:15.866Z]   提取 Q&A: 2 轮
+[2026-06-07T13:15:30.022Z]   ✅ LLM 摘要完成（414 字符）
+[2026-06-07T13:15:30.024Z]   ✅ 已写入 2026-06-07.md
+[2026-06-07T13:20:12.151Z] 队列: 1 个待处理
+[2026-06-07T13:20:12.169Z] ▶ 处理 session=486d377f hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\486d377f-1297-4704-8137-19800c7c23f0.jsonl
+[2026-06-07T13:20:12.176Z]   提取 Q&A: 1 轮
+[2026-06-07T13:20:19.802Z]   ✅ LLM 摘要完成（379 字符）
+[2026-06-07T13:20:19.804Z]   ✅ 已写入 2026-06-07.md
+[2026-06-07T13:20:40.034Z] 队列: 1 个待处理
+[2026-06-07T13:20:40.050Z] ▶ 处理 session=2f916b78 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\2f916b78-852d-48cc-9590-687fd4b95807.jsonl
+[2026-06-07T13:20:40.071Z]   提取 Q&A: 2 轮
+[2026-06-07T13:20:57.630Z]   ✅ LLM 摘要完成（352 字符）
+[2026-06-07T13:20:57.630Z]   ✅ 已写入 2026-06-07.md
+[2026-06-07T13:24:27.500Z] 队列: 1 个待处理
+[2026-06-07T13:24:27.517Z] ▶ 处理 session=486d377f hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\486d377f-1297-4704-8137-19800c7c23f0.jsonl
+[2026-06-07T13:24:27.519Z]   提取 Q&A: 2 轮
+[2026-06-07T13:24:41.599Z]   ✅ LLM 摘要完成（595 字符）
+[2026-06-07T13:24:41.600Z]   ✅ 已写入 2026-06-07.md
+[2026-06-07T13:31:14.792Z] 队列: 1 个待处理
+[2026-06-07T13:31:14.815Z] ▶ 处理 session=486d377f hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\486d377f-1297-4704-8137-19800c7c23f0.jsonl
+[2026-06-07T13:31:14.831Z]   提取 Q&A: 3 轮
+[2026-06-07T13:31:36.907Z]   ✅ LLM 摘要完成（671 字符）
+[2026-06-07T13:31:36.909Z]   ✅ 已写入 2026-06-07.md
+[2026-06-07T13:34:30.218Z] 队列: 1 个待处理
+[2026-06-07T13:34:30.232Z] ▶ 处理 session=486d377f hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\486d377f-1297-4704-8137-19800c7c23f0.jsonl
+[2026-06-07T13:34:30.242Z]   提取 Q&A: 4 轮
+[2026-06-07T13:34:44.061Z]   ✅ LLM 摘要完成（647 字符）
+[2026-06-07T13:34:44.062Z]   ✅ 已写入 2026-06-07.md
+[2026-06-07T13:36:13.235Z] 队列: 1 个待处理
+[2026-06-07T13:36:13.253Z] ▶ 处理 session=486d377f hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\486d377f-1297-4704-8137-19800c7c23f0.jsonl
+[2026-06-07T13:36:13.259Z]   提取 Q&A: 7 轮
+[2026-06-07T13:36:30.303Z]   ✅ LLM 摘要完成（810 字符）
+[2026-06-07T13:36:30.304Z]   ✅ 已写入 2026-06-07.md
+[2026-06-07T13:45:39.371Z] 队列: 1 个待处理
+[2026-06-07T13:45:39.397Z] ▶ 处理 session=2f916b78 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\2f916b78-852d-48cc-9590-687fd4b95807.jsonl
+[2026-06-07T13:45:39.432Z]   提取 Q&A: 3 轮
+[2026-06-07T13:45:55.896Z]   ✅ LLM 摘要完成（570 字符）
+[2026-06-07T13:45:55.899Z]   ✅ 已写入 2026-06-07.md
+[2026-06-07T13:54:51.719Z] 队列: 1 个待处理
+[2026-06-07T13:54:51.735Z] ▶ 处理 session=486d377f hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\486d377f-1297-4704-8137-19800c7c23f0.jsonl
+[2026-06-07T13:54:51.745Z]   提取 Q&A: 7 轮
+[2026-06-07T13:55:12.203Z]   ✅ LLM 摘要完成（624 字符）
+[2026-06-07T13:55:12.205Z]   ✅ 已写入 2026-06-07.md
+[2026-06-07T13:58:14.299Z] 队列: 1 个待处理
+[2026-06-07T13:58:14.317Z] ▶ 处理 session=486d377f hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\486d377f-1297-4704-8137-19800c7c23f0.jsonl
+[2026-06-07T13:58:14.321Z]   提取 Q&A: 8 轮
+[2026-06-07T13:58:33.731Z]   ✅ LLM 摘要完成（806 字符）
+[2026-06-07T13:58:33.732Z]   ✅ 已写入 2026-06-07.md
+[2026-06-07T14:09:23.767Z] 队列: 1 个待处理
+[2026-06-07T14:09:23.786Z] ▶ 处理 session=486d377f hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\486d377f-1297-4704-8137-19800c7c23f0.jsonl
+[2026-06-07T14:09:23.793Z]   提取 Q&A: 9 轮
+[2026-06-07T14:09:43.172Z]   ✅ LLM 摘要完成（745 字符）
+[2026-06-07T14:09:43.174Z]   ✅ 已写入 2026-06-07.md
+[2026-06-07T14:12:19.824Z] 队列: 1 个待处理
+[2026-06-07T14:12:19.838Z] ▶ 处理 session=486d377f hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\486d377f-1297-4704-8137-19800c7c23f0.jsonl
+[2026-06-07T14:12:19.843Z]   提取 Q&A: 10 轮
+[2026-06-07T14:12:48.491Z]   ✅ LLM 摘要完成（714 字符）
+[2026-06-07T14:12:48.494Z]   ✅ 已写入 2026-06-07.md
+[2026-06-07T14:23:35.012Z] 队列: 1 个待处理
+[2026-06-07T14:23:35.030Z] ▶ 处理 session=486d377f hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\486d377f-1297-4704-8137-19800c7c23f0.jsonl
+[2026-06-07T14:23:35.044Z]   提取 Q&A: 11 轮
+[2026-06-07T14:23:54.415Z]   ✅ LLM 摘要完成（631 字符）
+[2026-06-07T14:23:54.419Z]   ✅ 已写入 2026-06-07.md
+[2026-06-07T14:27:35.438Z] 队列: 1 个待处理
+[2026-06-07T14:27:35.450Z] ▶ 处理 session=486d377f hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\486d377f-1297-4704-8137-19800c7c23f0.jsonl
+[2026-06-07T14:27:35.457Z]   提取 Q&A: 11 轮
+[2026-06-07T14:27:56.618Z]   ✅ LLM 摘要完成（785 字符）
+[2026-06-07T14:27:56.619Z]   ✅ 已写入 2026-06-07.md
+[2026-06-07T14:31:48.975Z] 队列: 1 个待处理
+[2026-06-07T14:31:48.988Z] ▶ 处理 session=486d377f hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\486d377f-1297-4704-8137-19800c7c23f0.jsonl
+[2026-06-07T14:31:48.997Z]   提取 Q&A: 12 轮
+[2026-06-07T14:32:08.583Z]   ✅ LLM 摘要完成（859 字符）
+[2026-06-07T14:32:08.585Z]   ✅ 已写入 2026-06-07.md
+[2026-06-07T14:36:17.476Z] 队列: 1 个待处理
+[2026-06-07T14:36:17.493Z] ▶ 处理 session=486d377f hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\486d377f-1297-4704-8137-19800c7c23f0.jsonl
+[2026-06-07T14:36:17.512Z]   提取 Q&A: 13 轮
+[2026-06-07T14:36:40.489Z]   ✅ LLM 摘要完成（799 字符）
+[2026-06-07T14:36:40.491Z]   ✅ 已写入 2026-06-07.md
+[2026-06-07T15:04:33.785Z] 队列: 1 个待处理
+[2026-06-07T15:04:33.817Z] ▶ 处理 session=486d377f hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\486d377f-1297-4704-8137-19800c7c23f0.jsonl
+[2026-06-07T15:04:33.842Z]   提取 Q&A: 14 轮
+[2026-06-07T15:05:14.454Z]   ✅ LLM 摘要完成（965 字符）
+[2026-06-07T15:05:14.456Z]   ✅ 已写入 2026-06-07.md
+[2026-06-07T15:11:23.716Z] 队列: 1 个待处理
+[2026-06-07T15:11:23.738Z] ▶ 处理 session=486d377f hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\486d377f-1297-4704-8137-19800c7c23f0.jsonl
+[2026-06-07T15:11:23.757Z]   提取 Q&A: 15 轮
+[2026-06-07T15:11:43.387Z]   ✅ LLM 摘要完成（894 字符）
+[2026-06-07T15:11:43.388Z]   ✅ 已写入 2026-06-07.md
+[2026-06-07T15:32:46.315Z] 队列: 1 个待处理
+[2026-06-07T15:32:46.342Z] ▶ 处理 session=486d377f hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\486d377f-1297-4704-8137-19800c7c23f0.jsonl
+[2026-06-07T15:32:46.374Z]   提取 Q&A: 16 轮
+[2026-06-07T15:33:12.583Z]   ✅ LLM 摘要完成（1065 字符）
+[2026-06-07T15:33:12.584Z]   ✅ 已写入 2026-06-07.md
+[2026-06-07T16:59:14.405Z] 队列: 1 个待处理
+[2026-06-07T16:59:14.453Z] ▶ 处理 session=46706194 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\46706194-14c5-424f-8511-b289e8e97fad.jsonl
+[2026-06-07T16:59:14.462Z]   提取 Q&A: 1 轮
+[2026-06-07T16:59:21.024Z]   ✅ LLM 摘要完成（365 字符）
+[2026-06-07T16:59:21.026Z]   ✅ 已写入 2026-06-08.md
+[2026-06-08T00:01:34.308Z] 队列: 1 个待处理
+[2026-06-08T00:01:34.329Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-08T00:01:34.345Z]   提取 Q&A: 26 轮
+[2026-06-08T00:01:48.512Z]   ✅ LLM 摘要完成（832 字符）
+[2026-06-08T00:01:48.522Z]   ✅ 已写入 2026-06-08.md
+[2026-06-08T02:32:40.342Z] 队列: 1 个待处理
+[2026-06-08T02:32:40.430Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-08T02:32:40.440Z]   提取 Q&A: 9 轮
+[2026-06-08T02:32:52.562Z]   ✅ LLM 摘要完成（686 字符）
+[2026-06-08T02:32:52.573Z]   ✅ 已写入 2026-06-08.md
+[2026-06-08T02:56:24.356Z] 队列: 1 个待处理
+[2026-06-08T02:56:24.379Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-08T02:56:24.390Z]   提取 Q&A: 10 轮
+[2026-06-08T02:56:47.983Z]   ✅ LLM 摘要完成（749 字符）
+[2026-06-08T02:56:47.985Z]   ✅ 已写入 2026-06-08.md
+[2026-06-08T07:36:20.024Z] 队列: 1 个待处理
+[2026-06-08T07:36:20.039Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-08T07:36:20.050Z]   提取 Q&A: 11 轮
+[2026-06-08T07:36:38.988Z]   ✅ LLM 摘要完成（698 字符）
+[2026-06-08T07:36:38.990Z]   ✅ 已写入 2026-06-08.md
+[2026-06-08T07:52:49.952Z] 队列: 1 个待处理
+[2026-06-08T07:52:49.968Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-08T07:52:49.985Z]   提取 Q&A: 13 轮
+[2026-06-08T07:53:14.226Z]   ✅ LLM 摘要完成（931 字符）
+[2026-06-08T07:53:14.227Z]   ✅ 已写入 2026-06-08.md
+[2026-06-08T09:04:03.109Z] 队列: 1 个待处理
+[2026-06-08T09:04:03.134Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-08T09:04:03.145Z]   提取 Q&A: 14 轮
+[2026-06-08T09:04:25.916Z]   ✅ LLM 摘要完成（732 字符）
+[2026-06-08T09:04:25.918Z]   ✅ 已写入 2026-06-08.md
+[2026-06-08T12:45:41.969Z] 队列: 1 个待处理
+[2026-06-08T12:45:42.012Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-08T12:45:42.042Z]   提取 Q&A: 15 轮
+[2026-06-08T12:45:55.555Z]   ✅ LLM 摘要完成（991 字符）
+[2026-06-08T12:45:55.565Z]   ✅ 已写入 2026-06-08.md
+[2026-06-08T12:57:40.832Z] 队列: 1 个待处理
+[2026-06-08T12:57:40.857Z] ▶ 处理 session=961dd26a hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\961dd26a-1950-429a-b2fc-cc18bf92bd14.jsonl
+[2026-06-08T12:57:40.874Z]   提取 Q&A: 2 轮
+[2026-06-08T12:57:45.730Z]   ✅ LLM 摘要完成（337 字符）
+[2026-06-08T12:57:45.734Z]   ✅ 已写入 2026-06-08.md
+[2026-06-08T13:04:55.476Z] 队列: 1 个待处理
+[2026-06-08T13:04:55.494Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-08T13:04:55.511Z]   提取 Q&A: 16 轮
+[2026-06-08T13:05:07.474Z]   ✅ LLM 摘要完成（734 字符）
+[2026-06-08T13:05:07.478Z]   ✅ 已写入 2026-06-08.md
+[2026-06-08T13:09:47.820Z] 队列: 1 个待处理
+[2026-06-08T13:09:47.842Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-08T13:09:47.859Z]   提取 Q&A: 17 轮
+[2026-06-08T13:10:00.008Z]   ✅ LLM 摘要完成（605 字符）
+[2026-06-08T13:10:00.009Z]   ✅ 已写入 2026-06-08.md
+[2026-06-08T13:20:14.107Z] 队列: 1 个待处理
+[2026-06-08T13:20:14.124Z] ▶ 处理 session=8e812116 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\8e812116-4966-492f-98cd-bdc53ae62c74.jsonl
+[2026-06-08T13:20:14.127Z]   提取 Q&A: 0 轮
+[2026-06-08T13:20:14.128Z]   ✅ 已写入 2026-06-08.md
+[2026-06-08T13:22:11.187Z] 队列: 1 个待处理
+[2026-06-08T13:22:11.201Z] ▶ 处理 session=8e812116 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\8e812116-4966-492f-98cd-bdc53ae62c74.jsonl
+[2026-06-08T13:22:11.203Z]   提取 Q&A: 1 轮
+[2026-06-08T13:22:20.737Z]   ✅ LLM 摘要完成（457 字符）
+[2026-06-08T13:22:20.739Z]   ✅ 已写入 2026-06-08.md
+[2026-06-08T16:00:23.625Z] 队列: 1 个待处理
+[2026-06-08T16:00:23.669Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-08T16:00:23.716Z]   提取 Q&A: 26 轮
+[2026-06-08T16:00:34.685Z]   ✅ LLM 摘要完成（772 字符）
+[2026-06-08T16:00:34.688Z]   ✅ 已写入 2026-06-09.md
+[2026-06-09T00:00:57.102Z] 队列: 1 个待处理
+[2026-06-09T00:00:57.147Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-09T00:00:57.190Z]   提取 Q&A: 27 轮
+[2026-06-09T00:01:05.891Z]   ✅ LLM 摘要完成（683 字符）
+[2026-06-09T00:01:05.906Z]   ✅ 已写入 2026-06-09.md
+[2026-06-09T13:48:04.658Z] 队列: 1 个待处理
+[2026-06-09T13:48:04.706Z] ▶ 处理 session=8e812116 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\8e812116-4966-492f-98cd-bdc53ae62c74.jsonl
+[2026-06-09T13:48:04.719Z]   提取 Q&A: 2 轮
+[2026-06-09T13:48:11.889Z]   ✅ LLM 摘要完成（533 字符）
+[2026-06-09T13:48:11.905Z]   ✅ 已写入 2026-06-09.md
+[2026-06-09T16:00:25.572Z] 队列: 1 个待处理
+[2026-06-09T16:00:25.610Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-09T16:00:25.652Z]   提取 Q&A: 27 轮
+[2026-06-09T16:00:52.239Z]   ✅ LLM 摘要完成（782 字符）
+[2026-06-09T16:00:52.259Z]   ✅ 已写入 2026-06-10.md
+[2026-06-10T00:00:54.203Z] 队列: 1 个待处理
+[2026-06-10T00:00:54.254Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-10T00:00:54.340Z]   提取 Q&A: 28 轮
+[2026-06-10T00:01:34.458Z]   ✅ LLM 摘要完成（717 字符）
+[2026-06-10T00:01:34.468Z]   ✅ 已写入 2026-06-10.md
+[2026-06-10T08:00:01.639Z] 队列: 1 个待处理
+[2026-06-10T08:00:01.667Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-10T08:00:01.697Z]   提取 Q&A: 18 轮
+[2026-06-10T08:00:13.973Z]   ✅ LLM 摘要完成（810 字符）
+[2026-06-10T08:00:13.982Z]   ✅ 已写入 2026-06-10.md
+[2026-06-10T15:27:04.603Z] 队列: 1 个待处理
+[2026-06-10T15:27:04.647Z] ▶ 处理 session=c26d9523 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\c26d9523-5f5c-4d9d-ba1c-5eb9fd8ff99d.jsonl
+[2026-06-10T15:27:04.652Z]   提取 Q&A: 0 轮
+[2026-06-10T15:27:04.655Z]   ✅ 已写入 2026-06-10.md
+[2026-06-10T15:27:15.451Z] 队列: 1 个待处理
+[2026-06-10T15:27:15.461Z] ▶ 处理 session=c26d9523 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\c26d9523-5f5c-4d9d-ba1c-5eb9fd8ff99d.jsonl
+[2026-06-10T15:27:15.462Z]   提取 Q&A: 1 轮
+[2026-06-10T15:27:17.642Z]   ✅ LLM 摘要完成（174 字符）
+[2026-06-10T15:27:17.643Z]   ✅ 已写入 2026-06-10.md
+[2026-06-10T16:00:26.213Z] 队列: 1 个待处理
+[2026-06-10T16:00:26.239Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-10T16:00:26.268Z]   提取 Q&A: 28 轮
+[2026-06-10T16:00:36.697Z]   ✅ LLM 摘要完成（731 字符）
+[2026-06-10T16:00:36.698Z]   ✅ 已写入 2026-06-11.md
+[2026-06-10T16:20:38.776Z] 队列: 1 个待处理
+[2026-06-10T16:20:38.803Z] ▶ 处理 session=912fb5dc hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\912fb5dc-6c98-425d-a79d-6cb1645b9112.jsonl
+[2026-06-10T16:20:38.831Z]   提取 Q&A: 1 轮
+[2026-06-10T16:20:44.466Z]   ✅ LLM 摘要完成（456 字符）
+[2026-06-10T16:20:44.469Z]   ✅ 已写入 2026-06-11.md
+[2026-06-10T16:30:33.064Z] 队列: 1 个待处理
+[2026-06-10T16:30:33.088Z] ▶ 处理 session=912fb5dc hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\912fb5dc-6c98-425d-a79d-6cb1645b9112.jsonl
+[2026-06-10T16:30:33.119Z]   提取 Q&A: 2 轮
+[2026-06-10T16:30:37.154Z]   ✅ LLM 摘要完成（660 字符）
+[2026-06-10T16:30:37.157Z]   ✅ 已写入 2026-06-11.md
+[2026-06-10T17:07:37.751Z] 队列: 1 个待处理
+[2026-06-10T17:07:37.776Z] ▶ 处理 session=912fb5dc hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\912fb5dc-6c98-425d-a79d-6cb1645b9112.jsonl
+[2026-06-10T17:07:37.821Z]   提取 Q&A: 4 轮
+[2026-06-10T17:07:45.594Z]   ✅ LLM 摘要完成（780 字符）
+[2026-06-10T17:07:45.596Z]   ✅ 已写入 2026-06-11.md
+[2026-06-10T17:29:27.820Z] 队列: 1 个待处理
+[2026-06-10T17:29:27.862Z] ▶ 处理 session=eb381404 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\eb381404-353c-409e-89ed-1f38eaefd101.jsonl
+[2026-06-10T17:29:27.872Z]   提取 Q&A: 1 轮
+[2026-06-10T17:29:30.565Z]   ✅ LLM 摘要完成（444 字符）
+[2026-06-10T17:29:30.574Z]   ✅ 已写入 2026-06-11.md
+[2026-06-10T17:31:17.651Z] 队列: 1 个待处理
+[2026-06-10T17:31:17.670Z] ▶ 处理 session=eb381404 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\eb381404-353c-409e-89ed-1f38eaefd101.jsonl
+[2026-06-10T17:31:17.686Z]   提取 Q&A: 2 轮
+[2026-06-10T17:31:23.252Z]   ✅ LLM 摘要完成（619 字符）
+[2026-06-10T17:31:23.253Z]   ✅ 已写入 2026-06-11.md
+[2026-06-10T17:40:12.442Z] 队列: 1 个待处理
+[2026-06-10T17:40:12.469Z] ▶ 处理 session=eb381404 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\eb381404-353c-409e-89ed-1f38eaefd101.jsonl
+[2026-06-10T17:40:12.475Z]   提取 Q&A: 3 轮
+[2026-06-10T17:40:46.071Z]   ✅ LLM 摘要完成（628 字符）
+[2026-06-10T17:40:46.073Z]   ✅ 已写入 2026-06-11.md
+[2026-06-10T17:49:24.505Z] 队列: 1 个待处理
+[2026-06-10T17:49:24.533Z] ▶ 处理 session=eb381404 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\eb381404-353c-409e-89ed-1f38eaefd101.jsonl
+[2026-06-10T17:49:24.541Z]   提取 Q&A: 4 轮
+[2026-06-10T17:49:32.149Z]   ✅ LLM 摘要完成（621 字符）
+[2026-06-10T17:49:32.155Z]   ✅ 已写入 2026-06-11.md
+[2026-06-10T17:56:59.375Z] 队列: 1 个待处理
+[2026-06-10T17:56:59.422Z] ▶ 处理 session=eb381404 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\eb381404-353c-409e-89ed-1f38eaefd101.jsonl
+[2026-06-10T17:56:59.442Z]   提取 Q&A: 5 轮
+[2026-06-10T17:57:10.007Z]   ✅ LLM 摘要完成（672 字符）
+[2026-06-10T17:57:10.011Z]   ✅ 已写入 2026-06-11.md
+[2026-06-11T00:00:46.733Z] 队列: 1 个待处理
+[2026-06-11T00:00:46.770Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-11T00:00:46.830Z]   提取 Q&A: 29 轮
+[2026-06-11T00:00:54.208Z]   ✅ LLM 摘要完成（731 字符）
+[2026-06-11T00:00:54.217Z]   ✅ 已写入 2026-06-11.md
+[2026-06-11T01:27:05.820Z] 队列: 1 个待处理
+[2026-06-11T01:27:05.856Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-11T01:27:05.880Z]   提取 Q&A: 19 轮
+[2026-06-11T01:27:16.991Z]   ✅ LLM 摘要完成（662 字符）
+[2026-06-11T01:27:16.995Z]   ✅ 已写入 2026-06-11.md
+[2026-06-11T01:36:47.905Z] 队列: 1 个待处理
+[2026-06-11T01:36:47.922Z] ▶ 处理 session=c26d9523 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\c26d9523-5f5c-4d9d-ba1c-5eb9fd8ff99d.jsonl
+[2026-06-11T01:36:47.924Z]   提取 Q&A: 2 轮
+[2026-06-11T01:38:17.970Z]   ✅ 已写入 2026-06-11.md (fallback)
+[2026-06-11T01:40:59.225Z] 队列: 1 个待处理
+[2026-06-11T01:40:59.234Z] ▶ 处理 session=c26d9523 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\c26d9523-5f5c-4d9d-ba1c-5eb9fd8ff99d.jsonl
+[2026-06-11T01:40:59.235Z]   提取 Q&A: 3 轮
+[2026-06-11T01:41:04.667Z]   ✅ LLM 摘要完成（327 字符）
+[2026-06-11T01:41:04.668Z]   ✅ 已写入 2026-06-11.md
+[2026-06-11T01:41:47.589Z] 队列: 1 个待处理
+[2026-06-11T01:41:47.601Z] ▶ 处理 session=c26d9523 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\c26d9523-5f5c-4d9d-ba1c-5eb9fd8ff99d.jsonl
+[2026-06-11T01:41:47.602Z]   提取 Q&A: 4 轮
+[2026-06-11T01:41:52.195Z]   ✅ LLM 摘要完成（251 字符）
+[2026-06-11T01:41:52.196Z]   ✅ 已写入 2026-06-11.md
+[2026-06-11T01:46:48.759Z] 队列: 1 个待处理
+[2026-06-11T01:46:48.772Z] ▶ 处理 session=c26d9523 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\c26d9523-5f5c-4d9d-ba1c-5eb9fd8ff99d.jsonl
+[2026-06-11T01:46:48.772Z]   提取 Q&A: 5 轮
+[2026-06-11T01:46:56.121Z]   ✅ LLM 摘要完成（415 字符）
+[2026-06-11T01:46:56.122Z]   ✅ 已写入 2026-06-11.md
+[2026-06-11T01:56:17.511Z] 队列: 1 个待处理
+[2026-06-11T01:56:17.531Z] ▶ 处理 session=c26d9523 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\c26d9523-5f5c-4d9d-ba1c-5eb9fd8ff99d.jsonl
+[2026-06-11T01:56:17.533Z]   提取 Q&A: 6 轮
+[2026-06-11T01:56:25.480Z]   ✅ LLM 摘要完成（518 字符）
+[2026-06-11T01:56:25.501Z]   ✅ 已写入 2026-06-11.md
+[2026-06-11T02:07:34.578Z] 队列: 1 个待处理
+[2026-06-11T02:07:34.609Z] ▶ 处理 session=c26d9523 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\c26d9523-5f5c-4d9d-ba1c-5eb9fd8ff99d.jsonl
+[2026-06-11T02:07:34.611Z]   提取 Q&A: 7 轮
+[2026-06-11T02:07:41.473Z]   ✅ LLM 摘要完成（493 字符）
+[2026-06-11T02:07:41.474Z]   ✅ 已写入 2026-06-11.md
+[2026-06-11T02:22:01.686Z] 队列: 1 个待处理
+[2026-06-11T02:22:01.715Z] ▶ 处理 session=c26d9523 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\c26d9523-5f5c-4d9d-ba1c-5eb9fd8ff99d.jsonl
+[2026-06-11T02:22:01.720Z]   提取 Q&A: 8 轮
+[2026-06-11T02:22:11.632Z]   ✅ LLM 摘要完成（587 字符）
+[2026-06-11T02:22:11.650Z]   ✅ 已写入 2026-06-11.md
+[2026-06-11T02:22:49.518Z] 队列: 1 个待处理
+[2026-06-11T02:22:49.530Z] ▶ 处理 session=c26d9523 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\c26d9523-5f5c-4d9d-ba1c-5eb9fd8ff99d.jsonl
+[2026-06-11T02:22:49.531Z]   提取 Q&A: 9 轮
+[2026-06-11T02:22:58.199Z]   ✅ LLM 摘要完成（704 字符）
+[2026-06-11T02:22:58.200Z]   ✅ 已写入 2026-06-11.md
+[2026-06-11T02:24:17.047Z] 队列: 1 个待处理
+[2026-06-11T02:24:17.069Z] ▶ 处理 session=c26d9523 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\c26d9523-5f5c-4d9d-ba1c-5eb9fd8ff99d.jsonl
+[2026-06-11T02:24:17.071Z]   提取 Q&A: 10 轮
+[2026-06-11T02:24:23.496Z]   ✅ LLM 摘要完成（531 字符）
+[2026-06-11T02:24:23.516Z]   ✅ 已写入 2026-06-11.md
+[2026-06-11T02:29:33.244Z] 队列: 1 个待处理
+[2026-06-11T02:29:33.260Z] ▶ 处理 session=c26d9523 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\c26d9523-5f5c-4d9d-ba1c-5eb9fd8ff99d.jsonl
+[2026-06-11T02:29:33.262Z]   提取 Q&A: 11 轮
+[2026-06-11T02:29:42.170Z]   ✅ LLM 摘要完成（609 字符）
+[2026-06-11T02:29:42.188Z]   ✅ 已写入 2026-06-11.md
+[2026-06-11T02:30:30.550Z] 队列: 1 个待处理
+[2026-06-11T02:30:30.567Z] ▶ 处理 session=c26d9523 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\c26d9523-5f5c-4d9d-ba1c-5eb9fd8ff99d.jsonl
+[2026-06-11T02:30:30.569Z]   提取 Q&A: 11 轮
+[2026-06-11T02:30:40.662Z]   ✅ LLM 摘要完成（622 字符）
+[2026-06-11T02:30:40.662Z]   ✅ 已写入 2026-06-11.md
+[2026-06-11T11:15:47.999Z] 队列: 1 个待处理
+[2026-06-11T11:15:48.049Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-11T11:15:48.128Z]   提取 Q&A: 30 轮
+[2026-06-11T11:15:57.283Z]   ✅ LLM 摘要完成（870 字符）
+[2026-06-11T11:15:57.290Z]   ✅ 已写入 2026-06-11.md
+[2026-06-11T11:16:04.190Z] 队列: 1 个待处理
+[2026-06-11T11:16:04.199Z] ▶ 处理 session=ad0398a3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\ad0398a3-7adb-4faa-b187-3b65f1d0a438.jsonl
+[2026-06-11T11:16:04.212Z]   提取 Q&A: 3 轮
+[2026-06-11T11:16:13.163Z]   ✅ LLM 摘要完成（581 字符）
+[2026-06-11T11:16:13.183Z]   ✅ 已写入 2026-06-11.md
+[2026-06-11T11:16:13.491Z] 队列: 1 个待处理
+[2026-06-11T11:16:13.507Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-11T11:16:13.523Z]   提取 Q&A: 31 轮
+[2026-06-11T11:16:25.772Z]   ✅ LLM 摘要完成（864 字符）
+[2026-06-11T11:16:25.773Z]   ✅ 已写入 2026-06-11.md
+[2026-06-11T11:16:44.706Z] 队列: 1 个待处理
+[2026-06-11T11:16:44.718Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-11T11:16:44.730Z]   提取 Q&A: 32 轮
+[2026-06-11T11:16:54.618Z]   ✅ LLM 摘要完成（682 字符）
+[2026-06-11T11:16:54.619Z]   ✅ 已写入 2026-06-11.md
+[2026-06-11T11:17:14.134Z] 队列: 1 个待处理
+[2026-06-11T11:17:14.151Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-11T11:17:14.164Z]   提取 Q&A: 33 轮
+[2026-06-11T11:17:23.584Z]   ✅ LLM 摘要完成（630 字符）
+[2026-06-11T11:17:23.595Z]   ✅ 已写入 2026-06-11.md
+[2026-06-11T11:17:40.934Z] 队列: 1 个待处理
+[2026-06-11T11:17:40.947Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-11T11:17:40.961Z]   提取 Q&A: 34 轮
+[2026-06-11T11:17:51.065Z]   ✅ LLM 摘要完成（756 字符）
+[2026-06-11T11:17:51.066Z]   ✅ 已写入 2026-06-11.md
+[2026-06-11T11:24:37.083Z] 队列: 1 个待处理
+[2026-06-11T11:24:37.116Z] ▶ 处理 session=fab4cc67 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\fab4cc67-c98c-4641-878a-fe4c745e5247.jsonl
+[2026-06-11T11:24:37.123Z]   提取 Q&A: 1 轮
+[2026-06-11T11:24:42.931Z]   ✅ LLM 摘要完成（384 字符）
+[2026-06-11T11:24:42.935Z]   ✅ 已写入 2026-06-11.md
+[2026-06-11T11:27:31.407Z] 队列: 1 个待处理
+[2026-06-11T11:27:31.436Z] ▶ 处理 session=fab4cc67 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\fab4cc67-c98c-4641-878a-fe4c745e5247.jsonl
+[2026-06-11T11:27:31.441Z]   提取 Q&A: 2 轮
+[2026-06-11T11:27:37.456Z]   ✅ LLM 摘要完成（458 字符）
+[2026-06-11T11:27:37.458Z]   ✅ 已写入 2026-06-11.md
+[2026-06-11T12:27:37.639Z] 队列: 1 个待处理
+[2026-06-11T12:27:37.694Z] ▶ 处理 session=3a715008 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\3a715008-7e85-4a40-9efe-feb5df4a59dd.jsonl
+[2026-06-11T12:27:37.719Z]   提取 Q&A: 1 轮
+[2026-06-11T12:27:44.200Z]   ✅ LLM 摘要完成（322 字符）
+[2026-06-11T12:27:44.206Z]   ✅ 已写入 2026-06-11.md
+[2026-06-11T15:04:31.133Z] 队列: 1 个待处理
+[2026-06-11T15:04:31.325Z] ▶ 处理 session=4f4aabef hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\4f4aabef-fea4-4eec-86b7-12e9b5160e0e.jsonl
+[2026-06-11T15:04:31.386Z]   提取 Q&A: 1 轮
+[2026-06-11T15:04:36.393Z]   ✅ LLM 摘要完成（351 字符）
+[2026-06-11T15:04:36.397Z]   ✅ 已写入 2026-06-11.md
+[2026-06-11T15:29:04.695Z] 队列: 1 个待处理
+[2026-06-11T15:29:04.731Z] ▶ 处理 session=4f4aabef hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\4f4aabef-fea4-4eec-86b7-12e9b5160e0e.jsonl
+[2026-06-11T15:29:04.765Z]   提取 Q&A: 2 轮
+[2026-06-11T15:29:13.050Z]   ✅ LLM 摘要完成（604 字符）
+[2026-06-11T15:29:13.052Z]   ✅ 已写入 2026-06-11.md
+[2026-06-11T15:52:07.593Z] 队列: 1 个待处理
+[2026-06-11T15:52:07.629Z] ▶ 处理 session=4f4aabef hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\4f4aabef-fea4-4eec-86b7-12e9b5160e0e.jsonl
+[2026-06-11T15:52:07.646Z]   提取 Q&A: 2 轮
+[2026-06-11T15:52:10.037Z]   ✅ LLM 摘要完成（477 字符）
+[2026-06-11T15:52:10.040Z]   ✅ 已写入 2026-06-11.md
+[2026-06-11T16:00:23.190Z] 队列: 1 个待处理
+[2026-06-11T16:00:23.226Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-11T16:00:23.360Z]   提取 Q&A: 34 轮
+[2026-06-11T16:00:32.319Z]   ✅ LLM 摘要完成（586 字符）
+[2026-06-11T16:00:32.320Z]   ✅ 已写入 2026-06-12.md
+[2026-06-11T16:02:57.192Z] 队列: 1 个待处理
+[2026-06-11T16:02:57.211Z] ▶ 处理 session=4f4aabef hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\4f4aabef-fea4-4eec-86b7-12e9b5160e0e.jsonl
+[2026-06-11T16:02:57.226Z]   提取 Q&A: 4 轮
+[2026-06-11T16:03:08.810Z]   ✅ LLM 摘要完成（611 字符）
+[2026-06-11T16:03:08.812Z]   ✅ 已写入 2026-06-12.md
+[2026-06-11T16:05:51.025Z] 队列: 1 个待处理
+[2026-06-11T16:05:51.042Z] ▶ 处理 session=82349946 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\82349946-bd0f-40ad-ad11-2255a57f88ea.jsonl
+[2026-06-11T16:05:51.048Z]   提取 Q&A: 1 轮
+[2026-06-11T16:05:55.321Z]   ✅ LLM 摘要完成（400 字符）
+[2026-06-11T16:05:55.323Z]   ✅ 已写入 2026-06-12.md
+[2026-06-11T16:07:09.482Z] 队列: 1 个待处理
+[2026-06-11T16:07:09.498Z] ▶ 处理 session=fe1baced hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\fe1baced-e818-49d6-b311-0eeca018482d.jsonl
+[2026-06-11T16:07:09.504Z]   提取 Q&A: 1 轮
+[2026-06-11T16:07:15.291Z]   ✅ LLM 摘要完成（375 字符）
+[2026-06-11T16:07:15.293Z]   ✅ 已写入 2026-06-12.md
+[2026-06-11T16:16:06.163Z] 队列: 1 个待处理
+[2026-06-11T16:16:06.192Z] ▶ 处理 session=82349946 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\82349946-bd0f-40ad-ad11-2255a57f88ea.jsonl
+[2026-06-11T16:16:06.198Z]   提取 Q&A: 2 轮
+[2026-06-11T16:16:11.844Z]   ✅ LLM 摘要完成（570 字符）
+[2026-06-11T16:16:11.848Z]   ✅ 已写入 2026-06-12.md
+[2026-06-11T16:25:50.110Z] 队列: 1 个待处理
+[2026-06-11T16:25:50.126Z] ▶ 处理 session=fe1baced hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\fe1baced-e818-49d6-b311-0eeca018482d.jsonl
+[2026-06-11T16:25:50.135Z]   提取 Q&A: 2 轮
+[2026-06-11T16:25:55.646Z]   ✅ LLM 摘要完成（543 字符）
+[2026-06-11T16:25:55.648Z]   ✅ 已写入 2026-06-12.md
+[2026-06-11T16:30:28.746Z] 队列: 1 个待处理
+[2026-06-11T16:30:28.764Z] ▶ 处理 session=4f4aabef hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\4f4aabef-fea4-4eec-86b7-12e9b5160e0e.jsonl
+[2026-06-11T16:30:28.779Z]   提取 Q&A: 5 轮
+[2026-06-11T16:30:35.732Z]   ✅ LLM 摘要完成（621 字符）
+[2026-06-11T16:30:35.734Z]   ✅ 已写入 2026-06-12.md
+[2026-06-11T16:55:52.348Z] 队列: 1 个待处理
+[2026-06-11T16:55:52.376Z] ▶ 处理 session=6640c320 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\6640c320-58c1-408a-baa2-ebc728c50dff.jsonl
+[2026-06-11T16:55:52.392Z]   提取 Q&A: 2 轮
+[2026-06-11T16:55:59.027Z]   ✅ LLM 摘要完成（649 字符）
+[2026-06-11T16:55:59.030Z]   ✅ 已写入 2026-06-12.md
+[2026-06-12T10:47:54.463Z] 🚀 summarize-worker 启动
+[2026-06-12T10:47:54.465Z]   ME_OS_ROOT: E:\Desktop\me-os
+[2026-06-12T10:47:54.465Z]   DAILY_DIR:  E:\Desktop\me-os\memory\daily
+[2026-06-12T10:47:54.465Z]   QUEUE_DIR:  E:\Desktop\me-os\routines\save session\queue
+[2026-06-12T10:47:54.466Z]   模型:       MiniMax-M3-highspeed
+[2026-06-12T10:47:54.466Z]   端点:       https://api.minimaxi.com/anthropic
+[2026-06-12T10:47:54.467Z] 👀 监听 queue/ 中...
+[2026-06-12T13:58:39.452Z] 队列: 1 个待处理
+[2026-06-12T13:58:39.506Z] ▶ 处理 session=e6ad0a19 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\e6ad0a19-230b-4070-b4d9-e88bd0a849b7.jsonl
+[2026-06-12T13:58:39.518Z]   提取 Q&A: 1 轮
+[2026-06-12T13:58:44.163Z]   ✅ LLM 摘要完成（292 字符）
+[2026-06-12T13:58:44.171Z]   ✅ 已写入 2026-06-12.md
+[2026-06-12T14:00:57.781Z] 队列: 1 个待处理
+[2026-06-12T14:00:57.802Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-12T14:00:57.841Z]   提取 Q&A: 20 轮
+[2026-06-12T14:01:09.551Z]   ✅ LLM 摘要完成（909 字符）
+[2026-06-12T14:01:09.552Z]   ✅ 已写入 2026-06-12.md
+[2026-06-12T14:01:31.202Z] 队列: 1 个待处理
+[2026-06-12T14:01:31.215Z] ▶ 处理 session=e6ad0a19 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\e6ad0a19-230b-4070-b4d9-e88bd0a849b7.jsonl
+[2026-06-12T14:01:31.217Z]   提取 Q&A: 2 轮
+[2026-06-12T14:01:37.424Z]   ✅ LLM 摘要完成（470 字符）
+[2026-06-12T14:01:37.443Z]   ✅ 已写入 2026-06-12.md
+[2026-06-12T15:03:07.579Z] 队列: 1 个待处理
+[2026-06-12T15:03:07.620Z] ▶ 处理 session=e6ad0a19 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\e6ad0a19-230b-4070-b4d9-e88bd0a849b7.jsonl
+[2026-06-12T15:03:07.634Z]   提取 Q&A: 3 轮
+[2026-06-12T15:03:18.229Z]   ✅ LLM 摘要完成（592 字符）
+[2026-06-12T15:03:18.230Z]   ✅ 已写入 2026-06-12.md
+[2026-06-12T16:00:24.054Z] 队列: 1 个待处理
+[2026-06-12T16:00:24.092Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-12T16:00:24.144Z]   提取 Q&A: 34 轮
+[2026-06-12T16:00:42.072Z]   ✅ LLM 摘要完成（841 字符）
+[2026-06-12T16:00:42.083Z]   ✅ 已写入 2026-06-13.md
+[2026-06-12T16:30:26.131Z] 队列: 1 个待处理
+[2026-06-12T16:30:26.153Z] ▶ 处理 session=e6ad0a19 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\e6ad0a19-230b-4070-b4d9-e88bd0a849b7.jsonl
+[2026-06-12T16:30:26.163Z]   提取 Q&A: 4 轮
+[2026-06-12T16:30:31.114Z]   ✅ LLM 摘要完成（775 字符）
+[2026-06-12T16:30:31.125Z]   ✅ 已写入 2026-06-13.md
+[2026-06-13T00:00:44.828Z] 队列: 1 个待处理
+[2026-06-13T00:00:44.866Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-13T00:00:44.933Z]   提取 Q&A: 35 轮
+[2026-06-13T00:00:58.054Z]   ✅ LLM 摘要完成（747 字符）
+[2026-06-13T00:00:58.065Z]   ✅ 已写入 2026-06-13.md
+[2026-06-13T04:48:06.819Z] 队列: 1 个待处理
+[2026-06-13T04:48:06.850Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-13T04:48:06.909Z]   提取 Q&A: 21 轮
+[2026-06-13T04:48:18.292Z]   ✅ LLM 摘要完成（724 字符）
+[2026-06-13T04:48:18.294Z]   ✅ 已写入 2026-06-13.md
+[2026-06-13T16:00:29.112Z] 队列: 1 个待处理
+[2026-06-13T16:00:29.151Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-13T16:00:29.190Z]   提取 Q&A: 35 轮
+[2026-06-13T16:00:34.762Z]   ✅ LLM 摘要完成（865 字符）
+[2026-06-13T16:00:34.772Z]   ✅ 已写入 2026-06-14.md
+[2026-06-13T16:33:01.679Z] 队列: 1 个待处理
+[2026-06-13T16:33:01.692Z] ▶ 处理 session=e6ad0a19 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\e6ad0a19-230b-4070-b4d9-e88bd0a849b7.jsonl
+[2026-06-13T16:33:01.697Z]   提取 Q&A: 4 轮
+[2026-06-13T16:33:07.726Z]   ✅ LLM 摘要完成（634 字符）
+[2026-06-13T16:33:07.736Z]   ✅ 已写入 2026-06-14.md
+[2026-06-14T00:01:09.637Z] 队列: 1 个待处理
+[2026-06-14T00:01:09.662Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-14T00:01:09.715Z]   提取 Q&A: 36 轮
+[2026-06-14T00:01:18.878Z]   ✅ LLM 摘要完成（780 字符）
+[2026-06-14T00:01:18.888Z]   ✅ 已写入 2026-06-14.md
+[2026-06-14T04:07:18.762Z] 队列: 1 个待处理
+[2026-06-14T04:07:18.789Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-14T04:07:18.840Z]   提取 Q&A: 22 轮
+[2026-06-14T04:07:27.991Z]   ✅ LLM 摘要完成（979 字符）
+[2026-06-14T04:07:27.993Z]   ✅ 已写入 2026-06-14.md
+[2026-06-14T04:07:44.481Z] 队列: 1 个待处理
+[2026-06-14T04:07:44.495Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-14T04:07:44.533Z]   提取 Q&A: 22 轮
+[2026-06-14T04:07:59.379Z]   ✅ LLM 摘要完成（955 字符）
+[2026-06-14T04:07:59.380Z]   ✅ 已写入 2026-06-14.md
+[2026-06-14T04:09:01.096Z] 队列: 1 个待处理
+[2026-06-14T04:09:01.110Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-14T04:09:01.159Z]   提取 Q&A: 23 轮
+[2026-06-14T04:09:09.196Z]   ✅ LLM 摘要完成（792 字符）
+[2026-06-14T04:09:09.196Z]   ✅ 已写入 2026-06-14.md
+[2026-06-14T05:28:13.987Z] 队列: 1 个待处理
+[2026-06-14T05:28:14.013Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-14T05:28:14.062Z]   提取 Q&A: 24 轮
+[2026-06-14T05:28:23.534Z]   ✅ LLM 摘要完成（873 字符）
+[2026-06-14T05:28:23.535Z]   ✅ 已写入 2026-06-14.md
+[2026-06-14T13:39:16.701Z] 队列: 1 个待处理
+[2026-06-14T13:39:16.786Z] ▶ 处理 session=e6ad0a19 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\e6ad0a19-230b-4070-b4d9-e88bd0a849b7.jsonl
+[2026-06-14T13:39:16.828Z]   提取 Q&A: 6 轮
+[2026-06-14T13:39:28.897Z]   ✅ LLM 摘要完成（783 字符）
+[2026-06-14T13:39:28.907Z]   ✅ 已写入 2026-06-14.md
+[2026-06-14T15:42:55.736Z] 队列: 1 个待处理
+[2026-06-14T15:42:55.776Z] ▶ 处理 session=e0be576e hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\e0be576e-27f4-4628-8f23-2badcad31c6a.jsonl
+[2026-06-14T15:42:55.796Z]   提取 Q&A: 1 轮
+[2026-06-14T15:43:01.386Z]   ✅ LLM 摘要完成（506 字符）
+[2026-06-14T15:43:01.388Z]   ✅ 已写入 2026-06-14.md
+[2026-06-14T15:46:32.762Z] 队列: 1 个待处理
+[2026-06-14T15:46:32.779Z] ▶ 处理 session=e0be576e hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\e0be576e-27f4-4628-8f23-2badcad31c6a.jsonl
+[2026-06-14T15:46:32.786Z]   提取 Q&A: 2 轮
+[2026-06-14T15:46:39.513Z]   ✅ LLM 摘要完成（794 字符）
+[2026-06-14T15:46:39.513Z]   ✅ 已写入 2026-06-14.md
+[2026-06-14T15:54:56.567Z] 队列: 1 个待处理
+[2026-06-14T15:54:56.588Z] ▶ 处理 session=e0be576e hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\e0be576e-27f4-4628-8f23-2badcad31c6a.jsonl
+[2026-06-14T15:54:56.599Z]   提取 Q&A: 3 轮
+[2026-06-14T15:55:04.527Z]   ✅ LLM 摘要完成（827 字符）
+[2026-06-14T15:55:04.548Z]   ✅ 已写入 2026-06-14.md
+[2026-06-14T16:00:31.573Z] 队列: 1 个待处理
+[2026-06-14T16:00:31.584Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-14T16:00:31.615Z]   提取 Q&A: 36 轮
+[2026-06-14T16:00:39.944Z]   ✅ LLM 摘要完成（604 字符）
+[2026-06-14T16:00:39.944Z]   ✅ 已写入 2026-06-15.md
+[2026-06-14T16:35:20.438Z] 队列: 1 个待处理
+[2026-06-14T16:35:20.469Z] ▶ 处理 session=3a5f5235 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\3a5f5235-f9eb-4519-a0e8-185132789605.jsonl
+[2026-06-14T16:35:20.473Z]   提取 Q&A: 1 轮
+[2026-06-14T16:35:24.290Z]   ✅ LLM 摘要完成（309 字符）
+[2026-06-14T16:35:24.301Z]   ✅ 已写入 2026-06-15.md
+[2026-06-14T16:36:08.983Z] 队列: 1 个待处理
+[2026-06-14T16:36:08.996Z] ▶ 处理 session=3a5f5235 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\3a5f5235-f9eb-4519-a0e8-185132789605.jsonl
+[2026-06-14T16:36:08.999Z]   提取 Q&A: 2 轮
+[2026-06-14T16:36:25.153Z]   ✅ LLM 摘要完成（407 字符）
+[2026-06-14T16:36:25.153Z]   ✅ 已写入 2026-06-15.md
+[2026-06-14T16:42:01.021Z] 队列: 1 个待处理
+[2026-06-14T16:42:01.038Z] ▶ 处理 session=3a5f5235 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\3a5f5235-f9eb-4519-a0e8-185132789605.jsonl
+[2026-06-14T16:42:01.041Z]   提取 Q&A: 3 轮
+[2026-06-14T16:42:04.537Z]   ✅ LLM 摘要完成（551 字符）
+[2026-06-14T16:42:04.538Z]   ✅ 已写入 2026-06-15.md
+[2026-06-14T16:43:39.232Z] 队列: 1 个待处理
+[2026-06-14T16:43:39.246Z] ▶ 处理 session=3a5f5235 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\3a5f5235-f9eb-4519-a0e8-185132789605.jsonl
+[2026-06-14T16:43:39.247Z]   提取 Q&A: 4 轮
+[2026-06-14T16:43:44.173Z]   ✅ LLM 摘要完成（576 字符）
+[2026-06-14T16:43:44.173Z]   ✅ 已写入 2026-06-15.md
+[2026-06-14T16:46:15.722Z] 队列: 1 个待处理
+[2026-06-14T16:46:15.735Z] ▶ 处理 session=3a5f5235 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\3a5f5235-f9eb-4519-a0e8-185132789605.jsonl
+[2026-06-14T16:46:15.737Z]   提取 Q&A: 5 轮
+[2026-06-14T16:46:21.965Z]   ✅ LLM 摘要完成（599 字符）
+[2026-06-14T16:46:21.965Z]   ✅ 已写入 2026-06-15.md
+[2026-06-14T16:47:28.943Z] 队列: 1 个待处理
+[2026-06-14T16:47:28.958Z] ▶ 处理 session=3a5f5235 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\3a5f5235-f9eb-4519-a0e8-185132789605.jsonl
+[2026-06-14T16:47:28.960Z]   提取 Q&A: 6 轮
+[2026-06-14T16:47:36.078Z]   ✅ LLM 摘要完成（924 字符）
+[2026-06-14T16:47:36.079Z]   ✅ 已写入 2026-06-15.md
+[2026-06-14T16:48:01.595Z] 队列: 1 个待处理
+[2026-06-14T16:48:01.610Z] ▶ 处理 session=3a5f5235 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\3a5f5235-f9eb-4519-a0e8-185132789605.jsonl
+[2026-06-14T16:48:01.614Z]   提取 Q&A: 7 轮
+[2026-06-14T16:48:06.911Z]   ✅ LLM 摘要完成（636 字符）
+[2026-06-14T16:48:06.911Z]   ✅ 已写入 2026-06-15.md
+[2026-06-14T16:49:24.571Z] 队列: 1 个待处理
+[2026-06-14T16:49:24.587Z] ▶ 处理 session=3a5f5235 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\3a5f5235-f9eb-4519-a0e8-185132789605.jsonl
+[2026-06-14T16:49:24.591Z]   提取 Q&A: 8 轮
+[2026-06-14T16:49:32.949Z]   ✅ LLM 摘要完成（802 字符）
+[2026-06-14T16:49:32.950Z]   ✅ 已写入 2026-06-15.md
+[2026-06-15T00:00:53.503Z] 队列: 1 个待处理
+[2026-06-15T00:00:53.576Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-15T00:00:53.668Z]   提取 Q&A: 37 轮
+[2026-06-15T00:01:11.959Z]   ✅ LLM 摘要完成（598 字符）
+[2026-06-15T00:01:11.967Z]   ✅ 已写入 2026-06-15.md
+[2026-06-15T04:53:43.812Z] 队列: 1 个待处理
+[2026-06-15T04:53:43.861Z] ▶ 处理 session=e0be576e hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\e0be576e-27f4-4628-8f23-2badcad31c6a.jsonl
+[2026-06-15T04:53:43.897Z]   提取 Q&A: 7 轮
+[2026-06-15T04:53:53.964Z]   ✅ LLM 摘要完成（960 字符）
+[2026-06-15T04:53:53.967Z]   ✅ 已写入 2026-06-15.md
+[2026-06-15T05:01:16.229Z] 队列: 1 个待处理
+[2026-06-15T05:01:16.260Z] ▶ 处理 session=e0be576e hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\e0be576e-27f4-4628-8f23-2badcad31c6a.jsonl
+[2026-06-15T05:01:16.276Z]   提取 Q&A: 9 轮
+[2026-06-15T05:01:25.413Z]   ✅ LLM 摘要完成（949 字符）
+[2026-06-15T05:01:25.425Z]   ✅ 已写入 2026-06-15.md
+[2026-06-15T09:01:02.467Z] 队列: 1 个待处理
+[2026-06-15T09:01:02.519Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-15T09:01:02.597Z]   提取 Q&A: 25 轮
+[2026-06-15T09:01:20.688Z]   ✅ LLM 摘要完成（843 字符）
+[2026-06-15T09:01:20.698Z]   ✅ 已写入 2026-06-15.md
+[2026-06-15T14:11:12.032Z] 队列: 1 个待处理
+[2026-06-15T14:11:12.089Z] ▶ 处理 session=6a7d2786 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\6a7d2786-6e74-4e43-9f9a-9b660282ddc1.jsonl
+[2026-06-15T14:11:12.113Z]   提取 Q&A: 1 轮
+[2026-06-15T14:11:17.338Z]   ✅ LLM 摘要完成（412 字符）
+[2026-06-15T14:11:17.340Z]   ✅ 已写入 2026-06-15.md
+[2026-06-15T14:18:33.579Z] 队列: 1 个待处理
+[2026-06-15T14:18:33.608Z] ▶ 处理 session=729f3f3c hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\729f3f3c-1fe0-4f9b-a332-89e1e4281c47.jsonl
+[2026-06-15T14:18:33.616Z]   提取 Q&A: 1 轮
+[2026-06-15T14:18:36.984Z]   ✅ LLM 摘要完成（396 字符）
+[2026-06-15T14:18:36.995Z]   ✅ 已写入 2026-06-15.md
+[2026-06-15T14:37:54.081Z] 队列: 1 个待处理
+[2026-06-15T14:37:54.119Z] ▶ 处理 session=729f3f3c hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\729f3f3c-1fe0-4f9b-a332-89e1e4281c47.jsonl
+[2026-06-15T14:37:54.142Z]   提取 Q&A: 3 轮
+[2026-06-15T14:37:58.264Z]   ✅ LLM 摘要完成（512 字符）
+[2026-06-15T14:37:58.266Z]   ✅ 已写入 2026-06-15.md
+[2026-06-15T14:51:20.184Z] 队列: 1 个待处理
+[2026-06-15T14:51:20.225Z] ▶ 处理 session=a008d6c2 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\a008d6c2-6759-4c2c-be31-b563179296e3.jsonl
+[2026-06-15T14:51:20.245Z]   提取 Q&A: 1 轮
+[2026-06-15T14:51:24.045Z]   ✅ LLM 摘要完成（410 字符）
+[2026-06-15T14:51:24.047Z]   ✅ 已写入 2026-06-15.md
+[2026-06-15T14:53:55.578Z] 队列: 1 个待处理
+[2026-06-15T14:53:55.592Z] ▶ 处理 session=a008d6c2 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\a008d6c2-6759-4c2c-be31-b563179296e3.jsonl
+[2026-06-15T14:53:55.595Z]   提取 Q&A: 2 轮
+[2026-06-15T14:53:59.980Z]   ✅ LLM 摘要完成（435 字符）
+[2026-06-15T14:54:00.001Z]   ✅ 已写入 2026-06-15.md
+[2026-06-15T14:56:27.416Z] 队列: 1 个待处理
+[2026-06-15T14:56:27.430Z] ▶ 处理 session=a008d6c2 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\a008d6c2-6759-4c2c-be31-b563179296e3.jsonl
+[2026-06-15T14:56:27.436Z]   提取 Q&A: 4 轮
+[2026-06-15T14:56:43.117Z]   ✅ LLM 摘要完成（550 字符）
+[2026-06-15T14:56:43.118Z]   ✅ 已写入 2026-06-15.md
+[2026-06-15T14:58:32.955Z] 队列: 1 个待处理
+[2026-06-15T14:58:32.972Z] ▶ 处理 session=a008d6c2 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\a008d6c2-6759-4c2c-be31-b563179296e3.jsonl
+[2026-06-15T14:58:32.979Z]   提取 Q&A: 5 轮
+[2026-06-15T14:58:37.118Z]   ✅ LLM 摘要完成（333 字符）
+[2026-06-15T14:58:37.118Z]   ✅ 已写入 2026-06-15.md
+[2026-06-15T15:01:05.128Z] 队列: 1 个待处理
+[2026-06-15T15:01:05.140Z] ▶ 处理 session=a008d6c2 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\a008d6c2-6759-4c2c-be31-b563179296e3.jsonl
+[2026-06-15T15:01:05.146Z]   提取 Q&A: 7 轮
+[2026-06-15T15:01:18.538Z]   ✅ LLM 摘要完成（403 字符）
+[2026-06-15T15:01:18.538Z]   ✅ 已写入 2026-06-15.md
+[2026-06-15T15:50:52.400Z] 队列: 1 个待处理
+[2026-06-15T15:50:52.425Z] ▶ 处理 session=8b455c67 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\8b455c67-eddc-467d-8c10-83f430e6b6cb.jsonl
+[2026-06-15T15:50:52.430Z]   提取 Q&A: 1 轮
+[2026-06-15T15:50:57.135Z]   ✅ LLM 摘要完成（391 字符）
+[2026-06-15T15:50:57.139Z]   ✅ 已写入 2026-06-15.md
+[2026-06-15T15:56:03.935Z] 队列: 1 个待处理
+[2026-06-15T15:56:03.965Z] ▶ 处理 session=8b455c67 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\8b455c67-eddc-467d-8c10-83f430e6b6cb.jsonl
+[2026-06-15T15:56:03.977Z]   提取 Q&A: 2 轮
+[2026-06-15T15:56:07.652Z]   ✅ LLM 摘要完成（435 字符）
+[2026-06-15T15:56:07.653Z]   ✅ 已写入 2026-06-15.md
+[2026-06-15T15:56:07.955Z] 队列: 1 个待处理
+[2026-06-15T15:56:07.969Z] ▶ 处理 session=9cd04265 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\9cd04265-9486-43ea-aec7-535735bb01b5.jsonl
+[2026-06-15T15:56:07.976Z]   提取 Q&A: 1 轮
+[2026-06-15T15:56:11.660Z]   ✅ LLM 摘要完成（435 字符）
+[2026-06-15T15:56:11.679Z]   ✅ 已写入 2026-06-15.md
+[2026-06-15T16:00:24.487Z] 队列: 1 个待处理
+[2026-06-15T16:00:24.522Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-15T16:00:24.667Z]   提取 Q&A: 37 轮
+[2026-06-15T16:00:32.487Z]   ✅ LLM 摘要完成（675 字符）
+[2026-06-15T16:00:32.488Z]   ✅ 已写入 2026-06-16.md
+[2026-06-15T16:40:38.175Z] 队列: 1 个待处理
+[2026-06-15T16:40:38.223Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-15T16:40:38.285Z]   提取 Q&A: 26 轮
+[2026-06-15T16:40:47.499Z]   ✅ LLM 摘要完成（776 字符）
+[2026-06-15T16:40:47.501Z]   ✅ 已写入 2026-06-16.md
+[2026-06-15T16:54:37.337Z] 队列: 1 个待处理
+[2026-06-15T16:54:37.358Z] ▶ 处理 session=9cd04265 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\9cd04265-9486-43ea-aec7-535735bb01b5.jsonl
+[2026-06-15T16:54:37.399Z]   提取 Q&A: 2 轮
+[2026-06-15T16:54:45.081Z]   ✅ LLM 摘要完成（817 字符）
+[2026-06-15T16:54:45.091Z]   ✅ 已写入 2026-06-16.md
+[2026-06-15T17:09:38.111Z] 队列: 1 个待处理
+[2026-06-15T17:09:38.157Z] ▶ 处理 session=9cd04265 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\9cd04265-9486-43ea-aec7-535735bb01b5.jsonl
+[2026-06-15T17:09:38.221Z]   提取 Q&A: 3 轮
+[2026-06-15T17:09:46.263Z]   ✅ LLM 摘要完成（786 字符）
+[2026-06-15T17:09:46.266Z]   ✅ 已写入 2026-06-16.md
+[2026-06-15T17:11:45.014Z] 队列: 1 个待处理
+[2026-06-15T17:11:45.027Z] ▶ 处理 session=9cd04265 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\9cd04265-9486-43ea-aec7-535735bb01b5.jsonl
+[2026-06-15T17:11:45.059Z]   提取 Q&A: 4 轮
+[2026-06-15T17:11:53.435Z]   ✅ LLM 摘要完成（797 字符）
+[2026-06-15T17:11:53.435Z]   ✅ 已写入 2026-06-16.md
+[2026-06-15T17:49:04.989Z] 队列: 1 个待处理
+[2026-06-15T17:49:05.034Z] ▶ 处理 session=24a19bfc hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\24a19bfc-ff23-4ed9-9989-50f2191b013a.jsonl
+[2026-06-15T17:49:05.053Z]   提取 Q&A: 2 轮
+[2026-06-15T17:49:08.905Z]   ✅ LLM 摘要完成（339 字符）
+[2026-06-15T17:49:08.907Z]   ✅ 已写入 2026-06-16.md
+[2026-06-15T18:02:52.938Z] 队列: 1 个待处理
+[2026-06-15T18:02:52.989Z] ▶ 处理 session=9cd04265 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\9cd04265-9486-43ea-aec7-535735bb01b5.jsonl
+[2026-06-15T18:02:53.076Z]   提取 Q&A: 5 轮
+[2026-06-15T18:03:04.416Z]   ✅ LLM 摘要完成（869 字符）
+[2026-06-15T18:03:04.419Z]   ✅ 已写入 2026-06-16.md
+[2026-06-16T00:00:53.060Z] 队列: 1 个待处理
+[2026-06-16T00:00:53.113Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-16T00:00:53.171Z]   提取 Q&A: 38 轮
+[2026-06-16T00:01:00.471Z]   ✅ LLM 摘要完成（832 字符）
+[2026-06-16T00:01:00.503Z]   ✅ 已写入 2026-06-16.md
+[2026-06-16T02:48:16.700Z] 队列: 1 个待处理
+[2026-06-16T02:48:16.731Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-16T02:48:16.811Z]   提取 Q&A: 27 轮
+[2026-06-16T02:48:30.873Z]   ✅ LLM 摘要完成（1084 字符）
+[2026-06-16T02:48:30.876Z]   ✅ 已写入 2026-06-16.md
+[2026-06-16T04:43:04.122Z] 队列: 1 个待处理
+[2026-06-16T04:43:04.170Z] ▶ 处理 session=8b455c67 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\8b455c67-eddc-467d-8c10-83f430e6b6cb.jsonl
+[2026-06-16T04:43:04.205Z]   提取 Q&A: 2 轮
+[2026-06-16T04:43:13.933Z]   ✅ LLM 摘要完成（383 字符）
+[2026-06-16T04:43:13.936Z]   ✅ 已写入 2026-06-16.md
+[2026-06-16T05:43:33.016Z] 队列: 1 个待处理
+[2026-06-16T05:43:33.071Z] ▶ 处理 session=9cd04265 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\9cd04265-9486-43ea-aec7-535735bb01b5.jsonl
+[2026-06-16T05:43:33.162Z]   提取 Q&A: 6 轮
+[2026-06-16T05:44:24.051Z]   ✅ LLM 摘要完成（679 字符）
+[2026-06-16T05:44:24.059Z]   ✅ 已写入 2026-06-16.md
+[2026-06-16T05:46:13.069Z] 队列: 1 个待处理
+[2026-06-16T05:46:13.082Z] ▶ 处理 session=103e5fe9 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\103e5fe9-6a13-4281-bd27-07ddc265ce0c.jsonl
+[2026-06-16T05:46:13.108Z]   提取 Q&A: 3 轮
+[2026-06-16T05:46:27.431Z]   ✅ LLM 摘要完成（688 字符）
+[2026-06-16T05:46:27.433Z]   ✅ 已写入 2026-06-16.md
+[2026-06-16T08:24:45.126Z] 队列: 1 个待处理
+[2026-06-16T08:24:45.173Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-16T08:24:45.260Z]   提取 Q&A: 28 轮
+[2026-06-16T08:24:56.162Z]   ✅ LLM 摘要完成（775 字符）
+[2026-06-16T08:24:56.172Z]   ✅ 已写入 2026-06-16.md
+[2026-06-16T13:30:27.699Z] 队列: 1 个待处理
+[2026-06-16T13:30:27.768Z] ▶ 处理 session=103e5fe9 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\103e5fe9-6a13-4281-bd27-07ddc265ce0c.jsonl
+[2026-06-16T13:30:27.815Z]   提取 Q&A: 3 轮
+[2026-06-16T13:30:35.209Z]   ✅ LLM 摘要完成（662 字符）
+[2026-06-16T13:30:35.220Z]   ✅ 已写入 2026-06-16.md
+[2026-06-16T13:50:35.453Z] 队列: 1 个待处理
+[2026-06-16T13:50:35.497Z] ▶ 处理 session=9cd04265 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\9cd04265-9486-43ea-aec7-535735bb01b5.jsonl
+[2026-06-16T13:50:35.597Z]   提取 Q&A: 7 轮
+[2026-06-16T13:50:56.340Z]   ✅ LLM 摘要完成（1336 字符）
+[2026-06-16T13:50:56.342Z]   ✅ 已写入 2026-06-16.md
+[2026-06-16T13:52:57.935Z] 队列: 1 个待处理
+[2026-06-16T13:52:57.944Z] ▶ 处理 session=9cd04265 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\9cd04265-9486-43ea-aec7-535735bb01b5.jsonl
+[2026-06-16T13:52:57.998Z]   提取 Q&A: 8 轮
+[2026-06-16T13:53:07.724Z]   ✅ LLM 摘要完成（852 字符）
+[2026-06-16T13:53:07.724Z]   ✅ 已写入 2026-06-16.md
+[2026-06-16T14:09:32.533Z] 队列: 1 个待处理
+[2026-06-16T14:09:32.575Z] ▶ 处理 session=9cd04265 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\9cd04265-9486-43ea-aec7-535735bb01b5.jsonl
+[2026-06-16T14:09:32.672Z]   提取 Q&A: 9 轮
+[2026-06-16T14:09:42.434Z]   ✅ LLM 摘要完成（906 字符）
+[2026-06-16T14:09:42.455Z]   ✅ 已写入 2026-06-16.md
+[2026-06-16T14:11:59.985Z] 队列: 1 个待处理
+[2026-06-16T14:11:59.998Z] ▶ 处理 session=9cd04265 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\9cd04265-9486-43ea-aec7-535735bb01b5.jsonl
+[2026-06-16T14:12:00.048Z]   提取 Q&A: 10 轮
+[2026-06-16T14:12:08.899Z]   ✅ LLM 摘要完成（761 字符）
+[2026-06-16T14:12:08.900Z]   ✅ 已写入 2026-06-16.md
+[2026-06-16T14:13:44.500Z] 队列: 1 个待处理
+[2026-06-16T14:13:44.521Z] ▶ 处理 session=103e5fe9 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\103e5fe9-6a13-4281-bd27-07ddc265ce0c.jsonl
+[2026-06-16T14:13:44.540Z]   提取 Q&A: 4 轮
+[2026-06-16T14:13:54.453Z]   ✅ LLM 摘要完成（1053 字符）
+[2026-06-16T14:13:54.454Z]   ✅ 已写入 2026-06-16.md
+[2026-06-16T14:15:09.722Z] 队列: 1 个待处理
+[2026-06-16T14:15:09.733Z] ▶ 处理 session=9cd04265 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\9cd04265-9486-43ea-aec7-535735bb01b5.jsonl
+[2026-06-16T14:15:09.789Z]   提取 Q&A: 11 轮
+[2026-06-16T14:15:23.559Z]   ✅ LLM 摘要完成（1041 字符）
+[2026-06-16T14:15:23.560Z]   ✅ 已写入 2026-06-16.md
+[2026-06-16T14:19:58.695Z] 队列: 1 个待处理
+[2026-06-16T14:19:58.718Z] ▶ 处理 session=9cd04265 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\9cd04265-9486-43ea-aec7-535735bb01b5.jsonl
+[2026-06-16T14:19:58.785Z]   提取 Q&A: 12 轮
+[2026-06-16T14:20:12.480Z]   ✅ LLM 摘要完成（1268 字符）
+[2026-06-16T14:20:12.500Z]   ✅ 已写入 2026-06-16.md
+[2026-06-16T14:28:11.363Z] 队列: 1 个待处理
+[2026-06-16T14:28:11.408Z] ▶ 处理 session=9cd04265 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\9cd04265-9486-43ea-aec7-535735bb01b5.jsonl
+[2026-06-16T14:28:11.488Z]   提取 Q&A: 13 轮
+[2026-06-16T14:28:24.114Z]   ✅ LLM 摘要完成（1176 字符）
+[2026-06-16T14:28:24.115Z]   ✅ 已写入 2026-06-16.md
+[2026-06-16T14:46:57.601Z] 队列: 1 个待处理
+[2026-06-16T14:46:57.641Z] ▶ 处理 session=9cd04265 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\9cd04265-9486-43ea-aec7-535735bb01b5.jsonl
+[2026-06-16T14:46:58.422Z]   提取 Q&A: 14 轮
+[2026-06-16T14:47:09.801Z]   ✅ LLM 摘要完成（841 字符）
+[2026-06-16T14:47:09.803Z]   ✅ 已写入 2026-06-16.md
+[2026-06-16T14:48:23.686Z] 队列: 1 个待处理
+[2026-06-16T14:48:23.702Z] ▶ 处理 session=9cd04265 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\9cd04265-9486-43ea-aec7-535735bb01b5.jsonl
+[2026-06-16T14:48:24.123Z]   提取 Q&A: 15 轮
+[2026-06-16T14:48:37.207Z]   ✅ LLM 摘要完成（1207 字符）
+[2026-06-16T14:48:37.218Z]   ✅ 已写入 2026-06-16.md
+[2026-06-16T14:48:37.534Z] 队列: 1 个待处理
+[2026-06-16T14:48:37.550Z] ▶ 处理 session=103e5fe9 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\103e5fe9-6a13-4281-bd27-07ddc265ce0c.jsonl
+[2026-06-16T14:48:37.581Z]   提取 Q&A: 4 轮
+[2026-06-16T14:48:45.953Z]   ✅ LLM 摘要完成（698 字符）
+[2026-06-16T14:48:45.954Z]   ✅ 已写入 2026-06-16.md
+[2026-06-16T15:08:03.739Z] 队列: 1 个待处理
+[2026-06-16T15:08:03.794Z] ▶ 处理 session=9cd04265 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\9cd04265-9486-43ea-aec7-535735bb01b5.jsonl
+[2026-06-16T15:08:03.911Z]   提取 Q&A: 16 轮
+[2026-06-16T15:08:13.858Z]   ✅ LLM 摘要完成（722 字符）
+[2026-06-16T15:08:13.860Z]   ✅ 已写入 2026-06-16.md
+[2026-06-16T15:22:55.819Z] 🚀 summarize-worker 启动
+[2026-06-16T15:22:55.821Z]   ME_OS_ROOT: E:\Desktop\me-os
+[2026-06-16T15:22:55.821Z]   DAILY_DIR:  E:\Desktop\me-os\memory\daily
+[2026-06-16T15:22:55.821Z]   QUEUE_DIR:  E:\Desktop\me-os\routines\save session\queue
+[2026-06-16T15:22:55.821Z]   模型:       MiniMax-M3-highspeed
+[2026-06-16T15:22:55.821Z]   端点:       https://api.minimaxi.com/anthropic
+[2026-06-16T15:22:55.822Z] 👀 监听 queue/ 中...
+[2026-06-16T15:23:52.344Z] 队列: 1 个待处理
+[2026-06-16T15:23:52.364Z] ▶ 处理 session=9cd04265 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\9cd04265-9486-43ea-aec7-535735bb01b5.jsonl
+[2026-06-16T15:23:52.437Z]   提取 Q&A: 17 轮
+[2026-06-16T15:24:07.665Z]   ✅ LLM 摘要完成（1063 字符）
+[2026-06-16T15:24:07.678Z]   ✅ 已写入 2026-06-16.md
+[2026-06-16T15:28:41.640Z] 队列: 1 个待处理
+[2026-06-16T15:28:41.688Z] ▶ 处理 session=9cd04265 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\9cd04265-9486-43ea-aec7-535735bb01b5.jsonl
+[2026-06-16T15:28:41.784Z]   提取 Q&A: 18 轮
+[2026-06-16T15:28:52.062Z]   ✅ LLM 摘要完成（994 字符）
+[2026-06-16T15:28:52.066Z]   ✅ 已写入 2026-06-16.md
+[2026-06-16T15:31:24.129Z] 🚀 summarize-worker 启动
+[2026-06-16T15:31:24.132Z]   ME_OS_ROOT: E:\Desktop\me-os
+[2026-06-16T15:31:24.132Z]   DAILY_DIR:  E:\Desktop\me-os\memory\daily
+[2026-06-16T15:31:24.132Z]   QUEUE_DIR:  E:\Desktop\me-os\routines\save session\queue
+[2026-06-16T15:31:24.132Z]   模型:       MiniMax-M3-highspeed
+[2026-06-16T15:31:24.132Z]   端点:       https://api.minimaxi.com/anthropic
+[2026-06-16T15:31:24.134Z] 👀 监听 queue/ 中...
+[2026-06-16T15:36:04.771Z] 队列: 1 个待处理
+[2026-06-16T15:36:04.795Z] ▶ 处理 session=9cd04265 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\9cd04265-9486-43ea-aec7-535735bb01b5.jsonl
+[2026-06-16T15:36:04.877Z]   提取 Q&A: 19 轮
+[2026-06-16T15:36:16.715Z]   ✅ LLM 摘要完成（1329 字符）
+[2026-06-16T15:36:16.718Z]   ✅ 已写入 2026-06-16.md
+[2026-06-16T15:36:24.612Z] 队列: 1 个待处理
+[2026-06-16T15:36:24.623Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-16T15:36:24.659Z]   提取 Q&A: 38 轮
+[2026-06-16T15:36:30.017Z]   ✅ LLM 摘要完成（609 字符）
+[2026-06-16T15:36:30.020Z]   ✅ 已写入 2026-06-16.md
+[2026-06-16T15:36:38.795Z] 队列: 1 个待处理
+[2026-06-16T15:36:38.808Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-16T15:36:38.865Z]   提取 Q&A: 29 轮
+[2026-06-16T15:36:52.098Z]   ✅ LLM 摘要完成（783 字符）
+[2026-06-16T15:36:52.101Z]   ✅ 已写入 2026-06-16.md
+[2026-06-16T15:37:00.795Z] 🚀 summarize-worker 启动
+[2026-06-16T15:37:00.798Z]   ME_OS_ROOT: E:\Desktop\me-os
+[2026-06-16T15:37:00.798Z]   DAILY_DIR:  E:\Desktop\me-os\memory\daily
+[2026-06-16T15:37:00.798Z]   QUEUE_DIR:  E:\Desktop\me-os\routines\save session\queue
+[2026-06-16T15:37:00.798Z]   模型:       MiniMax-M3-highspeed
+[2026-06-16T15:37:00.798Z]   端点:       https://api.minimaxi.com/anthropic
+[2026-06-16T15:37:00.800Z] 👀 监听 queue/ 中...
+[2026-06-16T15:37:35.339Z] 队列: 1 个待处理
+[2026-06-16T15:37:35.353Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-16T15:37:35.379Z]   提取 Q&A: 39 轮
+[2026-06-16T15:37:45.194Z]   ✅ LLM 摘要完成（775 字符）
+[2026-06-16T15:37:45.196Z]   ✅ 已写入 2026-06-16.md
+[2026-06-16T15:37:52.272Z] 队列: 1 个待处理
+[2026-06-16T15:37:52.301Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-16T15:37:52.332Z]   提取 Q&A: 40 轮
+[2026-06-16T15:37:59.561Z]   ✅ LLM 摘要完成（961 字符）
+[2026-06-16T15:37:59.562Z]   ✅ 已写入 2026-06-16.md
+[2026-06-16T15:38:08.820Z] 队列: 1 个待处理
+[2026-06-16T15:38:08.834Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-16T15:38:08.865Z]   提取 Q&A: 41 轮
+[2026-06-16T15:38:18.375Z]   ✅ LLM 摘要完成（974 字符）
+[2026-06-16T15:38:18.377Z]   ✅ 已写入 2026-06-16.md
+[2026-06-16T15:38:23.961Z] 队列: 1 个待处理
+[2026-06-16T15:38:23.976Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-16T15:38:24.004Z]   提取 Q&A: 42 轮
+[2026-06-16T15:38:32.132Z]   ✅ LLM 摘要完成（580 字符）
+[2026-06-16T15:38:32.133Z]   ✅ 已写入 2026-06-16.md
+[2026-06-16T15:38:45.395Z] 队列: 1 个待处理
+[2026-06-16T15:38:45.407Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-16T15:38:45.442Z]   提取 Q&A: 43 轮
+[2026-06-16T15:38:51.022Z]   ✅ LLM 摘要完成（699 字符）
+[2026-06-16T15:38:51.023Z]   ✅ 已写入 2026-06-16.md
+[2026-06-16T15:49:25.836Z] 队列: 1 个待处理
+[2026-06-16T15:49:25.876Z] ▶ 处理 session=9cd04265 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\9cd04265-9486-43ea-aec7-535735bb01b5.jsonl
+[2026-06-16T15:49:25.993Z]   提取 Q&A: 20 轮
+[2026-06-16T15:49:37.929Z]   ✅ LLM 摘要完成（1143 字符）
+[2026-06-16T15:49:37.932Z]   ✅ 已写入 2026-06-16.md
+[2026-06-16T15:58:08.344Z] 队列: 1 个待处理
+[2026-06-16T15:58:08.423Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-16T15:58:08.524Z]   提取 Q&A: 30 轮
+[2026-06-16T15:58:16.864Z]   ✅ LLM 摘要完成（829 字符）
+[2026-06-16T15:58:16.870Z]   ✅ 已写入 2026-06-16.md
+[2026-06-16T16:00:17.191Z] 队列: 1 个待处理
+[2026-06-16T16:00:17.328Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-16T16:00:18.031Z]   提取 Q&A: 43 轮
+[2026-06-16T16:00:27.473Z]   ✅ LLM 摘要完成（893 字符）
+[2026-06-16T16:00:27.476Z]   ✅ 已写入 2026-06-17.md
+[2026-06-16T16:06:20.241Z] 队列: 1 个待处理
+[2026-06-16T16:06:20.307Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-16T16:06:20.424Z]   提取 Q&A: 31 轮
+[2026-06-16T16:06:38.230Z]   ✅ LLM 摘要完成（1710 字符）
+[2026-06-16T16:06:38.256Z]   ✅ 已写入 2026-06-17.md
+[2026-06-16T16:08:56.878Z] 队列: 1 个待处理
+[2026-06-16T16:08:56.925Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-16T16:08:56.997Z]   提取 Q&A: 32 轮
+[2026-06-16T16:09:11.315Z]   ✅ LLM 摘要完成（1049 字符）
+[2026-06-16T16:09:11.319Z]   ✅ 已写入 2026-06-17.md
+[2026-06-16T16:33:10.652Z] 队列: 1 个待处理
+[2026-06-16T16:33:10.702Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-16T16:33:10.757Z]   提取 Q&A: 44 轮
+[2026-06-16T16:33:19.829Z]   ✅ LLM 摘要完成（820 字符）
+[2026-06-16T16:33:19.834Z]   ✅ 已写入 2026-06-17.md
+[2026-06-16T16:35:29.084Z] 队列: 1 个待处理
+[2026-06-16T16:35:29.138Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-16T16:35:29.215Z]   提取 Q&A: 44 轮
+[2026-06-16T16:35:38.614Z]   ✅ LLM 摘要完成（739 字符）
+[2026-06-16T16:35:38.617Z]   ✅ 已写入 2026-06-17.md
+[2026-06-17T00:00:49.943Z] 队列: 1 个待处理
+[2026-06-17T00:00:50.041Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-17T00:00:50.202Z]   提取 Q&A: 45 轮
+[2026-06-17T00:00:51.062Z]   ✅ 已写入 2026-06-17.md (fallback)
+[2026-06-17T07:51:46.669Z] 队列: 1 个待处理
+[2026-06-17T07:51:46.749Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-17T07:51:46.912Z]   提取 Q&A: 33 轮
+[2026-06-17T07:51:58.105Z]   ✅ LLM 摘要完成（936 字符）
+[2026-06-17T07:51:58.108Z]   ✅ 已写入 2026-06-17.md
+[2026-06-17T16:00:40.006Z] 队列: 1 个待处理
+[2026-06-17T16:00:40.083Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-17T16:00:40.210Z]   提取 Q&A: 45 轮
+[2026-06-17T16:00:48.013Z]   ✅ LLM 摘要完成（571 字符）
+[2026-06-17T16:00:48.023Z]   ✅ 已写入 2026-06-18.md
+[2026-06-18T00:00:57.799Z] 队列: 1 个待处理
+[2026-06-18T00:00:57.872Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-18T00:00:58.049Z]   提取 Q&A: 46 轮
+[2026-06-18T00:01:12.209Z]   ✅ LLM 摘要完成（833 字符）
+[2026-06-18T00:01:12.220Z]   ✅ 已写入 2026-06-18.md
+[2026-06-18T03:48:10.495Z] 队列: 1 个待处理
+[2026-06-18T03:48:10.589Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-18T03:48:10.782Z]   提取 Q&A: 35 轮
+[2026-06-18T03:48:22.882Z]   ✅ LLM 摘要完成（981 字符）
+[2026-06-18T03:48:22.886Z]   ✅ 已写入 2026-06-18.md
+[2026-06-18T10:00:19.379Z] 队列: 1 个待处理
+[2026-06-18T10:00:19.451Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-18T10:00:19.670Z]   提取 Q&A: 36 轮
+[2026-06-18T10:00:29.997Z]   ✅ LLM 摘要完成（1005 字符）
+[2026-06-18T10:00:30.009Z]   ✅ 已写入 2026-06-18.md
+[2026-06-18T16:00:22.723Z] 队列: 1 个待处理
+[2026-06-18T16:00:22.814Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-18T16:00:22.947Z]   提取 Q&A: 46 轮
+[2026-06-18T16:00:29.192Z]   ✅ LLM 摘要完成（638 字符）
+[2026-06-18T16:00:29.193Z]   ✅ 已写入 2026-06-19.md
+[2026-06-18T16:32:31.224Z] 队列: 1 个待处理
+[2026-06-18T16:32:31.284Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-18T16:32:31.375Z]   提取 Q&A: 47 轮
+[2026-06-18T16:32:36.279Z]   ✅ LLM 摘要完成（592 字符）
+[2026-06-18T16:32:36.282Z]   ✅ 已写入 2026-06-19.md
+[2026-06-19T00:00:42.381Z] 队列: 1 个待处理
+[2026-06-19T00:00:42.451Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-19T00:00:42.562Z]   提取 Q&A: 48 轮
+[2026-06-19T00:00:49.250Z]   ✅ LLM 摘要完成（727 字符）
+[2026-06-19T00:00:49.263Z]   ✅ 已写入 2026-06-19.md
+[2026-06-19T03:17:59.344Z] 队列: 1 个待处理
+[2026-06-19T03:17:59.406Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-19T03:17:59.618Z]   提取 Q&A: 37 轮
+[2026-06-19T03:18:07.874Z]   ✅ LLM 摘要完成（841 字符）
+[2026-06-19T03:18:07.879Z]   ✅ 已写入 2026-06-19.md
+[2026-06-19T16:00:25.646Z] 队列: 1 个待处理
+[2026-06-19T16:00:25.740Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-19T16:00:25.860Z]   提取 Q&A: 48 轮
+[2026-06-19T16:00:32.576Z]   ✅ LLM 摘要完成（657 字符）
+[2026-06-19T16:00:32.588Z]   ✅ 已写入 2026-06-20.md
+[2026-06-19T16:31:15.232Z] 队列: 1 个待处理
+[2026-06-19T16:31:15.277Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-19T16:31:15.372Z]   提取 Q&A: 48 轮
+[2026-06-19T16:31:22.140Z]   ✅ LLM 摘要完成（723 字符）
+[2026-06-19T16:31:22.145Z]   ✅ 已写入 2026-06-20.md
+[2026-06-20T00:00:45.808Z] 队列: 1 个待处理
+[2026-06-20T00:00:45.869Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-20T00:00:45.999Z]   提取 Q&A: 49 轮
+[2026-06-20T00:00:52.827Z]   ✅ LLM 摘要完成（870 字符）
+[2026-06-20T00:00:52.838Z]   ✅ 已写入 2026-06-20.md
+[2026-06-20T03:18:16.281Z] 队列: 1 个待处理
+[2026-06-20T03:18:16.355Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-20T03:18:16.560Z]   提取 Q&A: 38 轮
+[2026-06-20T03:18:23.899Z]   ✅ LLM 摘要完成（790 字符）
+[2026-06-20T03:18:23.906Z]   ✅ 已写入 2026-06-20.md
+[2026-06-20T14:48:21.293Z] 队列: 1 个待处理
+[2026-06-20T14:48:21.379Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-20T14:48:21.635Z]   提取 Q&A: 39 轮
+[2026-06-20T14:48:31.371Z]   ✅ LLM 摘要完成（742 字符）
+[2026-06-20T14:48:31.383Z]   ✅ 已写入 2026-06-20.md
+[2026-06-20T16:00:31.580Z] 队列: 1 个待处理
+[2026-06-20T16:00:31.674Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-20T16:00:31.785Z]   提取 Q&A: 49 轮
+[2026-06-20T16:00:46.000Z]   ✅ LLM 摘要完成（575 字符）
+[2026-06-20T16:00:46.001Z]   ✅ 已写入 2026-06-21.md
+[2026-06-20T16:30:36.412Z] 队列: 1 个待处理
+[2026-06-20T16:30:36.502Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-20T16:30:36.725Z]   提取 Q&A: 49 轮
+[2026-06-20T16:30:41.732Z]   ✅ LLM 摘要完成（742 字符）
+[2026-06-20T16:30:41.735Z]   ✅ 已写入 2026-06-21.md
+[2026-06-21T00:00:38.451Z] 队列: 1 个待处理
+[2026-06-21T00:00:38.527Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-21T00:00:38.686Z]   提取 Q&A: 50 轮
+[2026-06-21T00:00:45.106Z]   ✅ LLM 摘要完成（677 字符）
+[2026-06-21T00:00:45.129Z]   ✅ 已写入 2026-06-21.md
+[2026-06-21T16:00:39.724Z] 队列: 1 个待处理
+[2026-06-21T16:00:39.819Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-21T16:00:40.051Z]   提取 Q&A: 50 轮
+[2026-06-21T16:00:46.412Z]   ✅ LLM 摘要完成（825 字符）
+[2026-06-21T16:00:46.414Z]   ✅ 已写入 2026-06-22.md
+[2026-06-21T16:30:29.910Z] 队列: 1 个待处理
+[2026-06-21T16:30:29.976Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-21T16:30:30.062Z]   提取 Q&A: 50 轮
+[2026-06-21T16:30:36.267Z]   ✅ LLM 摘要完成（778 字符）
+[2026-06-21T16:30:36.270Z]   ✅ 已写入 2026-06-22.md
+[2026-06-21T16:30:54.843Z] 队列: 1 个待处理
+[2026-06-21T16:30:54.860Z] ▶ 处理 session=4c23649a hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\4c23649a-56cc-4a78-bd1b-b35fe3a55e32.jsonl
+[2026-06-21T16:30:54.882Z]   提取 Q&A: 1 轮
+[2026-06-21T16:31:06.432Z]   ✅ LLM 摘要完成（348 字符）
+[2026-06-21T16:31:06.434Z]   ✅ 已写入 2026-06-22.md
+[2026-06-21T16:50:20.062Z] 队列: 1 个待处理
+[2026-06-21T16:50:20.179Z] ▶ 处理 session=4c23649a hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\4c23649a-56cc-4a78-bd1b-b35fe3a55e32.jsonl
+[2026-06-21T16:50:20.248Z]   提取 Q&A: 3 轮
+[2026-06-21T16:50:31.068Z]   ✅ LLM 摘要完成（624 字符）
+[2026-06-21T16:50:31.070Z]   ✅ 已写入 2026-06-22.md
+[2026-06-21T17:11:01.773Z] 队列: 1 个待处理
+[2026-06-21T17:11:01.839Z] ▶ 处理 session=4c23649a hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\4c23649a-56cc-4a78-bd1b-b35fe3a55e32.jsonl
+[2026-06-21T17:11:01.883Z]   提取 Q&A: 4 轮
+[2026-06-21T17:11:07.946Z]   ✅ LLM 摘要完成（674 字符）
+[2026-06-21T17:11:07.957Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T00:06:40.028Z] 🚀 summarize-worker 启动
+[2026-06-22T00:06:40.031Z]   ME_OS_ROOT: E:\Desktop\me-os
+[2026-06-22T00:06:40.031Z]   DAILY_DIR:  E:\Desktop\me-os\memory\daily
+[2026-06-22T00:06:40.031Z]   QUEUE_DIR:  E:\Desktop\me-os\routines\save session\queue
+[2026-06-22T00:06:40.031Z]   模型:       MiniMax-M3-highspeed
+[2026-06-22T00:06:40.031Z]   端点:       https://api.minimaxi.com/anthropic
+[2026-06-22T00:06:40.032Z] 👀 监听 queue/ 中...
+[2026-06-22T00:07:26.989Z] 队列: 1 个待处理
+[2026-06-22T00:07:27.023Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-22T00:07:27.063Z]   提取 Q&A: 50 轮
+[2026-06-22T00:07:38.663Z]   ✅ LLM 摘要完成（843 字符）
+[2026-06-22T00:07:38.682Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T00:07:41.139Z] 队列: 1 个待处理
+[2026-06-22T00:07:41.155Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-22T00:07:41.193Z]   提取 Q&A: 51 轮
+[2026-06-22T00:07:46.990Z]   ✅ LLM 摘要完成（631 字符）
+[2026-06-22T00:07:46.991Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T00:07:53.474Z] 队列: 1 个待处理
+[2026-06-22T00:07:53.493Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-22T00:07:53.532Z]   提取 Q&A: 52 轮
+[2026-06-22T00:07:58.392Z]   ✅ LLM 摘要完成（557 字符）
+[2026-06-22T00:07:58.392Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T00:08:07.763Z] 队列: 1 个待处理
+[2026-06-22T00:08:07.784Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-22T00:08:07.823Z]   提取 Q&A: 53 轮
+[2026-06-22T00:08:14.555Z]   ✅ LLM 摘要完成（772 字符）
+[2026-06-22T00:08:14.555Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T01:21:25.698Z] 队列: 1 个待处理
+[2026-06-22T01:21:25.786Z] ▶ 处理 session=4c23649a hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\4c23649a-56cc-4a78-bd1b-b35fe3a55e32.jsonl
+[2026-06-22T01:21:25.817Z]   提取 Q&A: 5 轮
+[2026-06-22T01:21:32.756Z]   ✅ LLM 摘要完成（714 字符）
+[2026-06-22T01:21:32.765Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T01:29:09.045Z] 队列: 1 个待处理
+[2026-06-22T01:29:09.056Z] ▶ 处理 session=4c23649a hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\4c23649a-56cc-4a78-bd1b-b35fe3a55e32.jsonl
+[2026-06-22T01:29:09.068Z]   提取 Q&A: 6 轮
+[2026-06-22T01:29:15.941Z]   ✅ LLM 摘要完成（960 字符）
+[2026-06-22T01:29:15.943Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T01:43:30.745Z] 队列: 1 个待处理
+[2026-06-22T01:43:30.762Z] ▶ 处理 session=4c23649a hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\4c23649a-56cc-4a78-bd1b-b35fe3a55e32.jsonl
+[2026-06-22T01:43:30.775Z]   提取 Q&A: 7 轮
+[2026-06-22T01:43:37.638Z]   ✅ LLM 摘要完成（916 字符）
+[2026-06-22T01:43:37.638Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T01:55:11.209Z] 队列: 1 个待处理
+[2026-06-22T01:55:11.224Z] ▶ 处理 session=4c23649a hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\4c23649a-56cc-4a78-bd1b-b35fe3a55e32.jsonl
+[2026-06-22T01:55:11.239Z]   提取 Q&A: 8 轮
+[2026-06-22T01:55:20.984Z]   ✅ LLM 摘要完成（1025 字符）
+[2026-06-22T01:55:20.985Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T02:20:20.335Z] 队列: 1 个待处理
+[2026-06-22T02:20:20.349Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-22T02:20:20.426Z]   提取 Q&A: 40 轮
+[2026-06-22T02:20:29.658Z]   ✅ LLM 摘要完成（932 字符）
+[2026-06-22T02:20:29.659Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T04:15:49.602Z] 队列: 1 个待处理
+[2026-06-22T04:15:49.618Z] ▶ 处理 session=4c23649a hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\4c23649a-56cc-4a78-bd1b-b35fe3a55e32.jsonl
+[2026-06-22T04:15:49.642Z]   提取 Q&A: 9 轮
+[2026-06-22T04:15:59.828Z]   ✅ LLM 摘要完成（967 字符）
+[2026-06-22T04:15:59.840Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T04:19:40.964Z] 队列: 1 个待处理
+[2026-06-22T04:19:40.976Z] ▶ 处理 session=4c23649a hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\4c23649a-56cc-4a78-bd1b-b35fe3a55e32.jsonl
+[2026-06-22T04:19:40.990Z]   提取 Q&A: 10 轮
+[2026-06-22T04:19:48.258Z]   ✅ LLM 摘要完成（766 字符）
+[2026-06-22T04:19:48.259Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T04:29:31.444Z] 队列: 1 个待处理
+[2026-06-22T04:29:31.457Z] ▶ 处理 session=4c23649a hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\4c23649a-56cc-4a78-bd1b-b35fe3a55e32.jsonl
+[2026-06-22T04:29:31.477Z]   提取 Q&A: 11 轮
+[2026-06-22T04:29:38.724Z]   ✅ LLM 摘要完成（739 字符）
+[2026-06-22T04:29:38.745Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T08:52:26.712Z] 队列: 1 个待处理
+[2026-06-22T08:52:26.777Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-22T08:52:26.867Z]   提取 Q&A: 41 轮
+[2026-06-22T08:52:44.150Z]   ✅ LLM 摘要完成（1007 字符）
+[2026-06-22T08:52:44.158Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T10:48:14.902Z] 队列: 1 个待处理
+[2026-06-22T10:48:14.944Z] ▶ 处理 session=5fc34dc2 hook=Stop transcript=C:\Users\16008\.claude\projects\e--Desktop-video-subtitle-remover-1-4-0\5fc34dc2-8e5e-4e8d-afed-1e0ddf8f5ff7.jsonl
+[2026-06-22T10:48:14.952Z]   提取 Q&A: 0 轮
+[2026-06-22T10:48:14.958Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T10:48:40.248Z] 队列: 1 个待处理
+[2026-06-22T10:48:40.262Z] ▶ 处理 session=5fc34dc2 hook=Stop transcript=C:\Users\16008\.claude\projects\e--Desktop-video-subtitle-remover-1-4-0\5fc34dc2-8e5e-4e8d-afed-1e0ddf8f5ff7.jsonl
+[2026-06-22T10:48:40.265Z]   提取 Q&A: 0 轮
+[2026-06-22T10:48:40.267Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T10:49:24.286Z] 队列: 1 个待处理
+[2026-06-22T10:49:24.299Z] ▶ 处理 session=5fc34dc2 hook=Stop transcript=C:\Users\16008\.claude\projects\e--Desktop-video-subtitle-remover-1-4-0\5fc34dc2-8e5e-4e8d-afed-1e0ddf8f5ff7.jsonl
+[2026-06-22T10:49:24.302Z]   提取 Q&A: 0 轮
+[2026-06-22T10:49:24.306Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T10:52:40.301Z] 队列: 1 个待处理
+[2026-06-22T10:52:40.316Z] ▶ 处理 session=5fc34dc2 hook=Stop transcript=C:\Users\16008\.claude\projects\e--Desktop-video-subtitle-remover-1-4-0\5fc34dc2-8e5e-4e8d-afed-1e0ddf8f5ff7.jsonl
+[2026-06-22T10:52:40.321Z]   提取 Q&A: 0 轮
+[2026-06-22T10:52:40.322Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T10:59:16.542Z] 队列: 1 个待处理
+[2026-06-22T10:59:16.568Z] ▶ 处理 session=5fc34dc2 hook=Stop transcript=C:\Users\16008\.claude\projects\e--Desktop-video-subtitle-remover-1-4-0\5fc34dc2-8e5e-4e8d-afed-1e0ddf8f5ff7.jsonl
+[2026-06-22T10:59:16.608Z]   提取 Q&A: 0 轮
+[2026-06-22T10:59:16.610Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T11:16:27.805Z] 队列: 1 个待处理
+[2026-06-22T11:16:27.825Z] ▶ 处理 session=5fc34dc2 hook=Stop transcript=C:\Users\16008\.claude\projects\e--Desktop-video-subtitle-remover-1-4-0\5fc34dc2-8e5e-4e8d-afed-1e0ddf8f5ff7.jsonl
+[2026-06-22T11:16:27.832Z]   提取 Q&A: 0 轮
+[2026-06-22T11:16:27.835Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T11:17:23.274Z] 队列: 1 个待处理
+[2026-06-22T11:17:23.291Z] ▶ 处理 session=5fc34dc2 hook=Stop transcript=C:\Users\16008\.claude\projects\e--Desktop-video-subtitle-remover-1-4-0\5fc34dc2-8e5e-4e8d-afed-1e0ddf8f5ff7.jsonl
+[2026-06-22T11:17:23.296Z]   提取 Q&A: 0 轮
+[2026-06-22T11:17:23.298Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T11:17:41.314Z] 队列: 1 个待处理
+[2026-06-22T11:17:41.331Z] ▶ 处理 session=5fc34dc2 hook=Stop transcript=C:\Users\16008\.claude\projects\e--Desktop-video-subtitle-remover-1-4-0\5fc34dc2-8e5e-4e8d-afed-1e0ddf8f5ff7.jsonl
+[2026-06-22T11:17:41.712Z]   提取 Q&A: 0 轮
+[2026-06-22T11:17:41.714Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T11:18:56.931Z] 队列: 1 个待处理
+[2026-06-22T11:18:56.945Z] ▶ 处理 session=5fc34dc2 hook=Stop transcript=C:\Users\16008\.claude\projects\e--Desktop-video-subtitle-remover-1-4-0\5fc34dc2-8e5e-4e8d-afed-1e0ddf8f5ff7.jsonl
+[2026-06-22T11:18:56.949Z]   提取 Q&A: 0 轮
+[2026-06-22T11:18:56.951Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T11:21:59.415Z] 队列: 1 个待处理
+[2026-06-22T11:21:59.432Z] ▶ 处理 session=5fc34dc2 hook=Stop transcript=C:\Users\16008\.claude\projects\e--Desktop-video-subtitle-remover-1-4-0\5fc34dc2-8e5e-4e8d-afed-1e0ddf8f5ff7.jsonl
+[2026-06-22T11:21:59.453Z]   提取 Q&A: 0 轮
+[2026-06-22T11:21:59.455Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T11:29:07.595Z] 队列: 1 个待处理
+[2026-06-22T11:29:07.683Z] ▶ 处理 session=5fc34dc2 hook=Stop transcript=C:\Users\16008\.claude\projects\e--Desktop-video-subtitle-remover-1-4-0\5fc34dc2-8e5e-4e8d-afed-1e0ddf8f5ff7.jsonl
+[2026-06-22T11:29:07.701Z]   提取 Q&A: 0 轮
+[2026-06-22T11:29:07.704Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T11:31:03.888Z] 队列: 1 个待处理
+[2026-06-22T11:31:03.908Z] ▶ 处理 session=5fc34dc2 hook=Stop transcript=C:\Users\16008\.claude\projects\e--Desktop-video-subtitle-remover-1-4-0\5fc34dc2-8e5e-4e8d-afed-1e0ddf8f5ff7.jsonl
+[2026-06-22T11:31:04.041Z]   提取 Q&A: 0 轮
+[2026-06-22T11:31:04.044Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T11:33:17.796Z] 队列: 1 个待处理
+[2026-06-22T11:33:17.827Z] ▶ 处理 session=5fc34dc2 hook=Stop transcript=C:\Users\16008\.claude\projects\e--Desktop-video-subtitle-remover-1-4-0\5fc34dc2-8e5e-4e8d-afed-1e0ddf8f5ff7.jsonl
+[2026-06-22T11:33:17.845Z]   提取 Q&A: 0 轮
+[2026-06-22T11:33:17.848Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T12:46:57.211Z] 队列: 1 个待处理
+[2026-06-22T12:46:57.278Z] ▶ 处理 session=8e03d813 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\8e03d813-b41c-4ec9-83db-6a8fa7c9b298.jsonl
+[2026-06-22T12:46:57.292Z]   提取 Q&A: 2 轮
+[2026-06-22T12:47:00.190Z]   ✅ LLM 摘要完成（333 字符）
+[2026-06-22T12:47:00.199Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T12:50:43.358Z] 队列: 1 个待处理
+[2026-06-22T12:50:43.377Z] ▶ 处理 session=8e03d813 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\8e03d813-b41c-4ec9-83db-6a8fa7c9b298.jsonl
+[2026-06-22T12:50:43.384Z]   提取 Q&A: 3 轮
+[2026-06-22T12:50:49.687Z]   ✅ LLM 摘要完成（506 字符）
+[2026-06-22T12:50:49.687Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T12:51:41.854Z] 队列: 1 个待处理
+[2026-06-22T12:51:41.867Z] ▶ 处理 session=8e03d813 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\8e03d813-b41c-4ec9-83db-6a8fa7c9b298.jsonl
+[2026-06-22T12:51:41.873Z]   提取 Q&A: 4 轮
+[2026-06-22T12:51:49.557Z]   ✅ LLM 摘要完成（627 字符）
+[2026-06-22T12:51:49.558Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T12:56:42.278Z] 队列: 1 个待处理
+[2026-06-22T12:56:42.292Z] ▶ 处理 session=8e03d813 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\8e03d813-b41c-4ec9-83db-6a8fa7c9b298.jsonl
+[2026-06-22T12:56:42.302Z]   提取 Q&A: 4 轮
+[2026-06-22T12:56:50.121Z]   ✅ LLM 摘要完成（594 字符）
+[2026-06-22T12:56:50.121Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T13:02:48.829Z] 队列: 1 个待处理
+[2026-06-22T13:02:48.852Z] ▶ 处理 session=8e03d813 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\8e03d813-b41c-4ec9-83db-6a8fa7c9b298.jsonl
+[2026-06-22T13:02:48.860Z]   提取 Q&A: 5 轮
+[2026-06-22T13:02:58.569Z]   ✅ LLM 摘要完成（736 字符）
+[2026-06-22T13:02:58.571Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T13:06:10.899Z] 队列: 1 个待处理
+[2026-06-22T13:06:10.915Z] ▶ 处理 session=8e03d813 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\8e03d813-b41c-4ec9-83db-6a8fa7c9b298.jsonl
+[2026-06-22T13:06:10.928Z]   提取 Q&A: 5 轮
+[2026-06-22T13:06:25.029Z]   ✅ LLM 摘要完成（716 字符）
+[2026-06-22T13:06:25.031Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T14:25:42.465Z] 队列: 1 个待处理
+[2026-06-22T14:25:42.495Z] ▶ 处理 session=ef955a94 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\ef955a94-9757-408f-b7cc-ea07d14c1dcd.jsonl
+[2026-06-22T14:25:42.503Z]   提取 Q&A: 0 轮
+[2026-06-22T14:25:42.519Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T15:20:02.265Z] 队列: 1 个待处理
+[2026-06-22T15:20:02.292Z] ▶ 处理 session=492af43f hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\492af43f-8f39-4820-805c-7028aa310ba9.jsonl
+[2026-06-22T15:20:02.304Z]   提取 Q&A: 2 轮
+[2026-06-22T15:20:15.728Z]   ✅ LLM 摘要完成（421 字符）
+[2026-06-22T15:20:15.730Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T15:34:07.311Z] 队列: 1 个待处理
+[2026-06-22T15:34:07.337Z] ▶ 处理 session=492af43f hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\492af43f-8f39-4820-805c-7028aa310ba9.jsonl
+[2026-06-22T15:34:07.350Z]   提取 Q&A: 3 轮
+[2026-06-22T15:34:11.330Z]   ✅ LLM 摘要完成（518 字符）
+[2026-06-22T15:34:11.332Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T15:37:03.833Z] 队列: 1 个待处理
+[2026-06-22T15:37:03.849Z] ▶ 处理 session=492af43f hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\492af43f-8f39-4820-805c-7028aa310ba9.jsonl
+[2026-06-22T15:37:03.856Z]   提取 Q&A: 4 轮
+[2026-06-22T15:37:10.258Z]   ✅ LLM 摘要完成（497 字符）
+[2026-06-22T15:37:10.258Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T15:47:13.030Z] 队列: 1 个待处理
+[2026-06-22T15:47:13.047Z] ▶ 处理 session=492af43f hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\492af43f-8f39-4820-805c-7028aa310ba9.jsonl
+[2026-06-22T15:47:13.054Z]   提取 Q&A: 5 轮
+[2026-06-22T15:47:19.350Z]   ✅ LLM 摘要完成（672 字符）
+[2026-06-22T15:47:19.351Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T15:56:02.421Z] 🚀 summarize-worker 启动
+[2026-06-22T15:56:02.424Z]   ME_OS_ROOT: E:\Desktop\me-os
+[2026-06-22T15:56:02.424Z]   DAILY_DIR:  E:\Desktop\me-os\memory\daily
+[2026-06-22T15:56:02.424Z]   QUEUE_DIR:  E:\Desktop\me-os\routines\save session\queue
+[2026-06-22T15:56:02.424Z]   模型:       MiniMax-M3-highspeed
+[2026-06-22T15:56:02.424Z]   端点:       https://api.minimaxi.com/anthropic
+[2026-06-22T15:56:02.425Z] 👀 监听 queue/ 中...
+[2026-06-22T15:56:38.857Z] 队列: 1 个待处理
+[2026-06-22T15:56:38.873Z] ▶ 处理 session=492af43f hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\492af43f-8f39-4820-805c-7028aa310ba9.jsonl
+[2026-06-22T15:56:38.886Z]   提取 Q&A: 6 轮
+[2026-06-22T15:56:44.516Z]   ✅ LLM 摘要完成（821 字符）
+[2026-06-22T15:56:44.517Z]   ✅ 已写入 2026-06-22.md
+[2026-06-22T16:00:21.264Z] 队列: 2 个待处理
+[2026-06-22T16:00:21.285Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-22T16:00:21.323Z]   提取 Q&A: 53 轮
+[2026-06-22T16:00:27.731Z]   ✅ LLM 摘要完成（817 字符）
+[2026-06-22T16:00:27.732Z]   ✅ 已写入 2026-06-23.md
+[2026-06-22T16:00:27.747Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-22T16:00:27.796Z]   提取 Q&A: 42 轮
+[2026-06-22T16:01:00.622Z]   ✅ LLM 摘要完成（820 字符）
+[2026-06-22T16:01:00.623Z]   ✅ 已写入 2026-06-23.md
+[2026-06-22T16:35:40.909Z] 队列: 1 个待处理
+[2026-06-22T16:35:40.928Z] ▶ 处理 session=ef955a94 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\ef955a94-9757-408f-b7cc-ea07d14c1dcd.jsonl
+[2026-06-22T16:35:40.936Z]   提取 Q&A: 1 轮
+[2026-06-22T16:35:44.185Z]   ✅ LLM 摘要完成（326 字符）
+[2026-06-22T16:35:44.187Z]   ✅ 已写入 2026-06-23.md
+[2026-06-22T16:35:46.561Z]   📚 Clippings 摘要: 一个Loop是怎么跑起来的——AI自动化7步闭环.md → 2026-06-23 (60 chars)
+[2026-06-22T16:35:46.563Z]   ✅ Clippings 摘要已更新: 2026-06-23.md (+1 条)
+[2026-06-22T17:05:26.918Z] 队列: 1 个待处理
+[2026-06-22T17:05:26.936Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-22T17:05:26.973Z]   提取 Q&A: 54 轮
+[2026-06-22T17:05:34.446Z]   ✅ LLM 摘要完成（839 字符）
+[2026-06-22T17:05:34.447Z]   ✅ 已写入 2026-06-23.md
+[2026-06-23T00:00:33.538Z] 队列: 1 个待处理
+[2026-06-23T00:00:33.585Z] ▶ 处理 session=dd9305a1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\dd9305a1-6e15-4dbc-b782-100cd01ec88a.jsonl
+[2026-06-23T00:00:33.660Z]   提取 Q&A: 55 轮
+[2026-06-23T00:00:39.284Z]   ✅ LLM 摘要完成（779 字符）
+[2026-06-23T00:00:39.285Z]   ✅ 已写入 2026-06-23.md
+[2026-06-23T01:11:22.146Z] 队列: 1 个待处理
+[2026-06-23T01:11:22.191Z] ▶ 处理 session=16ab48b3 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\16ab48b3-dd2a-4ea0-abb1-80e36042d716.jsonl
+[2026-06-23T01:11:22.256Z]   提取 Q&A: 43 轮
+[2026-06-23T01:11:35.346Z]   ✅ LLM 摘要完成（883 字符）
+[2026-06-23T01:11:35.372Z]   ✅ 已写入 2026-06-23.md
+[2026-06-23T13:25:09.320Z] 队列: 1 个待处理
+[2026-06-23T13:25:09.367Z] ▶ 处理 session=2b3875fb hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os--claude-worktrees-iterative-wondering-moore\2b3875fb-37f8-49ef-b70c-9b0e4ec85e3e.jsonl
+[2026-06-23T13:25:09.391Z]   提取 Q&A: 1 轮
+[2026-06-23T13:25:18.949Z]   ✅ LLM 摘要完成（469 字符）
+[2026-06-23T13:25:18.950Z]   ✅ 已写入 2026-06-23.md
+[2026-06-23T13:25:33.172Z] 🚀 summarize-worker 启动
+[2026-06-23T13:25:33.173Z]   ME_OS_ROOT: E:\Desktop\me-os
+[2026-06-23T13:25:33.174Z]   DAILY_DIR:  E:\Desktop\me-os\memory\daily
+[2026-06-23T13:25:33.174Z]   QUEUE_DIR:  E:\Desktop\me-os\routines\save session\queue
+[2026-06-23T13:25:33.174Z]   模型:       MiniMax-M3-highspeed
+[2026-06-23T13:25:33.174Z]   端点:       https://api.minimaxi.com/anthropic
+[2026-06-23T13:25:33.175Z] 👀 监听 queue/ 中...
+[2026-06-23T13:25:47.087Z] 队列: 1 个待处理
+[2026-06-23T13:25:47.104Z] ▶ 处理 session=6f394871 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\6f394871-121d-47be-8972-cd2cd08b3a69.jsonl
+[2026-06-23T13:25:47.111Z]   提取 Q&A: 1 轮
+[2026-06-23T13:25:52.809Z]   ✅ LLM 摘要完成（315 字符）
+[2026-06-23T13:25:52.810Z]   ✅ 已写入 2026-06-23.md
+[2026-06-23T13:26:20.272Z] 队列: 1 个待处理
+[2026-06-23T13:26:20.288Z] ▶ 处理 session=a0c1fed1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\a0c1fed1-6426-4e2d-ba9b-e5770a60c640.jsonl
+[2026-06-23T13:26:20.293Z]   提取 Q&A: 1 轮
+[2026-06-23T13:26:23.636Z]   ✅ LLM 摘要完成（375 字符）
+[2026-06-23T13:26:23.637Z]   ✅ 已写入 2026-06-23.md
+[2026-06-23T13:42:28.261Z] 队列: 1 个待处理
+[2026-06-23T13:42:28.289Z] ▶ 处理 session=2b3875fb hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os--claude-worktrees-iterative-wondering-moore\2b3875fb-37f8-49ef-b70c-9b0e4ec85e3e.jsonl
+[2026-06-23T13:42:28.308Z]   提取 Q&A: 1 轮
+[2026-06-23T13:42:34.006Z]   ✅ LLM 摘要完成（513 字符）
+[2026-06-23T13:42:34.009Z]   ✅ 已写入 2026-06-23.md
+[2026-06-23T13:42:45.941Z] 队列: 1 个待处理
+[2026-06-23T13:42:45.953Z] ▶ 处理 session=982130f2 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\982130f2-08ab-4595-b144-5fdd3cfdcdfe.jsonl
+[2026-06-23T13:42:45.975Z]   提取 Q&A: 3 轮
+[2026-06-23T13:42:52.472Z]   ✅ LLM 摘要完成（863 字符）
+[2026-06-23T13:42:52.474Z]   ✅ 已写入 2026-06-23.md
+[2026-06-23T13:43:26.662Z] 队列: 1 个待处理
+[2026-06-23T13:43:26.680Z] ▶ 处理 session=a0c1fed1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\a0c1fed1-6426-4e2d-ba9b-e5770a60c640.jsonl
+[2026-06-23T13:43:26.687Z]   提取 Q&A: 3 轮
+[2026-06-23T13:43:37.752Z]   ✅ LLM 摘要完成（696 字符）
+[2026-06-23T13:43:37.752Z]   ✅ 已写入 2026-06-23.md
+[2026-06-23T13:59:03.005Z] 队列: 1 个待处理
+[2026-06-23T13:59:03.045Z] ▶ 处理 session=a0c1fed1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\a0c1fed1-6426-4e2d-ba9b-e5770a60c640.jsonl
+[2026-06-23T13:59:03.057Z]   提取 Q&A: 4 轮
+[2026-06-23T13:59:08.567Z]   ✅ LLM 摘要完成（582 字符）
+[2026-06-23T13:59:08.586Z]   ✅ 已写入 2026-06-23.md
+[2026-06-23T14:03:17.554Z] 队列: 1 个待处理
+[2026-06-23T14:03:17.571Z] ▶ 处理 session=a0c1fed1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\a0c1fed1-6426-4e2d-ba9b-e5770a60c640.jsonl
+[2026-06-23T14:03:17.579Z]   提取 Q&A: 5 轮
+[2026-06-23T14:03:24.982Z]   ✅ LLM 摘要完成（795 字符）
+[2026-06-23T14:03:24.984Z]   ✅ 已写入 2026-06-23.md
+[2026-06-23T14:09:14.676Z] 队列: 1 个待处理
+[2026-06-23T14:09:14.695Z] ▶ 处理 session=982130f2 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\982130f2-08ab-4595-b144-5fdd3cfdcdfe.jsonl
+[2026-06-23T14:09:14.734Z]   提取 Q&A: 3 轮
+[2026-06-23T14:09:23.726Z]   ✅ LLM 摘要完成（651 字符）
+[2026-06-23T14:09:23.727Z]   ✅ 已写入 2026-06-23.md
+[2026-06-23T14:18:51.050Z] 队列: 1 个待处理
+[2026-06-23T14:18:51.064Z] ▶ 处理 session=a0c1fed1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\a0c1fed1-6426-4e2d-ba9b-e5770a60c640.jsonl
+[2026-06-23T14:18:51.076Z]   提取 Q&A: 6 轮
+[2026-06-23T14:18:58.241Z]   ✅ LLM 摘要完成（833 字符）
+[2026-06-23T14:18:58.242Z]   ✅ 已写入 2026-06-23.md
+[2026-06-23T14:22:32.171Z] 队列: 1 个待处理
+[2026-06-23T14:22:32.183Z] ▶ 处理 session=a0c1fed1 hook=Stop transcript=C:\Users\16008\.claude\projects\E--Desktop-me-os\a0c1fed1-6426-4e2d-ba9b-e5770a60c640.jsonl
+[2026-06-23T14:22:32.194Z]   提取 Q&A: 7 轮
+[2026-06-23T14:22:37.955Z]   ✅ LLM 摘要完成（683 字符）
+[2026-06-23T14:22:37.955Z]   ✅ 已写入 2026-06-23.md

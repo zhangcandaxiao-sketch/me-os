@@ -1,0 +1,137 @@
+{
+  "topics": [
+    {
+      "id": "clippings-path",
+      "type": "preference",
+      "headline": "飞书图片直接原文保存到指定 Clippings 目录",
+      "content": "飞书/链接/图片素材统一原样保存到 E:\\Desktop\\大灿的知识库\\Clippings（已从 kb/clippings 纠正）。包含 Noah Brier AI 工作流、寄生创业、鹤岗买房、小红书副业、ProductHunt、FDE 国内落地、AI 时代别当乙方、海葵 AI Agent JD、握刀的手镜像效应、生产型 vs 消费型、Obscura 无头浏览器等主题。FDE 案例明确按用户要求保留原文风格而非总结式改写。",
+      "confidence": "high",
+      "evidence": "FDE 那篇按用户要求从总结改回保留原文风格"
+    },
+    {
+      "id": "path-sync",
+      "type": "preference",
+      "headline": "记忆/索引三处路径同步规则",
+      "content": "路径变更须同步更新 LONG-TERM.md、新建独立 memory 笔记（如 clippings_save_location.md）、MEMORY.md 索引三处，确保检索一致性。本次已对 Clippings 路径完成三处同步。",
+      "confidence": "high",
+      "evidence": "改了记忆里图片和 AI 资料保存路径到 Clippings（含 LONG-TERM.md、新增 clippings_save_location.md、MEMORY.md 索引）"
+    },
+    {
+      "id": "batch-fail-handling",
+      "type": "preference",
+      "headline": "批处理失败时降级为前台可见模式",
+      "content": "闲鱼抓取遇风控 captcha 时，改为前台窗口模式（--window foreground --site-session persistent），超时 90s→180s，给用户留出手动过验证码的时间；提示文案改为'检查弹窗是否有滑块'。早期 429 速率限制靠重发解决。",
+      "confidence": "high",
+      "evidence": "确认是阿里风控 captcha 拦截而非接口/商品问题；将 xianyu-paqu 技能改为前台窗口模式"
+    },
+    {
+      "id": "xianyu-paqu-skill",
+      "type": "capability",
+      "headline": "闲鱼抓取技能升级含文案润色",
+      "content": "xianyu-paqu 技能从后台模式改为前台窗口模式并新增'文案润色(必做)'章节，按卖点/时效/买家心理规则改写商品标题和描述以避免平台降权。SKILL.md 已加 frontmatter 描述、异常表调整、润色规则章节。",
+      "confidence": "high",
+      "evidence": "在 SKILL.md 中新增文案润色(必做)章节，要求 Claude 按卖点/时效/买家心理规则改写"
+    },
+    {
+      "id": "quark-baocun",
+      "type": "capability",
+      "headline": "夸克网盘批量转存与抓取",
+      "content": "通过夸克 Bridge 串行转存分享链接到当日文件夹（如 2026-06-11/、2026-06-08/），需 Chrome + 扩展常驻防止 disconnected。高考语文答案估分 save_count 45,420、志愿填报大数据 6,261 成功入库；动漫/剧集 13/13 全部成功共 198 个文件落入 2026-06-11/。已知形近字缺陷：翘楚→Q-楚、盗妖行→D 弹药箱、驭灵师→Y駕…。",
+      "confidence": "high",
+      "evidence": "13/13 全部成功，共 198 个文件落入 2026-06-11/"
+    },
+    {
+      "id": "xianyu-quark-bridge",
+      "type": "capability",
+      "headline": "opencli 闲鱼抓取与夸克 Bridge 转存链路",
+      "content": "闲鱼工程师电子资料 957802254502 抓取成功；931679768004、941194734752（光刻机资料）、1043321750721（四级词汇）多次接口超时 EMPTY_RESULT::TIMEOUT，疑风控/限流，待稍后再试。已请用户提供前台窗口模式复跑验证。",
+      "confidence": "high",
+      "evidence": "闲鱼 941194734752（光刻机资料）和 1043321750721（四级词汇高频词）连续多次接口超时"
+    },
+    {
+      "id": "night-dreaming-pipeline",
+      "type": "methodology",
+      "headline": "每晚记忆总结 5 步结构化流水线",
+      "content": "night dreaming 升级为 5 步流水线：清洗→冲突检测→主题聚合→整合重写→验证（支持 --test 模式）。LONG-TERM.md 按主题重构；决策=不迁 mm CLI、5 阶段渐进式实施、只生成不推送、迭代保留进化轨迹。已修复 step 6 typo、主题重复、重复 prepend、版本倒退、topify id 复用、元信息 banner 重复（banner 重复尚未修复）。",
+      "confidence": "high",
+      "evidence": "升级 5 步流水线（清洗→冲突检测→主题聚合→整合重写→验证），跑通基础流程后修复多个关键 bug"
+    },
+    {
+      "id": "daily-summary-7steps",
+      "type": "methodology",
+      "headline": "会话摘要与早报按原样推送",
+      "content": "save_session_summary.py 已落档 18 条会话摘要到 2026-06-01.md；早报支持按原样推送多日（06-05/06-06/06-07/06-08/06-09/06-10），遇 429 速率限制靠重发解决。AI News Daily 2026-06-01 33 篇已存 Clippings。",
+      "confidence": "high",
+      "evidence": "原样推送早报 2026-06-05/06-06/06-07/06-08/06-09/06-10 共 6 天"
+    },
+    {
+      "id": "nightly-compress-cron",
+      "type": "fact",
+      "headline": "00:00 定时执行 nightly-compress.js",
+      "content": "设置每天 00:00 执行 node routines/nightly-compress.js 定时任务，任务 id cd758ee2。",
+      "confidence": "high",
+      "evidence": "设置每天 00:00 执行 node routines/nightly-compress.js 定时任务"
+    },
+    {
+      "id": "youtube-download",
+      "type": "capability",
+      "headline": "YouTube 视频下载能力盘点",
+      "content": "盘点三层 YouTube 下载能力：MCP claude-video-vision 走 yt-dlp 内置取流、yt-dlp CLI、系统级 youtube-dl；无项目自建 skill。yt-dlp 默认抓取被 bot 拦截，需 --flat-playlist 兜底；本次 0Vxf3x6g3Z8 下载需 cookies.txt（Netscape 格式）从 Chrome/Firefox/Edge 导出。",
+      "confidence": "high",
+      "evidence": "先盘点三层可下载 YouTube 的能力，确认无项目自建 skill"
+    },
+    {
+      "id": "english-teacher-role",
+      "type": "project",
+      "headline": "英语学习老师 AI 编程英语课程",
+      "content": "用户已过六级，启动 Lesson 1（AI 核心词汇 10 词：inference、prompt、token、embedding、fine-tune、hallucination、context window、benchmark、fine-tuning、RAG/pipeline）。批改 A/B/C/D 四句英文，A 评 90、D 评 75，纠正冠词/地道用词/拼写错误。soul 文件 agent/英语学习老师/soul.md 等三份均为 0 字节。",
+      "confidence": "high",
+      "evidence": "方向定在 AI 编程领域英语，陆续发了 A/B/C/D 四句英文让我批改"
+    },
+    {
+      "id": "jakadofsky-jet-engines",
+      "type": "project",
+      "headline": "Jakadofsky 喷气发动机 YouTube 频道归档",
+      "content": "目标路径 E:\\Desktop\\Jakadofsky jet engines；按官方频道 + DARPA/Pro X 关联筛选出 Top5 最相关视频（已确认 lbz2y2U0_xA，后 4 个 ID 未完整摘录）；扫描命中 30+ 个 Jakadofsky 视频。cookies.txt 已就位，目录框架已建但内容仍空待回填。",
+      "confidence": "high",
+      "evidence": "基于 memory 搜索 Jakadofsky jet engines 最相关的 5 个视频"
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "open-2026-06-11-1",
+      "question": "早报 06-08/06-09/06-10 推送后无回复，是否送达成功？",
+      "context": "疑似未送达或用户未确认，需用户确认是否成功接收"
+    },
+    {
+      "id": "open-2026-06-11-2",
+      "question": "用户能否在方案 A（关 Chrome 复提 cookies）和方案 B（导出 cookies.txt 文件）中二选一？",
+      "context": "YouTube 视频 0Vxf3x6g3Z8 下载需有效 cookies，方案 A/B 均待用户回复"
+    },
+    {
+      "id": "open-2026-06-11-3",
+      "question": "agent/英语学习老师/soul.md 等三份 soul 文件的具体内容如何写？",
+      "context": "用户未给出内容，三份 soul 文件均为 0 字节待写入"
+    },
+    {
+      "id": "open-2026-06-11-4",
+      "question": "banner 重复 bug 是否在阶段 3 之前优先修复？",
+      "context": "night dreaming 流水线 banner 重复问题刚发现尚未修复，阶段 3-5 尚未开始"
+    },
+    {
+      "id": "open-2026-06-11-5",
+      "question": "闲鱼 941194734752（光刻机资料）和 1043321750721（四级词汇）是否等风控冷却后重试？",
+      "context": "连续多次接口超时 EMPTY_RESULT::TIMEOUT，疑风控/限流，待稍后再试"
+    },
+    {
+      "id": "open-2026-06-11-6",
+      "question": "Jakadofsky Top5 视频后 4 个完整 ID 是什么？",
+      "context": "Top5 视频 ID 只确认了 lbz2y2U0_xA，其余 4 个 ID 未在摘录中完整确认"
+    },
+    {
+      "id": "open-2026-06-11-7",
+      "question": "微博视频链接无法抓取是否改用截图方式？",
+      "context": "已请用户改发截图但未提供，微博视频链接需登录验证"
+    }
+  ]
+}

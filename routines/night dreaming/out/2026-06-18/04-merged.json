@@ -1,0 +1,64 @@
+{
+  "decisions": [
+    {
+      "candidate_id": "clippings-path",
+      "action": "ignore",
+      "existing_id": "clippings-path",
+      "new_version": 2,
+      "headline": "飞书图片直接原文保存到指定 Clippings 目录",
+      "content": "飞书图片与素材统一原文保存至 Clippings 目录，三处索引同步（path-sync、memory-folder-rule、clippings-content-topics）保持一致。2026-06-18 新信息强化该路径规则，无新增事实。",
+      "change_reason": "新信息与现有 v2 内容一致，属于强化关系，无版本变化",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "nightly-compress-cron",
+      "action": "supersede",
+      "existing_id": "nightly-compress-cron",
+      "new_version": 9,
+      "headline": "00:00 nightly-compress 定时任务修复重建（2026-06-18）",
+      "content": "2026-06-18 完成 nightly-compress 定时任务修复并重建，cron id 变更、过期机制确认，路径空格问题已落地解决。任务于每日 00:00 触发，对当日 Clippings 与记忆目录执行归档与压缩。",
+      "change_reason": "cron 已重建（id 变更、过期机制确认），属于重大结构性变更，需 supersede 至 v9",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "xianyu-paqu-skill",
+      "action": "update",
+      "existing_id": "xianyu-paqu-skill",
+      "new_version": 6,
+      "headline": "闲鱼抓取持续超时需 skill 补刀润色（2026-06-18）",
+      "content": "夸克网盘批量转存与抓取累计 51681+（2026-06-13）。2026-06-18 新增：闲鱼抓取通道持续超时，需通过 skill 补刀润色（xianyu-product-rule）来弥补通道不稳定问题，形成抓取+润色的双层流水线。",
+      "change_reason": "在原有夸克抓取事实基础上补充闲鱼超时与 skill 润色补刀的新事实",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "xianyu-product-rule",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "闲鱼商品文案润色规则（methodology）",
+      "content": "闲鱼商品文案的润色方法论：针对 xianyu-paqu-skill 抓取的超时/缺漏结果，由 skill 补刀进行文案润色，输出符合闲鱼平台风格的标题与描述。属于 methodology 类型，与 multivar-diag、daily-summary-7steps 等方法论并列。",
+      "change_reason": "新方法论条目，候选 id 在现有列表中无精确匹配",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "quark-link-archive",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "夸克链接批量转存归档流程",
+      "content": "夸克网盘链接批量转存归档流程：将夸克分享链接批量转存并归档到 Clippings 目录下的指定子路径，与 clippings-path 路径规则保持一致；当前通道正常使用未触发 batch-fail-handling 降级。",
+      "change_reason": "新事实条目，候选 id 在现有列表中无精确匹配；与 xianyu-paqu-skill（v6）互补但 id 不同",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "daily-morning-brief",
+      "action": "ignore",
+      "existing_id": "daily-morning-brief",
+      "new_version": 5,
+      "headline": "morning-briefing 与飞书通知链路连通性验证通过（2026-06-17）",
+      "content": "morning-briefing 与飞书通知链路连通性验证通过。2026-06-18 信息再次确认链路稳定，与现有 v5 内容一致，无需版本变更。",
+      "change_reason": "新信息为重复验证，未引入新事实或重大变更",
+      "confidence": "high"
+    }
+  ]
+}

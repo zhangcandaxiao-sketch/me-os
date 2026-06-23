@@ -1,0 +1,243 @@
+{
+  "results": [
+    {
+      "new_topic_id": "clippings-path",
+      "candidates": [
+        {
+          "candidate_id": "clippings-path",
+          "relation": "update",
+          "severity": "low",
+          "reason": "路径纠正 kb/clippings→E:\\Desktop\\大灿的知识库\\Clippings，新信息已记录此变更",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "memory-folder-rule",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是 Clippings 保存偏好，与 memory 文件夹规则无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "summary-style",
+          "relation": "contradict",
+          "severity": "high",
+          "reason": "用户明确要求 FDE 案例保留原文风格，反对总结式改写",
+          "suggested_action": "supersede"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "path-sync",
+      "candidates": [
+        {
+          "candidate_id": "path-sync",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息与现有同步规则一致，仅细化表述",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "clippings-path",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "确认本次已按规则完成三处路径同步",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "memory-folder-rule",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "记忆文件夹规则与路径同步规则无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "batch-fail-handling",
+      "candidates": [
+        {
+          "candidate_id": "batch-fail-handling",
+          "relation": "update",
+          "severity": "medium",
+          "reason": "补充风控降级方案：前台窗口+超时延长+新提示",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "clippings-path",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "飞书图片保存路径，与批处理风控无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "memory-folder-rule",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "记忆操作目录规则，与批处理风控无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "xianyu-paqu-skill",
+      "candidates": [
+        {
+          "candidate_id": "quark-baocun",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是闲鱼抓取技能，与夸克转存无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "baidu-drive-pro",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是闲鱼抓取技能，与百度网盘无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "aria2c",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是闲鱼抓取技能，与 aria2c 无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "quark-baocun",
+      "candidates": [
+        {
+          "candidate_id": "quark-baocun",
+          "relation": "update",
+          "severity": "medium",
+          "reason": "新增批量转存流程、当日文件夹结构、形近字缺陷等新事实",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "baidu-drive-pro",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "百度网盘能力，与夸克转存无关",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "aria2c",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "命令行下载器，与夸克转存流程无关",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "xianyu-quark-bridge",
+      "candidates": [
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "update",
+          "severity": "medium",
+          "reason": "新增抓取成功/超时案例与风控排查状态",
+          "suggested_action": "mark-pending-verify"
+        },
+        {
+          "candidate_id": "quark-baocun",
+          "relation": "update",
+          "severity": "low",
+          "reason": "闲鱼转存出现多次 TIMEOUT，疑似限流",
+          "suggested_action": "mark-pending-verify"
+        },
+        {
+          "candidate_id": "baidu-drive-pro",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "本条是闲鱼/夸克链路，与百度网盘无关",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "night-dreaming-pipeline",
+      "candidates": [
+        {
+          "candidate_id": "multivar-diag",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息讲夜间记忆流水线，与多变量诊断方法论无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "daily-summary-7steps",
+          "relation": "update",
+          "severity": "high",
+          "reason": "夜间流水线为5步结构化（清洗→冲突→主题→整合→验证），区别于每日7步流程",
+          "suggested_action": "mark-pending-verify"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "daily-summary-7steps",
+      "candidates": [
+        {
+          "candidate_id": "daily-summary-7steps",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "7步流程实操验证：18条摘要+早报多日推送均按原样执行",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "nightly-compress-cron",
+      "candidates": [
+        {
+          "candidate_id": "nightly-compress-cron",
+          "relation": "update",
+          "severity": "high",
+          "reason": "定时任务已实际创建并获得 id cd758ee2，从规划变为已设置",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "clippings-content-topics",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "本条为定时任务配置，与 Clippings 主题分布无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "daily-morning-brief",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "本条为夜间压缩任务，与早报推送能力无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "youtube-download",
+      "candidates": [
+        {
+          "candidate_id": "quark-baocun",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息讲 YouTube 下载，与夸克网盘转存无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "baidu-drive-pro",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息讲 YouTube 下载，与百度网盘无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "aria2c",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息讲 YouTube 下载，与 aria2c CLI 无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    }
+  ]
+}

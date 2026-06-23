@@ -1,0 +1,84 @@
+{
+  "decisions": [
+    {
+      "candidate_id": "summary-style",
+      "action": "supersede",
+      "existing_id": "summary-style",
+      "new_version": 2,
+      "headline": "图片/早报按原文不总结归档推送",
+      "content": "图片类素材和每日早报不再做精炼总结，按原文原样归档并推送。适用于微信图片消息、积压早报等场景，确保信息保真度优先于篇幅精简。如需总结另行说明。",
+      "change_reason": "原 v1 要求精炼总结，与新规则冲突，重大偏好变更需 supersede",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "path-sync",
+      "action": "update",
+      "existing_id": "path-sync",
+      "new_version": 2,
+      "headline": "Clippings 路径正式切换并写入三处记忆",
+      "content": "Clippings 目录路径变更需同步写入三处记忆（路径配置、相关 fact 主题、methodology 流程）。本次 2026-06-19 完成正式切换，确保后续归档操作沿用新路径，旧路径不再使用。",
+      "change_reason": "原 v1 仅记录路径变更需同步记忆，本次确认正式切换完成，属于事实补充",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "xianyu-paqu-skill",
+      "action": "supersede",
+      "existing_id": "xianyu-paqu-skill",
+      "new_version": 7,
+      "headline": "闲鱼三个 itemId 持续接口超时待恢复",
+      "content": "闲鱼抓取持续超时需 skill 补刀润色（2026-06-19 更新）：三个具体 itemId 接口持续超时，待恢复后重新抓取。当前依赖 skill 补刀流程完成商品文案输出，超时状态需持续监控。",
+      "change_reason": "新增 3 个具体 itemId 编号及持续超时事实，属于重大状态更新",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "weibo-video-grab",
+      "action": "ignore",
+      "existing_id": "weibo-video-grab",
+      "new_version": 1,
+      "headline": "微博视频仍需用户手动发截图",
+      "content": "微博视频因 JS 验证无法自动抓取，需用户改发截图（信息已包含在现有 v1 中）。",
+      "change_reason": "新信息与旧内容完全一致，无新增事实",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "nightly-compress-cron",
+      "action": "supersede",
+      "existing_id": "nightly-compress-cron",
+      "new_version": 11,
+      "headline": "00:00 nightly-compress 定时任务修复重建（2026-06-19）",
+      "content": "nightly-compress 定时任务 06-19 再次修复路径错误并重建，新 cron id 已生效。注意 7 天过期风险，需周期性检查 cron 注册状态，确保每日 00:00 准时触发记忆压缩。",
+      "change_reason": "v10 仅记录 06-18 修复重建，本次新增 06-19 路径错误修复、新 cron id 与 7 天过期风险，属于重大状态变更",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "daily-morning-brief",
+      "action": "mark-pending-verify",
+      "existing_id": "daily-morning-brief",
+      "new_version": 6,
+      "headline": "06-05 至 06-18 积压早报已原样推送完毕",
+      "content": "morning-briefing 与飞书通知链路连通性验证通过（2026-06-17）。2026-06-19 更新：06-05 至 06-18 积压 14 天早报已按原文原样推送完毕。⚠️ 06-18 推送存在疑似中断未确认，待用户或日志核实。",
+      "change_reason": "积压早报推送完成属事实更新，但 06-18 中断状态未确认需 pending verify",
+      "confidence": "medium"
+    },
+    {
+      "candidate_id": "xianyu-product-rule",
+      "action": "ignore",
+      "existing_id": "xianyu-product-rule",
+      "new_version": 1,
+      "headline": "闲鱼商品文案润色覆写流程（methodology）",
+      "content": "闲鱼商品文案润色规则作为 methodology 已定稿（信息已包含在现有 v1 中），本次 Session 2 实操案例仅强化既有方法论。",
+      "change_reason": "新信息为既有方法论的实际执行案例强化，无新规则变更",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "quark-link-archive",
+      "action": "mark-pending-verify",
+      "existing_id": "quark-link-archive",
+      "new_version": 2,
+      "headline": "夸克网盘批量转存归档流程（含 06-08 批次 11/11 成功记录）",
+      "content": "夸克链接批量转存归档流程已建立。2026-06-19 更新：06-08 批次 11/11 成功完成转存归档，期间出现 Bridge 断开重试细节。⚠️ 批次成功数与 Bridge 重试机制需对照日志核实后正式入档。",
+      "change_reason": "新增批次成功事实但 Bridge 重试细节需日志核实",
+      "confidence": "medium"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "decisions": [
+    {
+      "candidate_id": "clippings-path",
+      "action": "ignore",
+      "existing_id": "clippings-path",
+      "new_version": 3,
+      "headline": "Clippings 路径统一写入三处记忆并切换",
+      "content": "Clippings 路径统一写入三处记忆（LONG-TERM、clippings_save_location、MEMORY）并切换，路径与原样保存规则一致。2026-06-20 新信息再次确认三处登记规则，无变更需求。",
+      "change_reason": "新信息再次确认三处记忆已登记，与现有 v3 内容完全一致，无需更新。",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "clippings-content-topics",
+      "action": "supersede",
+      "existing_id": "clippings-content-topics",
+      "new_version": 9,
+      "headline": "2026-06-20 Clippings 归档主题分布",
+      "content": "2026-06-20 Clippings 新增 18 篇归档，主题分布快照例行更新。本日归档覆盖 YouTube/微博视频、24 节气、闲鱼商品、夸克转存、涡轴发动机等多主题类别，延续 2026-06-17 的归档策略与路径规则。",
+      "change_reason": "2026-06-20 新增 18 篇归档，主题分布快照需例行 supersede。",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "nightly-compress-cron",
+      "action": "supersede",
+      "existing_id": "nightly-compress-cron",
+      "new_version": 14,
+      "headline": "00:00 nightly-compress 定时任务修复重建（2026-06-20）",
+      "content": "00:00 nightly-compress 定时任务于 2026-06-20 再次修复重建，新 cron id 0fc7b351 替换 4a655237，记录当日重建事件与手动执行确认。任务负责夜间记忆压缩流水线，异常时需手动触发补偿。",
+      "change_reason": "新 cron id 0fc7b351 替换 4a655237，记录 06-20 重建与手动执行，属重大版本变更。",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "xianyu-paqu-skill",
+      "action": "ignore",
+      "existing_id": "xianyu-paqu-skill",
+      "new_version": 8,
+      "headline": "闲鱼三个 itemId 持续接口超时待恢复",
+      "content": "闲鱼三个 itemId 持续接口超时未恢复，事实状态自 v8 起保持一致。2026-06-20 复核仍处于待恢复状态，无需新增事实。",
+      "change_reason": "三个 itemId 持续超时事实与 v8 完全一致，强化当前记忆，无新信息。",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "quark-baocun",
+      "action": "supersede",
+      "existing_id": "quark-baocun",
+      "new_version": 6,
+      "headline": "夸克网盘批量转存与抓取（2026-06-20 累计更新）",
+      "content": "2026-06-20 夸克网盘批量转存 13 条全部成功，累计规模继续增长。延续 v5 的转存与抓取策略，累计数字已超过 51681+ 并随当日新增更新。",
+      "change_reason": "2026-06-20 转存 13 条全部成功，累计规模继续增长，需更新累计数字。",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "daily-morning-brief",
+      "action": "mark-pending-verify",
+      "existing_id": "daily-morning-brief",
+      "new_version": 2,
+      "headline": "每日早报原样推送 06-05 至 06-19 积压",
+      "content": "每日早报自 2026-06-05 至 2026-06-19 出现积压，需原样补推。当前 existing id 仍指向闲鱼商品文案润色规则，与新主题含义不符，存在 id 误用风险，需人工核实是否需迁移到正确主题或新建独立条目。",
+      "change_reason": "现有 daily-morning-brief 主题内容为闲鱼文案润色规则，与新候选'每日早报原样推送积压'含义不一致，id 复用存在歧义。",
+      "confidence": "low"
+    }
+  ]
+}

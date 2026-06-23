@@ -1,0 +1,64 @@
+{
+  "decisions": [
+    {
+      "candidate_id": "clippings-path",
+      "action": "ignore",
+      "existing_id": "clippings-path",
+      "new_version": 6,
+      "headline": "Clippings 路径统一写入三处记忆（v6：再次强化飞书图片原样归档）",
+      "content": "Clippings 路径统一写入三处记忆（v6：再次强化飞书图片原样归档）",
+      "change_reason": "新信息为飞书图片按原文不总结归档，与 v6 已包含的规则完全一致，无新内容",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "nightly-compress-cron",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "nightly-compress 定时任务路径修复",
+      "content": "nightly-compress 定时任务的执行路径已修复，确保 cron 可正确定位并运行归档压缩流程。修复后定时任务可正常触发并完成每日记忆的压缩与归档。",
+      "change_reason": "现有列表中无 nightly-compress-cron 主题，且与 aria2c/transfer-sh/whisper-cpp 等能力条目均无关，属于新的 capability 主题",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "xianyu-product-polish",
+      "action": "supersede",
+      "existing_id": "xianyu-product-polish",
+      "new_version": 2,
+      "headline": "闲鱼商品文案润色规则（v2：新增段首符/分隔符/颜文字/砍细节规范）",
+      "content": "闲鱼商品文案润色规则（v2）：在原有润色基础上明确四项具体规范——段首符统一、分隔符使用、颜文字点缀、砍掉冗余细节。新规范使文案风格更加对齐统一，输出更贴近目标受众的阅读习惯。",
+      "change_reason": "新信息为具体的润色风格规范补充（段首符、分隔符、颜文字、砍细节），属于对原有规则的重大细化，severity=high，应作为 supersede 处理",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "daily-summary-7steps",
+      "action": "supersede",
+      "existing_id": "daily-summary-7steps",
+      "new_version": 2,
+      "headline": "每日记忆 7 步流程（v2：第⑦步摘要补充三条去重规则）",
+      "content": "每日记忆 7 步流程（v2）：在第⑦步摘要环节新增三条去重规则，避免重复主题、重复事件、重复描述的多次写入。三条去重补丁确保摘要输出精简且不冗余，提升记忆库的检索与复用效率。",
+      "change_reason": "新信息为 7 步流程中第⑦步摘要的具体去重规则补丁，属于流程方法论的重大补充，severity=medium，应作为 supersede 处理",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "clippings-morning-summary",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "Clippings 第二天早报总结功能上线",
+      "content": "Clippings 项目上线第二天早报总结功能：系统自动对前一天 Clippings 归档内容进行汇总并生成早报推送。该功能使每日信息复盘更加及时，缩短了从归档到回看的延迟。",
+      "change_reason": "现有列表中无 clippings-morning-summary 主题，属于新的 project 类型主题，记录功能上线事件",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "daily-morning-brief",
+      "action": "ignore",
+      "existing_id": "daily-morning-brief",
+      "new_version": 16,
+      "headline": "2026-06-21 早报已连续推送 14 天",
+      "content": "2026-06-21 早报已连续推送 14 天（429 限流重试逻辑缺陷已知但尚未优化）",
+      "change_reason": "429 限流重试逻辑未优化属于已知状态补充，severity=low，与现有 v16 主题一致的信息增量，无须单独更新版本",
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "results": [
+    {
+      "new_topic_id": "clippings-path",
+      "candidates": [
+        {
+          "candidate_id": "clippings-path",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息与现有内容一致，强化三处索引同步",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息为 Clippings 路径，与闲鱼夸克桥接无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "batch-fail-handling",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息为图片保存路径，与批处理降级方案无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "nightly-compress-cron",
+      "candidates": [
+        {
+          "candidate_id": "nightly-compress-cron",
+          "relation": "update",
+          "severity": "high",
+          "reason": "cron 已重建（id 变更、过期机制确认），路径空格事实已落地",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "身份主题与 cron 任务无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "clippings-path",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "Clippings 目录主题与 cron 任务无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "xianyu-paqu-skill",
+      "candidates": [
+        {
+          "candidate_id": "xianyu-paqu-skill",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "候选是夸克网盘与夜间流水线，与闲鱼抓取无关",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "候选是身份主题，与闲鱼超时无关",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "clippings-path",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "候选是飞书图片保存路径，与闲鱼抓取无关",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "xianyu-product-rule",
+      "candidates": [
+        {
+          "candidate_id": "multivar-diag",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "多变量诊断方法论，与闲鱼文案润色规则无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "daily-summary-7steps",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "7 步记忆流程，与闲鱼文案润色规则无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "quark-link-archive",
+      "candidates": [
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息涉及夸克转存归档，与 Clawdia 身份主题无关",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "clippings-path",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息使用相同 Clippings 目录路径，强化原文保存规则",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "batch-fail-handling",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息显示夸克转存通道仍在正常使用，未触发降级",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "daily-morning-brief",
+      "candidates": [
+        {
+          "candidate_id": "daily-morning-brief",
+          "relation": "reinforce",
+          "severity": "low",
+          "reason": "新信息再次验证飞书链路通过，与现有事实一致",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "身份主题与早报推送无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "clippings-path",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "Clippings 路径主题与通知链路无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    }
+  ]
+}

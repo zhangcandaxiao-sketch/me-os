@@ -1,0 +1,104 @@
+{
+  "decisions": [
+    {
+      "candidate_id": "clippings-path",
+      "action": "ignore",
+      "existing_id": "clippings-path",
+      "new_version": 2,
+      "headline": "飞书图片原文归档到 Clippings 目录",
+      "content": "飞书图片直接原文保存到指定 Clippings 目录，并同步到 local-memory 与 long-term 记忆库。归档时保持原图不做文字再提取。",
+      "change_reason": "新信息与现有 v2 内容完全一致，无需变更",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "nightly-compress-cron",
+      "action": "supersede",
+      "existing_id": "nightly-compress-cron",
+      "new_version": 3,
+      "headline": "00:00 定时执行 nightly-compress 任务",
+      "content": "cron 已创建并验证，00:00 定时执行 nightly-compress 压缩任务，脚本路径为 routines/night-dreaming/night-dreaming.js（原路径有误已修正）。任务已实际跑通，输出压缩包至指定归档目录。",
+      "change_reason": "修正脚本路径为 routines/night-dreaming/night-dreaming.js，并补充验证状态",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "memory-folder-rule",
+      "action": "update",
+      "existing_id": "memory-folder-rule",
+      "new_version": 2,
+      "headline": "记忆操作统一规则（含 RSS 平铺规则）",
+      "content": "记忆操作统一规则：所有 RSS 抓取内容平铺到 context/rss 目录下，不分子目录；飞书图片归档同步保持原文保存到 Clippings；所有路径变更需同步更新到 long-term。",
+      "change_reason": "新增 RSS 抓取内容平铺到 context/rss 的子规则，延续统一在指定目录下原则",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "youtube-download",
+      "action": "supersede",
+      "existing_id": "youtube-download",
+      "new_version": 2,
+      "headline": "YouTube 下载能力（yt-dlp + cookies + 5 路并发）",
+      "content": "YouTube 视频下载能力盘点：使用 yt-dlp 配合浏览器 cookies 鉴权，支持 5 路并发下载；Session 2 已实际验证下载成功，cookies 方式可绕过部分反爬限制。",
+      "change_reason": "新增 cookies 鉴权方式与 5 路并发能力，并补充 Session 2 实际下载证据",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "we-mp-rss",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "we-mp-rss 公众号抓取脚本",
+      "content": "we-mp-rss 是用于抓取微信公众号内容并生成 RSS 订阅源的脚本工具，可将公众号文章转为标准 RSS feed 供阅读器订阅。",
+      "change_reason": "现有列表中无此 id，作为新工具能力入库",
+      "confidence": "medium"
+    },
+    {
+      "candidate_id": "trendradar",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "trendradar 静态新闻站（8080 端口）",
+      "content": "trendradar 容器在 8080 端口提供静态新闻站点服务，聚合多源热点新闻以静态网页形式呈现，无需后端动态渲染。",
+      "change_reason": "现有列表中无此 id，作为新工具能力入库",
+      "confidence": "medium"
+    },
+    {
+      "candidate_id": "jakadofsky-jet-engines",
+      "action": "supersede",
+      "existing_id": "jakadofsky-jet-engines",
+      "new_version": 2,
+      "headline": "Jakadofsky 涡轴发动机 Top 5 视频归档",
+      "content": "Jakadofsky YouTube 频道归档更新：归档类型从喷气发动机（jet）变更为涡轴发动机（turboshaft），频道 Top 5 深度视频已下载归档至指定目录。",
+      "change_reason": "归档类型由喷气发动机变更为涡轴发动机，并明确下载路径与深度视频",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "capability-list-migration",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "能力/工具条目迁移项目",
+      "content": "从 long-term 记忆库迁出能力/工具类条目到独立的 Capability List.md 文件，使 long-term 专注于事实与偏好，能力清单独立维护便于查询。",
+      "change_reason": "现有列表中无此 id，作为新项目入库",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "clippings-content-topics",
+      "action": "supersede",
+      "existing_id": "clippings-content-topics",
+      "new_version": 2,
+      "headline": "06-12 Clippings 归档主题分布（10+ 图）",
+      "content": "06-12 归档 10+ 张图片，主题覆盖 AI 工作流、创业、买房、教育招聘、小红书副业、Omor 评 Oracle 等多领域。",
+      "change_reason": "补充新增主题：小红书副业、Omor 评 Oracle 等",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "daily-morning-brief",
+      "action": "mark-pending-verify",
+      "existing_id": "daily-morning-brief",
+      "new_version": 1,
+      "headline": "多日早报补发遇 429 限流（待验证）",
+      "content": "多日早报补发时遭遇 429 限流，需验证：限流阈值、重试退避策略、是否需要拆分批次推送。原能力描述仅覆盖按原样推送单日早报。",
+      "change_reason": "新增 429 限流异常情况，限流阈值与重试策略尚需验证",
+      "confidence": "medium"
+    }
+  ]
+}

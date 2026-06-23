@@ -1,0 +1,111 @@
+{
+  "topics": [
+    {
+      "id": "clippings-path",
+      "type": "preference",
+      "headline": "飞书图片原文归档到 Clippings 目录",
+      "content": "用户通过飞书发送多张图片，助手按原文 .md 直接归档到 E:\\Desktop\\大灿的知识库\\Clippings\\，不二次加工；路径在 LONG-TERM / SKILL / MEMORY 三处同步。",
+      "confidence": "high",
+      "evidence": "飞书图片→kb/Clippings 保存原文"
+    },
+    {
+      "id": "nightly-compress-cron",
+      "type": "fact",
+      "headline": "00:00 定时压缩任务已创建并验证",
+      "content": "任务 id cd758ee2 每天 00:00 执行 `node routines/nightly-compress.js`；但 Session 2 实测 nightly-compress.js 文件不存在，路径应为 routines/night-dreaming/night-dreaming.js，LONG-TERM 仍挂 pending bug。",
+      "confidence": "high",
+      "evidence": "任务 cd758ee2 每天 00:00 执行"
+    },
+    {
+      "id": "memory-folder-rule",
+      "type": "preference",
+      "headline": "RSS 抓取内容统一平铺到 context\\rss",
+      "content": "RSS 抓取的 md 文件统一保存到 E:\\Desktop\\me-os\\context\\rss\\，文件名格式 YYYY-MM-DD-slug.md，不建子文件夹；但该目录已存在的\"黄石发布\"子文件夹与新规则冲突，待用户确认是否平铺展开。",
+      "confidence": "high",
+      "evidence": "RSS 抓取统一存 E:\\Desktop\\me-os\\context\\rss"
+    },
+    {
+      "id": "youtube-download",
+      "type": "capability",
+      "headline": "yt-dlp cookies + 5 路并发下载已验证",
+      "content": "使用 www.youtube.com_cookies.txt（路径 E:\\Desktop\\www.youtube.com_cookies.txt）配合 yt-dlp --flat-playlist 与 5 路并发可稳定下载；Session 2 成功下载 5 个 Jakadofsky 视频，总 ~600M。",
+      "confidence": "high",
+      "evidence": "yt-dlp cookies + 5 路并发模式确认可用"
+    },
+    {
+      "id": "we-mp-rss",
+      "type": "capability",
+      "headline": "we-mp-rss 公众号抓取脚本",
+      "content": "通过 http://localhost:8001/（we-mp-rss）获取公众号 feed（ID 例 MP_WXS_3200404096），Python 脚本将微信 HTML 转 md（处理 <p> 换行与导语块/正文分段），已参数化支持任意公众号。",
+      "confidence": "high",
+      "evidence": "we-mp-rss 调法 = curl http://localhost:8001/"
+    },
+    {
+      "id": "trendradar",
+      "type": "capability",
+      "headline": "trendradar 容器在 8080 提供静态新闻站",
+      "content": "Docker 容器 trendradar（注意中间多一个 a，用户原记为 trendrader）正监听 127.0.0.1:8080->8080，首页 title=热点新闻分析，/api /health /docs 全 404；实际功能与 API 接口待确认。",
+      "confidence": "medium",
+      "evidence": "trendradar 实际存在并跑在 127.0.0.1:8080"
+    },
+    {
+      "id": "jakadofsky-jet-engines",
+      "type": "project",
+      "headline": "Jakadofsky 涡轴发动机 Top 5 视频归档",
+      "content": "从 Jakadofsky YouTube 频道按涡轴发动机记忆搜最相关 5 个视频并下载到 E:\\Desktop\\me-os\\jakadofsky\\{id}\\ 子目录，含一个 14 分钟深度视频 214M。",
+      "confidence": "high",
+      "evidence": "Top 5 Jakadofsky 视频下载"
+    },
+    {
+      "id": "capability-list-migration",
+      "type": "project",
+      "headline": "从 long-term 迁出能力/工具条目到 Capability List.md",
+      "content": "用户决定把 long-term 记忆中跟能力/工具相关的内容迁出，转存到 E:\\Desktop\\me-os\\memory\\Capability List.md，long-term 后续不再记忆工具与能力条目；待迁条目初步识别包括 baidu-drive-pro、aria2c、transfer-sh、whisper-cpp、quark-baocun、xianyu-paqu-skill、xianyu-quark-bridge、daily-morning-brief、youtube-download、night-dreaming-pipeline、english-teacher-role、clippings-content-topics 等。",
+      "confidence": "high",
+      "evidence": "long-term 后续不再记忆工具与能力条目"
+    },
+    {
+      "id": "clippings-content-topics",
+      "type": "fact",
+      "headline": "06-12 归档 10+ 张图片覆盖多主题",
+      "content": "当日批量归档图片涉及 Noah Brier 工作流、寄生创业、鹤岗买房、小红书副业、AI 日报（Omor 评 Oracle 暴跌）等主题，存于 E:\\Desktop\\大灿的知识库\\Clippings\\。",
+      "confidence": "high",
+      "evidence": "批量归档 10+ 张图片"
+    },
+    {
+      "id": "daily-morning-brief",
+      "type": "fact",
+      "headline": "多日早报补发遇 429 限流",
+      "content": "补发 06-05/06-06/06-07/06-08/06-09/06-10 多日早报，遭遇 429 限流；06-08 起多条早报连续未回（疑似 429 后链路中断或无应答）。",
+      "confidence": "high",
+      "evidence": "处理 429 限流"
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "open-2026-06-12-1",
+      "question": "context\\rss 下已有的\"黄石发布\"子文件夹是否平铺展开？",
+      "context": "Session 3 设定 RSS 平铺规则后，context\\rss 下仍存在历史\"黄石发布\"子文件夹，与新规则冲突，需用户确认处理方式"
+    },
+    {
+      "id": "open-2026-06-12-2",
+      "question": "long-term 记忆迁移到 Capability List.md 的边界如何划定？",
+      "context": "散落 fact（如 daily-morning-brief、english-teacher-role）是整体迁出还是只迁与工具强相关的部分，未与用户对齐"
+    },
+    {
+      "id": "open-2026-06-12-3",
+      "question": "nightly-compress 任务挂的 routines/nightly-compress.js 路径是否存在，pending bug 如何对齐到 routines/night-dreaming/night-dreaming.js？",
+      "context": "Session 2 试跑 nightly-compress.js 失败、LONG-TERM.md 仍挂 pending bug，但任务 cd758ee2 已实际创建并设置 00:00 执行"
+    },
+    {
+      "id": "open-2026-06-12-4",
+      "question": "trendradar 容器的实际功能、API 端口和接口文档是什么？",
+      "context": "Session 6 探查发现 8080 是 Python SimpleHTTP 静态站\"热点新闻分析\"，/api /health /docs 全 404，需进一步确认"
+    },
+    {
+      "id": "open-2026-06-12-5",
+      "question": "微博视频链接因 JS 验证无法自动抓取，是否有替代方案或需用户持续手动截图？",
+      "context": "Session 1 标注微博视频无法自动抓取，需用户手动截图发图才能归档"
+    }
+  ]
+}

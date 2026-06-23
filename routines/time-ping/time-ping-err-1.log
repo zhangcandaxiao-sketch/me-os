@@ -1,0 +1,20 @@
+[2026-06-02 04:00:50] 发送失败: Command failed: lark-cli im +messages-send --chat-id "oc_ba8fb2e276badb229fb399ed6e24fd25" --text "🕐 2026-06-02 04:00:50" --as bot
+{
+  "ok": false,
+  "identity": "bot",
+  "error": {
+    "type": "api_error",
+    "code": 502,
+    "message": "HTTP 502",
+    "detail": null
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.39",
+      "latest": "1.0.45",
+      "message": "lark-cli 1.0.45 available, current 1.0.39, run: lark-cli update"
+    }
+  }
+}
+

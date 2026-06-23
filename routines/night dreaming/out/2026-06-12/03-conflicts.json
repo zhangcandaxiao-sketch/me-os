@@ -1,0 +1,224 @@
+{
+  "results": [
+    {
+      "new_topic_id": "clippings-path",
+      "candidates": [
+        {
+          "candidate_id": "clippings-path",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息与候选内容一致，均为飞书图片原文归档到 Clippings 目录并三处同步",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "memory-folder-rule",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "本条关于飞书图片归档，与 memory/ 文件夹规则无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "summary-style",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "本条关于图片原文归档，与每日总结风格无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "nightly-compress-cron",
+      "candidates": [
+        {
+          "candidate_id": "nightly-compress-cron",
+          "relation": "update",
+          "severity": "high",
+          "reason": "脚本路径错误，应为 routines/night-dreaming/night-dreaming.js",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "clippings-content-topics",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "话题覆盖范围，与定时任务无关",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "daily-morning-brief",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "早报推送能力，与定时压缩任务无关",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "memory-folder-rule",
+      "candidates": [
+        {
+          "candidate_id": "memory-folder-rule",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新规则延续记忆统一在指定目录下的原则，未改变核心规则",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "summary-style",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是 RSS 抓取路径偏好，与总结风格无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "reinforce",
+          "severity": "low",
+          "reason": "新规则涉及路径变更，与同步更新原则一致",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "youtube-download",
+      "candidates": [
+        {
+          "candidate_id": "youtube-download",
+          "relation": "update",
+          "severity": "high",
+          "reason": "新增 cookies+5并发验证，Session 2 实际下载证据",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "baidu-drive-pro",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "百度网盘主题，与 yt-dlp 下载无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "aria2c",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "aria2c 独立下载器，与 yt-dlp cookies 验证无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "we-mp-rss",
+      "candidates": [
+        {
+          "candidate_id": "baidu-drive-pro",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是微信 RSS 抓取，与百度网盘无关",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "aria2c",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是公众号抓取，与 aria2c 下载器无关",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "transfer-sh",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是公众号 feed，与 transfer.sh 分享转存无关",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "trendradar",
+      "candidates": [
+        {
+          "candidate_id": "baidu-drive-pro",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是 trendradar 容器，与百度网盘无关",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "aria2c",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是 Docker 容器，与 aria2c CLI 无关",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "transfer-sh",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是 trendradar 静态站，与 transfer.sh 无关",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "jakadofsky-jet-engines",
+      "candidates": [
+        {
+          "candidate_id": "jakadofsky-jet-engines",
+          "relation": "update",
+          "severity": "high",
+          "reason": "归档类型从喷气发动机变更为涡轴发动机，并明确下载路径与深度视频",
+          "suggested_action": "supersede"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "clippings-content-topics",
+      "candidates": [
+        {
+          "candidate_id": "clippings-content-topics",
+          "relation": "update",
+          "severity": "medium",
+          "reason": "主题范围需补充：小红书副业、Omor 评 Oracle 等",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "daily-morning-brief",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息为归档主题，与早报推送能力无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息为归档主题，与闲鱼链路无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "daily-morning-brief",
+      "candidates": [
+        {
+          "candidate_id": "daily-morning-brief",
+          "relation": "update",
+          "severity": "high",
+          "reason": "多日早报补发遇 429 限流，原能力描述未涵盖此异常",
+          "suggested_action": "mark-pending-verify"
+        },
+        {
+          "candidate_id": "clippings-content-topics",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "本条为推送链路问题，与内容主题分布无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "本条为早报推送链路问题，与闲鱼/夸克桥接无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    }
+  ]
+}

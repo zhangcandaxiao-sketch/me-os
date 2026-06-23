@@ -1,0 +1,85 @@
+{
+  "topics": [
+    {
+      "id": "clippings-path",
+      "type": "preference",
+      "headline": "飞书图片直接原文保存到 Clippings 目录",
+      "content": "用户在 Q9 明确指令：飞书发的图片一律保存原文到 kb/clippings 路径，不做总结。Q6 修正路径为 E:\\Desktop\\大灿的知识库\\Clippings\\（注意不是自建文件夹），A11/A19/A20/A22 等多次执行直接落盘。",
+      "confidence": "high",
+      "evidence": "记住以后我通过飞书给你发的图片都是需要你保存的"
+    },
+    {
+      "id": "path-sync",
+      "type": "preference",
+      "headline": "路径变更需同步至多份记忆文件",
+      "content": "用户强调路径变更（如 Clippings 目录调整）需要同步到 LONG-TERM / SKILL / MEMORY 三处记忆文件。早报 Q34 提到「同步更新 3 处记忆文件」，Q35 再次强调「批量入库 10+ 张图片并同步登记至 LONG-TERM / SKILL / MEMORY 三处」。",
+      "confidence": "high",
+      "evidence": "路径变更同步至 LONG-TERM / SKILL / MEMORY 三处记忆文件"
+    },
+    {
+      "id": "nightly-compress-cron",
+      "type": "fact",
+      "headline": "00:00 nightly-compress 定时任务存在目录错误需修复",
+      "content": "Q44 发现关键 bug：cron 注册的命令是 `cd E:/Desktop/me-os && node routines/nightly-compress.js`，但文件实际在 `routines/night dreaming/nightly-compress.js`（目录名带空格），每天 00:00 触发会 ENOENT 失败。脚本自身在 PM2 内存里有调度但进程挂了就没。建议改 PM2 持久化或修 Claude cron 路径。任务 id 经历了 cd758ee2 → 4a655237 两次重建。",
+      "confidence": "high",
+      "evidence": "注册的 cron 是坏的，routines/nightly-compress.js 不存在"
+    },
+    {
+      "id": "clippings-content-topics",
+      "type": "fact",
+      "headline": "2026-06-17 Clippings 新增主题归档",
+      "content": "今日新增归档 6+ 篇：Taste Skill（GitHub 前端审美工具 20.3k Star）、Noah Brier 个人 AI 工作流、创业最快的方式：寄生（00 后 300 万案例）、鹤岗 3700 元买房、微信读书邀请送书活动、小红书家居博主副业、ProductHunt 3 日微型 SaaS 挑战、AI News Daily 2026-06-01（33 篇汇总）。",
+      "confidence": "high",
+      "evidence": "Taste Skill / Noah Brier / 寄生创业 / 鹤岗买房 / 小红书副业"
+    },
+    {
+      "id": "weibo-video-grab",
+      "type": "fact",
+      "headline": "微博视频因 JS 验证无法自动抓取",
+      "content": "Q12-Q14 用户登录后仍无法抓取 m.weibo.cn 视频内容，原因为 JavaScript 验证保护，命令行工具无法自动登录。解决方案：用户改发视频截图给 AI 处理。Q16/17 用户补充说明：AI News Daily 等资讯类内容不需要保存，仅需原样展示给用户看。",
+      "confidence": "high",
+      "evidence": "微博有 JavaScript 验证保护，命令行工具无法自动登录获取内容"
+    },
+    {
+      "id": "daily-morning-brief",
+      "type": "methodology",
+      "headline": "早报推送强调原样转发不修改不总结",
+      "content": "Q23-Q45 多条早报转发指令统一格式：「原样发送给用户（不要修改、不要总结、不要解释）」。Q17 用户明确指出：AI 资讯日报类内容是发来看的不是保存的。Q25 遭遇 429 速率限制 (usage limit exceeded 2056)，后续重发解决。Q37 提醒：定时任务 7 天后会自动过期需重新创建。",
+      "confidence": "high",
+      "evidence": "原样发送给用户，不要修改、不要总结、不要解释"
+    },
+    {
+      "id": "morning-briefing-test",
+      "type": "fact",
+      "headline": "morning-briefing 与飞书通知链路连通性验证通过",
+      "content": "Q15 测试飞书通知功能正常；Q24 morning-briefing 脚本连通性测试通过，MetaBot API + 飞书机器人推送链路均正常。这两项是日常验证手段。",
+      "confidence": "high",
+      "evidence": "MetaBot API、飞书机器人推送链路都正常"
+    },
+    {
+      "id": "agent-isolation",
+      "type": "methodology",
+      "headline": "Agent 独立工作空间按目录隔离",
+      "content": "Q39-Q43 的多日早报均按 session 维度分条目呈现，体现「Session X (时间, 轮数)：核心任务」格式，每个 session 处理不同主题（飞书归档、闲鱼抓取、英语老师、trendradar 等），遵循独立工作空间归档原则。",
+      "confidence": "medium",
+      "evidence": "8 sessions · 76 轮对话 · 时段 19:17–23:04"
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "open-2026-06-17-1",
+      "question": "nightly-compress 定时任务路径错误何时修复？",
+      "context": "cron 注册路径是 routines/nightly-compress.js，但实际在 routines/night dreaming/nightly-compress.js（带空格），每天 00:00 触发会 ENOENT 失败。Q44 已发现但当日未修复"
+    },
+    {
+      "id": "open-2026-06-17-2",
+      "question": "积压早报（06-11 至 06-16 共 6 天）为何多次推送均无回答？",
+      "context": "Q27-Q36、Q38-Q42 多条早报转发指令 AI 端显示「_（无回答）_」，疑似推送链路或 cron 触发异常，需确认是否实际送达飞书"
+    },
+    {
+      "id": "open-2026-06-17-3",
+      "question": "API 429 速率限制（usage limit exceeded 2056）如何预防？",
+      "context": "Q25 推送早报时遭遇 429 限流，后续需评估重发节奏与配额"
+    }
+  ]
+}

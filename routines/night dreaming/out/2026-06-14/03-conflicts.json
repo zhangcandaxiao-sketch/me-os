@@ -1,0 +1,191 @@
+{
+  "results": [
+    {
+      "new_topic_id": "clippings-path",
+      "candidates": [
+        {
+          "candidate_id": "clippings-path",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息强化了飞书图片原文保存到 Clippings 目录的现有规则",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "memory-folder-rule",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息强化了飞书图片原文保存及多路径同步的规则",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "daily-morning-brief",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息与 Clawdia 身份主题无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "path-sync",
+      "candidates": [
+        {
+          "candidate_id": "path-sync",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息与旧规则一致，再次强化三处同步登记行为",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "nightly-compress-cron",
+      "candidates": [
+        {
+          "candidate_id": "nightly-compress-cron",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "候选内容是 youtube-download，与夜间压缩任务无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "memory-folder-rule",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "记忆目录规则，与定时任务路径无直接关联",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "daily-morning-brief",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "候选内容是 clawdia 身份，与 nightly-compress 任务无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "trendradar",
+      "candidates": [
+        {
+          "candidate_id": "trendradar",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息确认 8080 端口静态新闻站，与现有内容一致",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "memory-folder-rule",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息关于服务端口，不涉及记忆路径规则",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "daily-morning-brief",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是服务事实，与身份主题无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "we-mp-rss",
+      "candidates": [
+        {
+          "candidate_id": "we-mp-rss",
+          "relation": "update",
+          "severity": "high",
+          "reason": "新增 webhook 推送链路与域名拼错根因",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "memory-folder-rule",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "与记忆目录规则无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "daily-morning-brief",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "与早报主题无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "xianyu-paqu-skill",
+      "candidates": [
+        {
+          "candidate_id": "xianyu-paqu-skill",
+          "relation": "update",
+          "severity": "high",
+          "reason": "新增闲鱼侧疑似限流/风控事实，夸克 save_count 仍是同两数",
+          "suggested_action": "mark-pending-verify"
+        },
+        {
+          "candidate_id": "memory-folder-rule",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "记忆操作规则与闲鱼抓取无关",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "daily-morning-brief",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "早报/身份主题与本次抓取事实无关",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "clippings-content-topics",
+      "candidates": [
+        {
+          "candidate_id": "clippings-content-topics",
+          "relation": "update",
+          "severity": "high",
+          "reason": "06-14 新增约 15 篇跨 Session1/Session3 主题，需取代 06-13 v3",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "memory-folder-rule",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是归档内容分布，非规则变更",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "daily-morning-brief",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是 Clippings 归档内容，与早报/身份无关",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "weibo-video-grab",
+      "candidates": [
+        {
+          "candidate_id": "multivar-diag",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "微博 JS 验证案例佐证多变量对照方法论",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "daily-summary-7steps",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "7步流程与微博抓取fallback无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "results": [
+    {
+      "new_topic_id": "clippings-path",
+      "candidates": [
+        {
+          "candidate_id": "clippings-path",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息再次确认路径与原文保存规则",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "update",
+          "severity": "medium",
+          "reason": "同步目标明确为 LONG-TERM.md / MEMORY.md / feedback 三处",
+          "suggested_action": "mark-pending-verify"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "agent-isolation",
+      "candidates": [
+        {
+          "candidate_id": "multivar-diag",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "多变量对照诊断方法，与Agent目录归档原则无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "nightly-compress-cron",
+      "candidates": [
+        {
+          "candidate_id": "nightly-compress-cron",
+          "relation": "update",
+          "severity": "high",
+          "reason": "2026-06-15 再次重建验证 cron，补充 Session 3 执行无回复异常",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "memory-folder-rule",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息关于 cron 任务执行，与记忆文件夹规则无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "daily-morning-brief",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息与早间简报主题无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "daily-morning-brief",
+      "candidates": [
+        {
+          "candidate_id": "daily-morning-brief",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "候选是身份事实，与早报改版无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "we-mp-rss",
+      "candidates": [
+        {
+          "candidate_id": "we-mp-rss",
+          "relation": "update",
+          "severity": "high",
+          "reason": "域名拼写已修复，脚本运行成功，需更新状态",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "memory-folder-rule",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "与记忆目录规则无关",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "daily-morning-brief",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "与早报/身份主题无关",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "trendradar",
+      "candidates": [
+        {
+          "candidate_id": "trendradar",
+          "relation": "update",
+          "severity": "high",
+          "reason": "端口与能力变更：3333 MCP，工具集为 resolve_date_range 等",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "baidu-drive-pro",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "trendradar MCP 与百度网盘无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "aria2c",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "trendradar MCP 与 aria2c 下载器无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "computer-use",
+      "candidates": [
+        {
+          "candidate_id": "baidu-drive-pro",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "讲 computer use 能力，与百度网盘 OAuth 流程无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "aria2c",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "讲 computer use 能力，与 aria2c 下载器无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "transfer-sh",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "讲 computer use 能力，与转存工作流无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "xianyu-paqu-skill",
+      "candidates": [
+        {
+          "candidate_id": "xianyu-paqu-skill",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "候选是夸克网盘抓取主题，与闲鱼 itemId 超时无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "memory-folder-rule",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "记忆目录规则，与闲鱼接口异常无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "daily-morning-brief",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "Clawdia 身份主题，与闲鱼超时无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "rss-interest-profile",
+      "candidates": [
+        {
+          "candidate_id": "memory-folder-rule",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是 RSS 提示词内容，与记忆操作规则无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "daily-morning-brief",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是提示词定稿，与 Clawdia 身份主题无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "clippings-path",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是 RSS 兴趣提示词，与飞书图片归档路径无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "clippings-content-topics",
+      "candidates": [
+        {
+          "candidate_id": "clippings-content-topics",
+          "relation": "update",
+          "severity": "high",
+          "reason": "06-15 新增 8 份正文+16+图，取代 06-14 v4 快照",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "memory-folder-rule",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "归档主题分布与记忆文件夹规则无关",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "daily-morning-brief",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "归档主题与每日早报主题无关",
+          "suggested_action": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "results": [
+    {
+      "new_topic_id": "clippings-path",
+      "candidates": [
+        {
+          "candidate_id": "clippings-path",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息再次确认三处记忆登记，路径与原样保存规则一致",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息确认三处记忆（LONG-TERM/clippings_save_location/MEMORY）已登记",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "此候选实际是 clawdia-identity，与 Clippings 路径无关",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "clippings-content-topics",
+      "candidates": [
+        {
+          "candidate_id": "clippings-content-topics",
+          "relation": "update",
+          "severity": "high",
+          "reason": "2026-06-20 新增 18 篇归档，主题分布快照需例行 supersede",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息仅描述归档内容，不涉及路径变更",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "身份主题与归档内容快照无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "nightly-compress-cron",
+      "candidates": [
+        {
+          "candidate_id": "nightly-compress-cron",
+          "relation": "update",
+          "severity": "high",
+          "reason": "新 cron id 0fc7b351 替换 4a655237，记录 06-20 重建与手动执行",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息涉及 cron 与夜间压缩流水线，与路径同步主题无关",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息与闲鱼/quark 桥接主题无关",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "xianyu-paqu-skill",
+      "candidates": [
+        {
+          "candidate_id": "xianyu-paqu-skill",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "三个 itemId 持续超时事实一致，强化当前记忆",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "与 Clippings 路径切换主题无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "与身份事实主题无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "quark-baocun",
+      "candidates": [
+        {
+          "candidate_id": "quark-baocun",
+          "relation": "update",
+          "severity": "high",
+          "reason": "2026-06-20 转存 13 条全部成功，累计规模继续增长，需更新累计数字",
+          "suggested_action": "supersede"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "daily-morning-brief",
+      "candidates": [
+        {
+          "candidate_id": "daily-morning-brief",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "积压早报推送与闲鱼文案润色规则无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "早报补推与 Clippings 路径切换无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "早报推送与 Clawdia 身份定义无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    }
+  ]
+}

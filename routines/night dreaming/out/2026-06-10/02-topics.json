@@ -1,0 +1,69 @@
+{
+  "topics": [
+    {
+      "id": "clippings-save-path",
+      "type": "preference",
+      "headline": "飞书图片/链接原文保存到指定 Clippings 目录",
+      "content": "用户要求通过飞书发送的图片和链接按原文保存到 E:\\Desktop\\大灿的知识库\\Clippings 文件夹，且首张图先总结后被要求改为原文保存，后续均存原文。此为长期规则，已同步写入 LONG-TERM.md、clippings_save_location.md、MEMORY.md 三处记忆文件。",
+      "confidence": "high",
+      "evidence": "飞书图片直接保存原文到 kb/Clippings"
+    },
+    {
+      "id": "nightly-compress-schedule",
+      "type": "capability",
+      "headline": "设置 nightly-compress.js 每天 00:00 定时执行",
+      "content": "为用户建立每天 00:00 执行 routines/nightly-compress.js 的定时任务，任务 id 为 cd758ee2，用于自动压缩归档当日记忆内容。",
+      "confidence": "high",
+      "evidence": "每天 00:00 执行 nightly-compress.js"
+    },
+    {
+      "id": "morning-brief-push",
+      "type": "preference",
+      "headline": "触发早报原样推送",
+      "content": "用户多次要求将早报内容原样推送，连续推送了 06-05、06-07、06-08、06-09 多日早报；06-09 推送后无回应，待确认是否送达。",
+      "confidence": "high",
+      "evidence": "多次触发早报原样推送"
+    },
+    {
+      "id": "xianyu-quark-bridge-tools",
+      "type": "capability",
+      "headline": "使用 opencli 抓取闲鱼、用夸克 Bridge 转存网盘",
+      "content": "用户用 opencli 抓取闲鱼链接素材（itemId 957802254502 成功，941194734752/1043321750721 连续超时失败疑似限流），用夸克 Bridge 转存网盘链接（d73668419dae 45420 文件、b3067d583d3f 6261 文件）均入 2026-06-08/ 目录。",
+      "confidence": "high",
+      "evidence": "opencli 抓取闲鱼 + 夸克 Bridge 转存"
+    },
+    {
+      "id": "me-os-project",
+      "type": "project",
+      "headline": "维护 me-os 个人 AI 助理系统",
+      "content": "工作目录为 E:\\Desktop\\me-os，集成 Clippings 知识库、记忆文件体系（Identity.md、LONG-TERM.md、MEMORY.md）、routines 脚本和定时任务，是用户个人 AI 助理的总载体。",
+      "confidence": "high",
+      "evidence": "E:\\Desktop\\me-os · 共 28 轮"
+    },
+    {
+      "id": "identity-definition",
+      "type": "fact",
+      "headline": "AI 助理身份定义来自 instructions/Identity.md",
+      "content": "AI 助理在 MetaBot 内担任英语学习老师角色，在 me-os 项目中作为张业灿的个人 AI 助理（Clawdia），身份定义来源文件为 instructions/Identity.md。",
+      "confidence": "high",
+      "evidence": "身份定义来自 instructions/Identity.md"
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "open-2026-06-10-1",
+      "question": "微博视频链接 5304611612394788 抓取失败，用户登录后仍因 JS 验证无法抓取，是否需要手动截图保存？",
+      "context": "Session 1 遗留，JS 验证阻碍自动化抓取，疑似需人工介入"
+    },
+    {
+      "id": "open-2026-06-10-2",
+      "question": "06-09 早报推送后无回应，是否实际送达？",
+      "context": "Session 1 中推送的 06-09 早报未收到反馈，需确认推送链路"
+    },
+    {
+      "id": "open-2026-06-10-3",
+      "question": "闲鱼 itemId 941194734752（光刻机学习资料）和 1043321750721（英语四级词汇）连续 3 次接口超时，是否需稍后再试或更换抓取策略？",
+      "context": "Session 2 中疑似限流/风控导致 TIMEOUT"
+    }
+  ]
+}

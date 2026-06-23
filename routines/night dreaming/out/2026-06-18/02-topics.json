@@ -1,0 +1,61 @@
+{
+  "topics": [
+    {
+      "id": "clippings-path",
+      "type": "fact",
+      "headline": "Clippings 路径统一写入三处记忆",
+      "content": "飞书图片/链接素材统一保存路径为 E:\\Desktop\\大灿的知识库\\Clippings（原 kb/clippings 路径已纠正），并同步写入 memory/LONG-TERM.md、memory/clippings_save_location.md、memory/MEMORY.md 索引三处。",
+      "confidence": "high",
+      "evidence": "Clippings 路径已写进 memory/LONG-TERM.md + memory/clippings_save_location.md + memory/MEMORY.md 索引"
+    },
+    {
+      "id": "nightly-compress-cron",
+      "type": "fact",
+      "headline": "00:00 nightly-compress 任务重建",
+      "content": "修复 routines/night dreaming/nightly-compress.js 路径（带空格）后删除旧任务 4a655237，新建 cron id 0fc7b351 于每天 00:00 触发，7 天后过期需重建。",
+      "confidence": "high",
+      "evidence": "删除旧任务 4a655237 重建为 0fc7b351"
+    },
+    {
+      "id": "xianyu-paqu-skill",
+      "type": "fact",
+      "headline": "闲鱼抓取 opencli 接口持续超时",
+      "content": "闲鱼 opencli 接口对 3 个 itemId 反复抓取均返回 EMPTY_RESULT::接口超时（限流/风控），待接口恢复重试；同时用 xianyu-paqu skill 成功抓取资深工程师资料集、跨境电商 AI Skill、高考志愿 excel。",
+      "confidence": "high",
+      "evidence": "3 个闲鱼 itemId 反复抓取均 EMPTY_RESULT::接口超时"
+    },
+    {
+      "id": "xianyu-product-polish",
+      "type": "capability",
+      "headline": "闲鱼商品文案润色规则",
+      "content": "闲鱼商品 md 润色规则：标题 ≤30 字必带时效词、描述改写比例 ≥40%、项目符号分点、规避禁用词；已覆盖资深工程师资料集、跨境电商 AI Skill、高考志愿 excel 三个商品。",
+      "confidence": "high",
+      "evidence": "标题 ≤30 字 + 时效词、描述改写 ≥40%、项目符号分点、不用禁用词"
+    },
+    {
+      "id": "memory-folder-rule",
+      "type": "fact",
+      "headline": "Clippings 归档触发方式与批量规模",
+      "content": "用户通过飞书发图并以「请分析这张图片」为统一触发指令，单次会话连续触发 12+ 张图，每张识别后原文保存为一个 .md，文件名即图片标题。",
+      "confidence": "high",
+      "evidence": "用「请分析这张图片」连续触发多张图，识别后原文落到 Clippings 共 12 篇"
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "open-2026-06-18-1",
+      "question": "闲鱼 opencli 接口何时恢复？3 个失败 itemId（941194734752 光刻机、1043321750721 四级词汇、1015932346450 B 站下载器）能否在接口恢复后自动重试？",
+      "context": "批处理 2/3 失败持续未根治，疑似限流/风控"
+    },
+    {
+      "id": "open-2026-06-18-2",
+      "question": "Session 16ab48b3 中 Q8/Q34 两张图无任何回复是否真为模型抽空？是否需要补识别并落档？",
+      "context": "用户发来图片但 assistant 未输出内容，疑似输出异常"
+    },
+    {
+      "id": "open-2026-06-18-3",
+      "question": "夸克网盘转存的高考语文答案（45,420 份）与志愿大数据（6,261）两条链接后续如何分发到闲鱼商品目录？",
+      "context": "已转存但尚未与闲鱼商品流程打通"
+    }
+  ]
+}

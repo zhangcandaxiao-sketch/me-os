@@ -1,0 +1,186 @@
+{
+  "results": [
+    {
+      "new_topic_id": "clippings-path",
+      "candidates": [
+        {
+          "candidate_id": "clippings-path",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息与 v3 内容一致，强化三处写入规则",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "Clippings 路径与闲鱼/夸克桥接无关",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "xianyu-paqu-skill",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "Clippings 路径与闲鱼抓取 skill 无关",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "summary-style",
+      "candidates": [
+        {
+          "candidate_id": "summary-style",
+          "relation": "update",
+          "severity": "medium",
+          "reason": "新增例外：图片归档与早报推送按原文不总结",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "图片归档与早报推送规则，与路径变更无关",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "nightly-compress-cron",
+      "candidates": [
+        {
+          "candidate_id": "nightly-compress-cron",
+          "relation": "update",
+          "severity": "high",
+          "reason": "具体化路径错误细节与新 cron id 0fc7b351、7 天过期机制",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "候选实际为 clawdia-identity，与 cron 无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "clippings-path",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "涉及 Clippings 路径，与定时任务无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "xianyu-paqu-skill",
+      "candidates": [
+        {
+          "candidate_id": "xianyu-paqu-skill",
+          "relation": "update",
+          "severity": "medium",
+          "reason": "新增三个具体 itemId 超时事实，待限流恢复后重试",
+          "suggested_action": "mark-pending-verify"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息为闲鱼超时，与夸克桥接身份条目无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "clippings-path",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息为闲鱼抓取超时，与 Clippings 路径规则无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "batch-fail-handling",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "闲鱼持续 TIMEOUT 印证既有降级方案仍需保留",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "xianyu-product-polish",
+      "candidates": [
+        {
+          "candidate_id": "xianyu-product-polish",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息是润色流程成功落地的实证，强化既有规则",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "候选实际为 clawdia-identity 主题，与商品文案无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "clippings-path",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息不涉及 Clippings 路径同步写入规则",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "quark-link-archive",
+      "candidates": [
+        {
+          "candidate_id": "quark-link-archive",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "11/11 成功归档到 2026-06-08 目录，流程仍可用",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是夸克归档，与身份条目无关",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "clippings-path",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "归档写入 Clippings 子路径，与路径规则一致",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "weibo-video-grab",
+      "candidates": [
+        {
+          "candidate_id": "weibo-video-grab",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "再次确认微博视频抓取限制，事实一致",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "微博视频抓取与身份主题无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "clippings-path",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "微博视频抓取与 Clippings 路径主题无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    }
+  ]
+}

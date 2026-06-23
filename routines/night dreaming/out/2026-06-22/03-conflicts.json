@@ -1,0 +1,127 @@
+{
+  "results": [
+    {
+      "new_topic_id": "clippings-path",
+      "candidates": [
+        {
+          "candidate_id": "clippings-path",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "再次确认飞书图片原样归档+三处记忆写入，与 v6 一致",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "批量入库10+图片至Clippings并登记三处记忆，与现有规则一致",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "该候选实际为 clawdia-identity，与 Clippings 归档无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "nightly-compress-cron",
+      "candidates": [
+        {
+          "candidate_id": "aria2c",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "aria2c 是下载器，与 nightly-compress 定时任务无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "transfer-sh",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "transfer-sh 是网盘转存，与 cron 任务修复无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "whisper-cpp",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "whisper-cpp 是语音转录，与 cron 任务修复无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "xianyu-product-polish",
+      "candidates": [
+        {
+          "candidate_id": "xianyu-product-polish",
+          "relation": "update",
+          "severity": "high",
+          "reason": "新增具体润色规范：段首符、分隔符、颜文字、砍细节",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "multivar-diag",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "多变量诊断方法论，与闲鱼文案风格无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "daily-summary-7steps",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "记忆流程方法论，与文案风格规范无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "daily-summary-7steps",
+      "candidates": [
+        {
+          "candidate_id": "daily-summary-7steps",
+          "relation": "update",
+          "severity": "medium",
+          "reason": "为 7 步流程中的第⑦步摘要补充三条去重规则",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "multivar-diag",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "多变量诊断方法论，与摘要去重补丁无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "daily-morning-brief",
+      "candidates": [
+        {
+          "candidate_id": "daily-morning-brief",
+          "relation": "update",
+          "severity": "low",
+          "reason": "补充早报 429 重试逻辑缺陷已知未修复",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "与 Clippings 路径同步无关",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "与身份或闲鱼夸克桥接无关",
+          "suggested_action": ""
+        }
+      ]
+    }
+  ]
+}

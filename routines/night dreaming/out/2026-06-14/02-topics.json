@@ -1,0 +1,98 @@
+{
+  "topics": [
+    {
+      "id": "clippings-path",
+      "type": "fact",
+      "headline": "飞书图片一律原文归档到指定 Clippings 目录",
+      "content": "2026-06-14 进一步强化并多路径同步：飞书连续多图全部按原文 md 格式保存至 E:\\Desktop\\大灿的知识库\\Clippings，并将此规则同步登记到 LONG-TERM.md、clippings_save_location.md、MEMORY.md 三处。Session3 一次性处理 10+ 张图片（FDE 国内落地、AI 时代乙方悲剧、海葵音乐 JD、Obscura、agency-agents、循环工程、生产 vs 消费、Token 生产与分销等）按'识图→保持原文→落 md'流程归档。",
+      "confidence": "high",
+      "evidence": "建立飞书图片一律原样归档到 kb/Clippings 规则并纠正路径"
+    },
+    {
+      "id": "path-sync",
+      "type": "preference",
+      "headline": "路径变更必须三处同步登记",
+      "content": "当日两轮主动触发路径同步：一次把 LONG-TERM.md / clippings_save_location.md / MEMORY.md 三处路径统一切换为 E:\\Desktop\\大灿的知识库\\Clippings；后续又把同一规则再登记一次，确保规则文件、保存位置配置、长期记忆三处一致。",
+      "confidence": "high",
+      "evidence": "路径同步登记至 LONG-TERM / SKILL / MEMORY 三处"
+    },
+    {
+      "id": "nightly-compress-cron",
+      "type": "fact",
+      "headline": "重建并验证 00:00 nightly-compress 定时任务",
+      "content": "Session1 重建 id=cd758ee2 的 nightly-compress 定时任务并验证成功；但 Session2 执行 routines/nightly-compress.js 时报文件不存在，需要确认真实脚本路径（候选 routines/night dreaming/ 或 morning-briefing/ 对称文件）。",
+      "confidence": "high",
+      "evidence": "重建并验证 00:00 nightly-compress 定时任务 id cd758ee2"
+    },
+    {
+      "id": "trendradar",
+      "type": "fact",
+      "headline": "trendradar 是 8080 端口新闻聚合站非交易服务",
+      "content": "Session2 通过查记忆纠正命名混淆：trendrader 实际是 trendradar，跑在 8080 端口，是 Python SimpleHTTP 服务的静态新闻聚合站，并非交易服务。与之并列的 we-rss 在 localhost:8001 通过 curl 走 HTTP API。",
+      "confidence": "high",
+      "evidence": "trendradar 实为 trendradar（8080 跑的是 Python SimpleHTTP 新闻站，不是交易服务）"
+    },
+    {
+      "id": "we-mp-rss",
+      "type": "fact",
+      "headline": "werss 400 Bad Request 根因为 webhook URL 域名拼错",
+      "content": "排查 werss 消息任务测试发送报 400：根因是数据库里 webhook URL 域名被错填为非法 'feishuc'（应为 feishu.cn）；梳理 FastAPI test_message_task → jobs/webhook.py 中 web_hook / call_webhook / TemplateParser 的调用链，确认 message_type=1 走 webhook 路径。手动用修复后 Jinja2 模板渲染黄石发布最新 5 篇推送成功，飞书返回 code:0 success。但任务模板 mps_id 仍为空，自动路径未真正跑通。",
+      "confidence": "high",
+      "evidence": "webhook URL 域名曾被错填为非法 feishuc（正常应为 feishu.cn）"
+    },
+    {
+      "id": "xianyu-paqu-skill",
+      "type": "fact",
+      "headline": "闲鱼抓取遇连续 3 次接口超时疑侧限流",
+      "content": "当日闲鱼多次因接口超时与 Chrome 未开反复重试；Session3 明确 itemId 941194734752（光刻机）与 1043321750721（四级词汇）连续 3 次返回 EMPTY_RESULT: TIMEOUT::接口超时，doctor 重启未恢复，疑闲鱼侧限流/风控，待接口恢复重试。夸克侧当日转存 2 条成功：高考语文答案估分 save_count 45,420、高考志愿填报大数据 save_count 6,261。",
+      "confidence": "high",
+      "evidence": "连续 3 次接口超时 EMPTY_RESULT TIMEOUT 接口超时"
+    },
+    {
+      "id": "twentyfour-solarterms-video",
+      "type": "project",
+      "headline": "24 节气短视频批量改名完成待补充新素材",
+      "content": "Session2 用 Python 把 C:\\Users\\16008\\Downloads\\二十四节气短视频｜分节气版减集 下 24 个 P 编号 mp4 批量改为标准节气名（立春…大寒），C:\\Users\\16008\\Desktop 为默认下载目标。下载新素材给出两条路线：Pexels + yt-dlp/ffmpeg，和 mcp__MiniMax-Vision__generate_video AI 生成，但当日仅完成改名未实际执行下载/生成。",
+      "confidence": "high",
+      "evidence": "24 个 P 编号 mp4 批量改为标准节气名"
+    },
+    {
+      "id": "clippings-content-topics",
+      "type": "fact",
+      "headline": "当日 Clippings 归档主题分布",
+      "content": "2026-06-14 Clippings 新增约 15 篇：Session1 Noah Brier 个人 AI 工作流、寄生创业、小红书家居博主副业、鹤岗 3700 元买房收缩城市、ProductHunt 三日微型 SaaS 挑战、微信读书邀请送书、AI News Daily 2026-06-01；Session3 FDE 国内落地、AI 时代乙方悲剧、海葵音乐 JD、Obscura 无头浏览器、agency-agents、循环工程、生产 vs 消费、Token 生产与分销等。",
+      "confidence": "high",
+      "evidence": "Noah Brier 个人 AI 工作流.md、创业最快的方式寄生.md 等"
+    },
+    {
+      "id": "weibo-video-grab",
+      "type": "methodology",
+      "headline": "微博视频因 JS 验证无法自动抓取需用户改发截图",
+      "content": "Session1 尝试抓取微博视频链接失败，根因是 JS 验证阻挡自动抓取，确立 fallback 规则：用户改发截图，由识图路径归档。",
+      "confidence": "high",
+      "evidence": "微博视频链接因 JS 验证无法自动抓取，需用户改发截图"
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "open-2026-06-14-1",
+      "question": "nightly-compress 真实脚本路径是什么？routines/nightly-compress.js 不存在",
+      "context": "Session1 重建定时任务 id cd758ee2，Session2 执行 routines/nightly-compress.js 报文件不存在，候选位置 routines/night dreaming/ 或 morning-briefing/ 对称文件"
+    },
+    {
+      "id": "open-2026-06-14-2",
+      "question": "06-06/06-08/06-09/06-10/06-12/06-13 早报因 429 限流未全部补发，何时重试",
+      "context": "补发 06-05 至 06-13 共 9 天早报，多次遇 429 限流，部分日期未成功"
+    },
+    {
+      "id": "open-2026-06-14-3",
+      "question": "werss 任务模板 mps_id 为空，自动任务路径何时修复",
+      "context": "当前推送依赖手动渲染 Jinja2 模板补齐，自动路径尚未真正跑通"
+    },
+    {
+      "id": "open-2026-06-14-4",
+      "question": "闲鱼接口超时（光刻机/四级词汇）何时恢复，需重试 itemId 957802254502、941194734752、1043321750721",
+      "context": "连续 3 次 EMPTY_RESULT: TIMEOUT::接口超时，doctor 重启未恢复，疑侧限流"
+    }
+  ]
+}

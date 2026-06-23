@@ -1,0 +1,16 @@
+[2026-06-17T16:01:28.569Z]   [supersede] 决策版本 v7 倒退，强制 v8
+[2026-06-17T16:01:28.574Z]   [supersede] 决策版本 v7 倒退，强制 v8
+[2026-06-17T16:01:28.574Z]   [supersede] 决策版本 v3 倒退，强制 v4
+[2026-06-17T16:01:28.574Z]   [update] 决策版本 v3 倒退，强制 v5
+[2026-06-18T16:00:59.436Z]   [supersede] 决策版本 v9 倒退，强制 v10
+[2026-06-19T16:01:41.354Z] callLLMJson 第 1 次失败: Expected ',' or '}' after property value in JSON at position 284 (line 9 column 86)
+[2026-06-19T16:02:22.752Z]   [supersede] 决策版本 v2 倒退，强制 v3
+[2026-06-19T16:02:22.754Z]   [supersede] 决策版本 v7 倒退，强制 v8
+[2026-06-19T16:02:22.754Z]   [supersede] 决策版本 v11 倒退，强制 v13
+[2026-06-20T16:01:19.205Z]   [supersede] 决策版本 v9 倒退，强制 v12
+[2026-06-20T16:01:19.209Z]   [supersede] 决策版本 v14 倒退，强制 v17
+[2026-06-20T16:01:19.209Z]   [supersede] 决策版本 v6 倒退，强制 v8
+[2026-06-21T16:00:46.217Z]   [supersede] 决策版本 v13 倒退，强制 v14
+[2026-06-21T16:00:46.220Z]   [supersede] 决策版本 v18 倒退，强制 v19
+[2026-06-22T16:00:37.416Z]   [create] #nightly-compress-cron 已存在（id 冲突），强制降级为 update
+[2026-06-22T16:00:37.417Z]   [update] 决策版本 v1 倒退，强制 v22

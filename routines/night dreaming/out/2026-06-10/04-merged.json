@@ -1,0 +1,64 @@
+{
+  "decisions": [
+    {
+      "candidate_id": "clippings-save-path",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "飞书剪贴保存到指定 Clippings 目录",
+      "content": "用户偏好：飞书中接收的图片或链接原文需统一保存到指定的 Clippings 目录，作为个人知识素材的归档路径。该规则适用于自动剪贴流程，确保内容可追溯、可复用。",
+      "change_reason": "首次记录该偏好设置，无现有主题冲突。",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "nightly-compress-schedule",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "nightly-compress.js 每日 00:00 定时执行",
+      "content": "系统能力：通过 nightly-compress.js 脚本在每天 00:00 定时触发压缩任务，用于整理当日记忆/日志数据。该能力依赖定时任务调度器，确保长期运行的稳定压缩链路。",
+      "change_reason": "首次记录该定时能力配置，无现有主题冲突。",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "morning-brief-push",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "早报原样推送触发偏好",
+      "content": "用户偏好：触发早报时，按生成内容原样推送，不做额外的摘要、改写或删减。该规则保证信息完整性与用户预期一致性，避免在推送环节引入加工偏差。",
+      "change_reason": "首次记录该推送偏好，无现有主题冲突。",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "xianyu-quark-bridge-tools",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "闲鱼抓取与夸克 Bridge 网盘转存工具链",
+      "content": "系统能力：使用 opencli 抓取闲鱼商品/订单信息，并通过夸克 Bridge 工具将资源转存到网盘。该链路组合实现外部平台数据采集到个人云盘归档的自动化流程。",
+      "change_reason": "首次记录该工具链能力，无现有主题冲突。",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "me-os-project",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "me-os 个人 AI 助理系统维护",
+      "content": "项目主题：维护 me-os 个人 AI 助理系统，覆盖身份定义、能力配置、记忆管理、定时任务等模块的持续运营。该项目是 Clawdia 记忆管家所服务的核心载体，需长期跟踪演进。",
+      "change_reason": "首次记录该项目主题，无现有主题冲突。",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "identity-definition",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "AI 助理身份定义来源",
+      "content": "事实记录：AI 助理的身份定义来源于 instructions/Identity.md 文件，作为身份相关问题的权威依据。任何身份调整应同步更新该文件并触发主题复核。",
+      "change_reason": "首次记录该事实来源，无现有主题冲突。",
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+[2026-06-16T15:22:57.779Z] 飞书推送第 1 次失败: fetch failed
+[2026-06-16T15:22:59.794Z] 飞书推送第 2 次失败: fetch failed
+[2026-06-16T15:22:59.794Z] [2026-06-11] 飞书推送失败: fetch failed
+[2026-06-16T15:22:59.806Z] [2026-06-11] 已备份到 E:\Desktop\me-os\routines\morning-briefing\failures\2026-06-11.md
+[2026-06-16T15:23:04.268Z] 飞书推送第 1 次失败: fetch failed
+[2026-06-16T15:23:06.281Z] 飞书推送第 2 次失败: fetch failed
+[2026-06-16T15:23:06.281Z] [2026-06-12] 飞书推送失败: fetch failed
+[2026-06-16T15:23:06.287Z] [2026-06-12] 已备份到 E:\Desktop\me-os\routines\morning-briefing\failures\2026-06-12.md
+[2026-06-16T15:23:09.622Z] 飞书推送第 1 次失败: fetch failed
+[2026-06-16T15:23:11.632Z] 飞书推送第 2 次失败: fetch failed
+[2026-06-16T15:23:11.632Z] [2026-06-13] 飞书推送失败: fetch failed
+[2026-06-16T15:23:11.644Z] [2026-06-13] 已备份到 E:\Desktop\me-os\routines\morning-briefing\failures\2026-06-13.md
+[2026-06-16T15:23:15.287Z] 飞书推送第 1 次失败: fetch failed
+[2026-06-16T15:23:17.305Z] 飞书推送第 2 次失败: fetch failed
+[2026-06-16T15:23:17.305Z] [2026-06-14] 飞书推送失败: fetch failed
+[2026-06-16T15:23:17.317Z] [2026-06-14] 已备份到 E:\Desktop\me-os\routines\morning-briefing\failures\2026-06-14.md
+[2026-06-16T15:23:22.805Z] 飞书推送第 1 次失败: fetch failed
+[2026-06-16T15:23:24.818Z] 飞书推送第 2 次失败: fetch failed
+[2026-06-16T15:23:24.818Z] [2026-06-15] 飞书推送失败: fetch failed
+[2026-06-16T15:23:24.821Z] [2026-06-15] 已备份到 E:\Desktop\me-os\routines\morning-briefing\failures\2026-06-15.md
+[2026-06-16T15:31:33.228Z] 飞书推送第 1 次失败: fetch failed
+[2026-06-16T15:31:35.247Z] 飞书推送第 2 次失败: fetch failed
+[2026-06-16T15:31:35.247Z] [2026-06-11] 飞书推送失败: fetch failed
+[2026-06-16T15:31:35.252Z] [2026-06-11] 已备份到 E:\Desktop\me-os\routines\morning-briefing\failures\2026-06-11.md
+[2026-06-16T15:31:39.523Z] 飞书推送第 1 次失败: fetch failed
+[2026-06-16T15:31:41.540Z] 飞书推送第 2 次失败: fetch failed
+[2026-06-16T15:31:41.541Z] [2026-06-12] 飞书推送失败: fetch failed
+[2026-06-16T15:31:41.561Z] [2026-06-12] 已备份到 E:\Desktop\me-os\routines\morning-briefing\failures\2026-06-12.md
+[2026-06-16T15:31:45.984Z] 飞书推送第 1 次失败: fetch failed
+[2026-06-16T15:31:47.994Z] 飞书推送第 2 次失败: fetch failed
+[2026-06-16T15:31:47.995Z] [2026-06-13] 飞书推送失败: fetch failed
+[2026-06-16T15:31:48.014Z] [2026-06-13] 已备份到 E:\Desktop\me-os\routines\morning-briefing\failures\2026-06-13.md
+[2026-06-16T15:31:50.779Z] 飞书推送第 1 次失败: fetch failed
+[2026-06-16T15:31:52.789Z] 飞书推送第 2 次失败: fetch failed
+[2026-06-16T15:31:52.790Z] [2026-06-14] 飞书推送失败: fetch failed
+[2026-06-16T15:31:52.800Z] [2026-06-14] 已备份到 E:\Desktop\me-os\routines\morning-briefing\failures\2026-06-14.md
+[2026-06-16T15:31:57.421Z] 飞书推送第 1 次失败: fetch failed
+[2026-06-16T15:31:59.430Z] 飞书推送第 2 次失败: fetch failed
+[2026-06-16T15:31:59.430Z] [2026-06-15] 飞书推送失败: fetch failed
+[2026-06-16T15:31:59.449Z] [2026-06-15] 已备份到 E:\Desktop\me-os\routines\morning-briefing\failures\2026-06-15.md
+[2026-06-17T00:00:35.449Z] 飞书推送第 1 次失败: This operation was aborted
+[2026-06-17T00:00:37.569Z] 飞书推送第 2 次失败: MetaBot HTTP 500: {"success":false,"responseText":"","error":"Chat is busy with another task"}
+[2026-06-17T00:00:37.570Z] [2026-06-16] 飞书推送失败: MetaBot HTTP 500: {"success":false,"responseText":"","error":"Chat is busy with another task"}
+[2026-06-17T00:00:37.580Z] [2026-06-16] 已备份到 E:\Desktop\me-os\routines\morning-briefing\failures\2026-06-16.md
+[2026-06-18T00:00:39.933Z] 飞书推送第 1 次失败: This operation was aborted
+[2026-06-18T00:00:42.035Z] 飞书推送第 2 次失败: MetaBot HTTP 500: {"success":false,"responseText":"","error":"Chat is busy with another task"}
+[2026-06-18T00:00:42.035Z] [2026-06-17] 飞书推送失败: MetaBot HTTP 500: {"success":false,"responseText":"","error":"Chat is busy with another task"}
+[2026-06-18T00:00:42.039Z] [2026-06-17] 已备份到 E:\Desktop\me-os\routines\morning-briefing\failures\2026-06-17.md
+[2026-06-19T00:00:34.031Z] 飞书推送第 1 次失败: This operation was aborted
+[2026-06-19T00:00:36.075Z] 飞书推送第 2 次失败: MetaBot HTTP 500: {"success":false,"responseText":"","error":"Chat is busy with another task"}
+[2026-06-19T00:00:36.077Z] [2026-06-18] 飞书推送失败: MetaBot HTTP 500: {"success":false,"responseText":"","error":"Chat is busy with another task"}
+[2026-06-19T00:00:36.082Z] [2026-06-18] 已备份到 E:\Desktop\me-os\routines\morning-briefing\failures\2026-06-18.md
+[2026-06-20T00:00:35.208Z] 飞书推送第 1 次失败: This operation was aborted
+[2026-06-20T00:00:37.318Z] 飞书推送第 2 次失败: MetaBot HTTP 500: {"success":false,"responseText":"","error":"Chat is busy with another task"}
+[2026-06-20T00:00:37.319Z] [2026-06-19] 飞书推送失败: MetaBot HTTP 500: {"success":false,"responseText":"","error":"Chat is busy with another task"}
+[2026-06-20T00:00:37.324Z] [2026-06-19] 已备份到 E:\Desktop\me-os\routines\morning-briefing\failures\2026-06-19.md
+[2026-06-21T00:00:33.075Z] 飞书推送第 1 次失败: This operation was aborted
+[2026-06-21T00:00:35.134Z] 飞书推送第 2 次失败: MetaBot HTTP 500: {"success":false,"responseText":"","error":"Chat is busy with another task"}
+[2026-06-21T00:00:35.134Z] [2026-06-20] 飞书推送失败: MetaBot HTTP 500: {"success":false,"responseText":"","error":"Chat is busy with another task"}
+[2026-06-21T00:00:35.139Z] [2026-06-20] 已备份到 E:\Desktop\me-os\routines\morning-briefing\failures\2026-06-20.md
+[2026-06-22T00:06:45.768Z] 飞书推送第 1 次失败: fetch failed
+[2026-06-22T00:06:47.777Z] 飞书推送第 2 次失败: fetch failed
+[2026-06-22T00:06:47.777Z] [2026-06-16] 飞书推送失败: fetch failed
+[2026-06-22T00:06:47.777Z] [2026-06-16] 已备份到 E:\Desktop\me-os\routines\morning-briefing\failures\2026-06-16.md
+[2026-06-22T00:06:49.801Z] 飞书推送第 1 次失败: fetch failed
+[2026-06-22T00:06:51.807Z] 飞书推送第 2 次失败: fetch failed
+[2026-06-22T00:06:51.807Z] [2026-06-17] 飞书推送失败: fetch failed
+[2026-06-22T00:06:51.808Z] [2026-06-17] 已备份到 E:\Desktop\me-os\routines\morning-briefing\failures\2026-06-17.md

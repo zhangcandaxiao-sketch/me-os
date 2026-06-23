@@ -1,0 +1,84 @@
+{
+  "decisions": [
+    {
+      "candidate_id": "clippings-path",
+      "action": "ignore",
+      "existing_id": "clippings-path",
+      "new_version": 2,
+      "headline": "飞书图片直接原文保存到 Clippings 目录",
+      "content": "飞书图片直接原文保存到指定 Clippings 目录 E:\\Desktop\\大灿的知识库\\Clippings，不修改内容，不做总结。2026-06-17 新信息再次确认该路径与流程，未发生变更。",
+      "change_reason": "新信息与现有 v2 内容完全一致，仅是再次印证，无新事实补充",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "path-sync",
+      "action": "ignore",
+      "existing_id": "path-sync",
+      "new_version": 1,
+      "headline": "路径变更同步规则",
+      "content": "路径变更需同步至多份记忆文件（RSS 配置、Clippings 路径、能力清单等），确保所有引用点一致。2026-06-17 再次印证该规则，未触发新同步事件。",
+      "change_reason": "新信息与现有 v1 内容一致，仅是再次印证，无新事实补充",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "nightly-compress-cron",
+      "action": "supersede",
+      "existing_id": "nightly-compress-cron",
+      "new_version": 7,
+      "headline": "00:00 nightly-compress 定时任务修复（2026-06-17）",
+      "content": "00:00 nightly-compress 定时任务在 2026-06-17 发现目录路径含空格导致 ENOENT 错误，需立即修复路径引用并重新验证任务执行。继承 2026-06-16 v6 重建验证记录，新增 06-17 空格路径修复点。",
+      "change_reason": "cron 任务目录路径含空格导致 ENOENT 错误，属于路径/版本重大变更，需要修复并刷新记录",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "clippings-content-topics",
+      "action": "supersede",
+      "existing_id": "clippings-content-topics",
+      "new_version": 7,
+      "headline": "2026-06-17 Clippings 归档主题分布",
+      "content": "2026-06-17 Clippings 新增主题归档快照，取代 06-16 v6 记录。归档主题分布反映当日飞书图片原文保存的主题构成，用于追踪内容偏好变化。",
+      "change_reason": "每日归档主题快照属于例行 supersede，日期从 06-16 更新为 06-17",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "weibo-video-grab",
+      "action": "ignore",
+      "existing_id": "weibo-video-grab",
+      "new_version": 1,
+      "headline": "微博视频因 JS 验证无法自动抓取",
+      "content": "微博视频因 JS 验证无法自动抓取，需用户改发截图替代。2026-06-17 再次确认该限制依然存在，未出现新的抓取方案。",
+      "change_reason": "新信息与现有 v1 内容完全一致，仅是再次印证抓取限制事实",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "daily-morning-brief",
+      "action": "supersede",
+      "existing_id": "daily-morning-brief",
+      "new_version": 3,
+      "headline": "早报改版 v3：原样转发不修改不总结 + 429 限流经验 + 7 天过期提醒（2026-06-17）",
+      "content": "早报推送在 v2 去掉工作学习建议、强化昨日总结模块的基础上，新增三条规则：(1) 早报内容原样转发，不修改不总结；(2) 飞书 429 限流经验（重试与降频策略）；(3) 定时任务 7 天过期提醒机制。方法论层面强调原样保真优先于加工润色。",
+      "change_reason": "新增原样转发规则、429 限流经验、7 天过期提醒，属于方法论与流程重大变更",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "morning-briefing-test",
+      "action": "update",
+      "existing_id": "daily-morning-brief",
+      "new_version": 3,
+      "headline": "morning-briefing 与飞书通知链路连通性验证通过（2026-06-17）",
+      "content": "morning-briefing 脚本与飞书通知链路连通性验证通过，确认早报推送端到端可用。属于 daily-morning-brief v3 的事实补充（推送链路可用状态）。",
+      "change_reason": "morning-briefing-test 是 daily-morning-brief 推送链路的连通性事实补充，归属同一主题",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "agent-isolation",
+      "action": "ignore",
+      "existing_id": "agent-isolation",
+      "new_version": 1,
+      "headline": "Agent 独立工作区间按目录归档原则",
+      "content": "Agent 独立工作空间按目录隔离归档，确保各 agent session 文件互不污染。2026-06-17 新信息进一步印证该隔离原则，未发生变更。",
+      "change_reason": "新信息与现有 v1 内容一致，仅是再次印证工作空间隔离原则",
+      "confidence": "high"
+    }
+  ]
+}

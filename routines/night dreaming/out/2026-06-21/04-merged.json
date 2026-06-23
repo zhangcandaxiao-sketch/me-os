@@ -1,0 +1,44 @@
+{
+  "decisions": [
+    {
+      "candidate_id": "clippings-path",
+      "action": "ignore",
+      "existing_id": "clippings-path",
+      "new_version": null,
+      "headline": null,
+      "content": null,
+      "change_reason": "新信息（飞书图片原样归档路径已统一写入三处记忆）已完全包含在 v5 现有主题中，无新事实增量",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "nightly-compress-cron",
+      "action": "update",
+      "existing_id": "nightly-compress-cron",
+      "new_version": 18,
+      "headline": "00:00 nightly-compress 定时任务路径修复（2026-06-21）",
+      "content": "00:00 nightly-compress 定时任务路径已修复：脚本路径从 nightly-compress.js 修正为 routines/night dreaming/nightly-compress.js。2026-06-21 确认 cron 调用路径与实际脚本位置一致，夜间记忆总结流水线恢复正常调度（2026-06-20 累计更新基础上再修复路径问题）。",
+      "change_reason": "本次为脚本调用路径再次修正，属于事实补充（path fix），非整体方法论变更",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "weibo-video-grab",
+      "action": "ignore",
+      "existing_id": "weibo-video-grab",
+      "new_version": null,
+      "headline": null,
+      "content": null,
+      "change_reason": "新信息（微博视频因 JS 验证无法自动抓取）已完全包含在 v2 现有主题中，无新事实增量",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "daily-morning-brief",
+      "action": "update",
+      "existing_id": "daily-morning-brief",
+      "new_version": 13,
+      "headline": "2026-06-21 早报已连续推送 14 天",
+      "content": "2026-06-21 早报已成功推送，累计连续 14 天稳定输出（v12 基础：2026-06-20 Clippings 归档主题分布）。早报流水线持续运行，主题分布与归档规则按既定策略执行。",
+      "change_reason": "新信息（连续 14 天推送里程碑）是对 daily-morning-brief 主题的事实补充，属于时效性状态更新",
+      "confidence": "high"
+    }
+  ]
+}

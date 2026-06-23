@@ -1,0 +1,153 @@
+{
+  "results": [
+    {
+      "new_topic_id": "clippings-path",
+      "candidates": [
+        {
+          "candidate_id": "clippings-path",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息与v5飞书图片原样归档到Clippings完全一致",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息再次确认Clippings路径统一,与path-sync一致",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "此候选为Clawdia身份定义,与Clippings路径归档无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "nightly-compress-cron",
+      "candidates": [
+        {
+          "candidate_id": "nightly-compress-cron",
+          "relation": "update",
+          "severity": "high",
+          "reason": "路径修复，7 天后自动过期需重建，更新任务状态",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "update",
+          "severity": "medium",
+          "reason": "路径错误修复印证路径同步规则，新增待确认项",
+          "suggested_action": "mark-pending-verify"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "与定时任务路径修复无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "weibo-video-grab",
+      "candidates": [
+        {
+          "candidate_id": "weibo-video-grab",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "与既有事实一致，再次确认 JS 验证问题持续存在",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息为微博抓取能力，与路径同步无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "该候选实为 Clawdia 身份主题，与微博抓取无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "daily-morning-brief",
+      "candidates": [
+        {
+          "candidate_id": "daily-morning-brief",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息是早报推送流水，与归档主题分布无直接更新关系",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "早报推送事件与路径同步机制无关",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "xianyu-paqu-skill",
+      "candidates": [
+        {
+          "candidate_id": "xianyu-paqu-skill",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息再次确认图片/早报按原文不总结归档推送规则",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "update",
+          "severity": "medium",
+          "reason": "新信息证实 Clippings 落盘运作正常，强化路径切换事实",
+          "suggested_action": "mark-pending-verify"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息涉及图片归档，与 Clawdia 身份主题无关",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "night-dreaming-pipeline",
+      "candidates": [
+        {
+          "candidate_id": "night-dreaming-pipeline",
+          "relation": "update",
+          "severity": "high",
+          "reason": "流水线已从 5 步升级为 6 步，属事实版本变更",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息为流水线运行状态，与路径同步无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息与身份定义无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    }
+  ]
+}

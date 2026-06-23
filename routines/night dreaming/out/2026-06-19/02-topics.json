@@ -1,0 +1,85 @@
+{
+  "topics": [
+    {
+      "id": "summary-style",
+      "type": "preference",
+      "headline": "图片/早报按原文不总结归档推送",
+      "content": "用户要求飞书图片按原文保存到 Clippings 目录（不总结、不改写），积压的每日早报也原样推送过来。该规则已稳定运行多日，属于明确的存储偏好。",
+      "confidence": "high",
+      "evidence": "按原文不总结规则归档"
+    },
+    {
+      "id": "path-sync",
+      "type": "preference",
+      "headline": "Clippings 路径正式切换并写入三处记忆",
+      "content": "Session 2 把 Clippings 素材保存路径从旧位置改到 E:\\Desktop\\大灿的知识库\\Clippings，并更新 memory 中三处规则（路径 + 新建 feedback 规则 + 索引），之后所有传图都落到新目录。",
+      "confidence": "high",
+      "evidence": "改了 memory 三处规则（路径 + 新建 feedback 规则 + 索引）"
+    },
+    {
+      "id": "xianyu-paqu-skill",
+      "type": "fact",
+      "headline": "闲鱼三个 itemId 持续接口超时待恢复",
+      "content": "2026-06-19 闲鱼 itemId 941194734752（光刻机）/ 1043321750721（四级词汇）/ 1015932346450（B 站下载器）三个持续 EMPTY_RESULT: TIMEOUT::接口超时，待闲鱼侧限流恢复后重试。",
+      "confidence": "high",
+      "evidence": "三个持续 EMPTY_RESULT: TIMEOUT::接口超时"
+    },
+    {
+      "id": "weibo-video-grab",
+      "type": "fact",
+      "headline": "微博视频仍需用户手动发截图",
+      "content": "微博视频链接因 JS 验证无法自动抓取，2026-06-19 再次确认需用户手动发截图后再处理。",
+      "confidence": "high",
+      "evidence": "微博视频链接因 JS 验证无法自动抓取"
+    },
+    {
+      "id": "nightly-compress-cron",
+      "type": "fact",
+      "headline": "nightly-compress 定时任务修复并存在过期风险",
+      "content": "2026-06-19 发现并修复 00:00 nightly-compress 定时任务路径错误（routines/nightly-compress.js 不存在，实际在 routines/night dreaming/），重新注册任务 id 0fc7b351；手动跑通一次 task b4zj3p8ck。该任务 7 天后会过期，到期需重建。",
+      "confidence": "high",
+      "evidence": "任务 id 0fc7b351；7 天后会过期"
+    },
+    {
+      "id": "daily-morning-brief",
+      "type": "fact",
+      "headline": "06-05 至 06-18 积压早报已原样推送完毕",
+      "content": "Session 1 把 06-05 到 06-18 共 14 天积压的每日早报原样推送给用户。06-18 早报推送后助手未回应（疑似中断），未确认用户是否完整收到。",
+      "confidence": "medium",
+      "evidence": "原样推送了 06-05 到 06-18 共 14 天早报"
+    },
+    {
+      "id": "xianyu-product-rule",
+      "type": "methodology",
+      "headline": "闲鱼商品文案润色覆写流程",
+      "content": "Session 2 串行抓取 4 个闲鱼商品（部分需重试 + 文案润色覆写），其中 3 个成功落盘到 E:\\Desktop\\project\\闲鱼商品\\：资深工程师电子资料集 / 跨境电商 AI Skill 系统 / 2026 高考志愿填报 excel。",
+      "confidence": "high",
+      "evidence": "部分需重试 + 文案润色覆写"
+    },
+    {
+      "id": "quark-link-archive",
+      "type": "methodology",
+      "headline": "夸克网盘批量转存归档",
+      "content": "2026-06-08 批次 11/11 夸克链接转存成功（45,420 + 6,261 + 2,055 等文件数），归档到夸克子目录；途中多次因夸克 Bridge 断开重试。",
+      "confidence": "high",
+      "evidence": "2026-06-08/ 夸克 11/11 转存成功"
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "open-2026-06-19-1",
+      "question": "06-18 早报推送后助手疑似中断，用户是否完整收到？",
+      "context": "Session 1 末段提到 06-18 早报推送后助手未回应，需要确认推送是否成功以及后续是否需要重发。"
+    },
+    {
+      "id": "open-2026-06-19-2",
+      "question": "nightly-compress 任务 id 0fc7b351 在 2026-06-26 过期后是否需要自动重建脚本？",
+      "context": "当前修复后的定时任务带有 7 天过期属性，过期后路径问题可能复发，建议预先写一个自愈或重建提醒机制。"
+    },
+    {
+      "id": "open-2026-06-19-3",
+      "question": "闲鱼三个超时的 itemId（光刻机/四级词汇/B 站下载器）是否需要降级为人工协助或换 IP 重试策略？",
+      "context": "已连续多日 EMPTY_RESULT: TIMEOUT，待闲鱼侧限流恢复后是否仍按原策略重试，还是切换为人工/换通道？"
+    }
+  ]
+}

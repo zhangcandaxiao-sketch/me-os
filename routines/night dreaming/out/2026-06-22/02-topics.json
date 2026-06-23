@@ -1,0 +1,69 @@
+{
+  "topics": [
+    {
+      "id": "clippings-path",
+      "type": "fact",
+      "headline": "飞书图片按原文不总结归档",
+      "content": "飞书发来的图片一律原样保存到 Clippings，不做内容总结；批量入库 10+ 张图片到 `E:\\Desktop\\大灿的知识库\\Clippings`，路径登记至 LONG-TERM / SKILL / MEMORY 三处记忆文件。",
+      "confidence": "high",
+      "evidence": "先纠正 Clippings 保存规则为原文不总结"
+    },
+    {
+      "id": "nightly-compress-cron",
+      "type": "capability",
+      "headline": "nightly-compress 定时任务路径修复",
+      "content": "nightly-compress cron 任务修复后 id=0fc7b351 每天 00:00 跑 `routines/night dreaming/nightly-compress.js`（带空格目录名），手动触发 task id: bygwozwrr / bcxpdrbne。",
+      "confidence": "high",
+      "evidence": "nightly-compress cron 路径修复实际文件带空格目录"
+    },
+    {
+      "id": "xianyu-product-polish",
+      "type": "methodology",
+      "headline": "闲鱼商品文案风格对齐方向",
+      "content": "xianyu-desc-gen skill 文案风格对齐：段首符用 ▎、行内分隔用 |、小节标题用【】包装；禁止 emoji 改用 (´･ω･`) 类标点颜文字每条 2-3 个；砍掉文件数/版本号/大小/日期等细节保持神秘感；段首符号代替一整段话。",
+      "confidence": "high",
+      "evidence": "段首符用 ▎、行内分隔用 |、小节标题用【】包装"
+    },
+    {
+      "id": "daily-summary-7steps",
+      "type": "methodology",
+      "headline": "daily 摘要规则三条去重补丁",
+      "content": "改 `summarize-worker.js` 的 `buildSummaryPrompt`，加入三条去重规则：已稳定规则不重述、运维动作不算新事实、路径规则只在变更日详写，解决 daily 反复出现补推14天/路径切换不准确描述。",
+      "confidence": "high",
+      "evidence": "加入三条去重规则（已稳定规则不重述、运维动作不算新事实、路径规则只在变更日详写）"
+    },
+    {
+      "id": "clippings-morning-summary",
+      "type": "project",
+      "headline": "Clippings 第二天早报总结功能上线",
+      "content": "新增 `summarizeNewClippings` 按文件 mtime 日期分组写入 `clippings-summary/{yesterday}.md`，`morning-briefing.js` 在 LLM prompt 里读取并插入；用户存文章后第二天早报能收到那段内容的总结。",
+      "confidence": "high",
+      "evidence": "summarizeNewClippings 按文件 mtime 日期分组写入 clippings-summary/{yesterday}.md"
+    },
+    {
+      "id": "daily-morning-brief",
+      "type": "fact",
+      "headline": "早报 429 限流重试逻辑未优化",
+      "content": "早报 429 限流重试逻辑（morning-briefing.js 重试只有 2 次、不读 Retry-After）已分析但本次未改，用户明确表示不关心；本次只做了对 daily 质量无影响的部分。",
+      "confidence": "medium",
+      "evidence": "早报 429 限流重试逻辑已分析但本次未改"
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "open-2026-06-22-1",
+      "question": "SKILL.md 实际修改未完成，是否要立即写入对齐后的条款？",
+      "context": "xianyu-desc-gen skill 风格已对齐方向并出三轮样例，但 SKILL.md 本身本次未改动，还需把约束规则/模块清单/平台风格段写入；并用新规则重写稀缺收藏版、职场副业版两份描述验证通用性，最后回灌新样例回 loop engineering-20260622 例子目录。"
+    },
+    {
+      "id": "open-2026-06-22-2",
+      "question": "cron 任务 7 天后自动过期，到期需重建——是否需要自动化续期机制？",
+      "context": "nightly-compress cron 任务 id=0fc7b351 每天 00:00 跑，但 7 天后自动过期，目前无自动续期机制。"
+    },
+    {
+      "id": "open-2026-06-22-3",
+      "question": "Session 2 和 Session 4 为空 session，是否存在记录/触发 bug？",
+      "context": "Session 5fc34dc2（video-subtitle-remover-1.4.0）和 Session ef955a94（me-os）都是 0 轮、无 Q&A、无产物的空 session，可能需排查会话触发逻辑。"
+    }
+  ]
+}

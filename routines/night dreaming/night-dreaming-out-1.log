@@ -1,0 +1,124 @@
+[2026-06-03T17:41:18.119Z] night-dreaming 启动
+[2026-06-03T17:41:18.129Z] 模型: MiniMax-M3-highspeed
+[2026-06-03T17:41:18.129Z] 端点: https://api.minimaxi.com/anthropic
+[2026-06-03T17:41:18.129Z] daily 目录: E:\Desktop\me-os\memory\daily
+[2026-06-03T17:41:18.129Z] LONG-TERM: E:\Desktop\me-os\memory\LONG-TERM.md
+[2026-06-03T17:41:18.130Z] Catch-up: lastSummarizedDate=2026-06-03 → 目标 2026-06-03
+[2026-06-03T17:41:18.131Z] 已调度: 每天本地 00:00:00 触发 (cron: 0 0 0 * * *)
+[2026-06-03T17:41:18.131Z] 按 Ctrl+C 停止；PM2 会自动拉起
+[2026-06-04T16:00:00.989Z] 定时任务触发 (00:00)
+[2026-06-04T16:00:01.049Z] [2026-06-04] 开始总结 (2991 bytes)...
+[2026-06-04T16:00:32.866Z] [2026-06-04] 完成 (531 chars)
+[2026-06-05T16:00:00.956Z] 定时任务触发 (00:00)
+[2026-06-05T16:00:01.016Z] [2026-06-05] 开始总结 (2922 bytes)...
+[2026-06-05T16:00:37.929Z] [2026-06-05] 完成 (498 chars)
+[2026-06-06T16:00:00.505Z] 定时任务触发 (00:00)
+[2026-06-06T16:00:00.534Z] [2026-06-06] LONG-TERM 已有段落，跳过
+[2026-06-07T16:00:00.921Z] 定时任务触发 (00:00)
+[2026-06-07T16:00:00.952Z] [2026-06-07] 开始总结 (2811 bytes)...
+[2026-06-07T16:00:23.125Z] [2026-06-07] 完成 (909 chars)
+[2026-06-08T16:00:00.870Z] 定时任务触发 (00:00)
+[2026-06-08T16:00:00.953Z] [2026-06-08] 开始总结 (3220 bytes)...
+[2026-06-08T16:00:14.015Z] [2026-06-08] 完成 (704 chars)
+[2026-06-09T16:00:00.874Z] 定时任务触发 (00:00)
+[2026-06-09T16:00:00.929Z] [2026-06-09] 开始总结 (1521 bytes)...
+[2026-06-09T16:00:13.087Z] [2026-06-09] 完成 (646 chars)
+[2026-06-10T16:00:00.634Z] 定时任务触发 (00:00)
+[2026-06-10T16:00:00.687Z] [2026-06-10] 开始总结 (2133 bytes)...
+[2026-06-10T16:00:10.947Z] [2026-06-10] 完成 (672 chars)
+[2026-06-11T11:14:57.520Z] night-dreaming 启动 (v2 — 6 步流水线)
+[2026-06-11T11:14:57.529Z] 模型: MiniMax-M3-highspeed
+[2026-06-11T11:14:57.529Z] 端点: https://api.minimaxi.com/anthropic
+[2026-06-11T11:14:57.536Z] Catch-up: lastSummarizedDate=2026-06-10 → 目标 2026-06-10
+[2026-06-11T11:14:57.539Z] 已调度: 每天本地 00:00:00 触发 (cron: 0 0 0 * * *)
+[2026-06-11T11:14:57.540Z] 按 Ctrl+C 停止；PM2 会自动拉起
+[2026-06-11T16:00:00.807Z] 定时任务触发 (00:00)
+[2026-06-11T16:00:00.906Z] [2026-06-11] step 1 ✓ (8 段)
+[2026-06-11T16:00:37.911Z] [2026-06-11] step 2 ✓ (12 主题)
+[2026-06-11T16:01:20.980Z] [2026-06-11] step 3 ✓ (8 冲突)
+[2026-06-11T16:01:53.531Z] [2026-06-11] step 4 ✓ (create=5 update=0 supersede=4)
+[2026-06-11T16:01:53.535Z]   [supersede] #clippings-path → v2
+[2026-06-11T16:01:53.535Z]   [supersede] #batch-fail-handling → v2
+[2026-06-11T16:01:53.535Z]   [create] #xianyu-paqu-skill
+[2026-06-11T16:01:53.535Z]   [supersede] #quark-baocun → v4
+[2026-06-11T16:01:53.535Z]   [pending] #xianyu-quark-bridge
+[2026-06-11T16:01:53.535Z]   [create] #night-dreaming-pipeline
+[2026-06-11T16:01:53.535Z]   [supersede] #nightly-compress-cron → v2
+[2026-06-11T16:01:53.536Z]   [create] #youtube-download
+[2026-06-11T16:01:53.536Z]   [create] #english-teacher-role
+[2026-06-11T16:01:53.536Z]   [create] #jakadofsky-jet-engines
+[2026-06-11T16:01:53.544Z] [2026-06-11] step 5 ✓ (10 写入)
+[2026-06-11T16:01:53.549Z]   [report] E:\Desktop\me-os\memory\daily\2026-06-11-summary.md
+[2026-06-11T16:01:53.552Z] [2026-06-11] step 6 ✓ (E:\Desktop\me-os\memory\daily\2026-06-11-summary.md)
+[2026-06-11T16:01:53.553Z] [2026-06-11] 流水线完成
+[2026-06-12T10:47:55.562Z] night-dreaming 启动 (v2 — 6 步流水线)
+[2026-06-12T10:47:55.563Z] 模型: MiniMax-M3-highspeed
+[2026-06-12T10:47:55.563Z] 端点: https://api.minimaxi.com/anthropic
+[2026-06-12T10:47:55.580Z] Catch-up: lastSummarizedDate=2026-06-11 → 目标 2026-06-11
+[2026-06-12T10:47:55.582Z] 已调度: 每天本地 00:00:00 触发 (cron: 0 0 0 * * *)
+[2026-06-12T10:47:55.583Z] 按 Ctrl+C 停止；PM2 会自动拉起
+[2026-06-12T16:00:00.455Z] 定时任务触发 (00:00)
+[2026-06-12T16:00:00.531Z] [2026-06-12] step 1 ✓ (6 段)
+[2026-06-12T16:00:26.276Z] [2026-06-12] step 2 ✓ (10 主题)
+[2026-06-12T16:01:15.402Z] [2026-06-12] step 3 ✓ (6 冲突)
+[2026-06-12T16:01:46.344Z] [2026-06-12] step 4 ✓ (create=3 update=1 supersede=4)
+[2026-06-12T16:01:46.357Z]   [supersede] #nightly-compress-cron → v3
+[2026-06-12T16:01:46.357Z]   [update] #memory-folder-rule → v2
+[2026-06-12T16:01:46.357Z]   [supersede] #youtube-download → v2
+[2026-06-12T16:01:46.357Z]   [create] #we-mp-rss
+[2026-06-12T16:01:46.357Z]   [create] #trendradar
+[2026-06-12T16:01:46.357Z]   [supersede] #jakadofsky-jet-engines → v2
+[2026-06-12T16:01:46.358Z]   [create] #capability-list-migration
+[2026-06-12T16:01:46.358Z]   [supersede] #clippings-content-topics → v2
+[2026-06-12T16:01:46.358Z]   [pending] #daily-morning-brief
+[2026-06-12T16:01:46.367Z] [2026-06-12] step 5 ✓ (9 写入)
+[2026-06-12T16:01:46.371Z]   [report] E:\Desktop\me-os\memory\daily\2026-06-12-summary.md
+[2026-06-12T16:01:46.375Z] [2026-06-12] step 6 ✓ (E:\Desktop\me-os\memory\daily\2026-06-12-summary.md)
+[2026-06-12T16:01:46.375Z] [2026-06-12] 流水线完成
+[2026-06-13T16:00:00.872Z] 定时任务触发 (00:00)
+[2026-06-13T16:00:00.939Z] [2026-06-13] step 1 ✓ (3 段)
+[2026-06-13T16:00:18.192Z] [2026-06-13] step 2 ✓ (8 主题)
+[2026-06-13T16:00:58.308Z] [2026-06-13] step 3 ✓ (3 冲突)
+[2026-06-13T16:01:15.416Z] [2026-06-13] step 4 ✓ (create=0 update=1 supersede=1)
+[2026-06-13T16:01:15.428Z]   [pending] #nightly-compress-cron
+[2026-06-13T16:01:15.428Z]   [update] #quark-baocun → v5
+[2026-06-13T16:01:15.428Z]   [pending] #xianyu-paqu-skill
+[2026-06-13T16:01:15.428Z]   [supersede] #clippings-content-topics → v3
+[2026-06-13T16:01:15.429Z]   [pending] #daily-morning-brief
+[2026-06-13T16:01:15.432Z] [2026-06-13] step 5 ✓ (5 写入)
+[2026-06-13T16:01:15.434Z]   [report] E:\Desktop\me-os\memory\daily\2026-06-13-summary.md
+[2026-06-13T16:01:15.440Z] [2026-06-13] step 6 ✓ (E:\Desktop\me-os\memory\daily\2026-06-13-summary.md)
+[2026-06-13T16:01:15.440Z] [2026-06-13] 流水线完成
+[2026-06-14T16:00:00.179Z] 定时任务触发 (00:00)
+[2026-06-14T16:00:00.237Z] [2026-06-14] step 1 ✓ (4 段)
+[2026-06-14T16:00:25.098Z] [2026-06-14] step 2 ✓ (9 主题)
+[2026-06-14T16:01:19.346Z] [2026-06-14] step 3 ✓ (3 冲突)
+[2026-06-14T16:02:39.457Z] [2026-06-14] step 4 ✓ (create=2 update=1 supersede=2)
+[2026-06-14T16:02:39.468Z]   [update] #nightly-compress-cron → v4
+[2026-06-14T16:02:39.469Z]   [supersede] #we-mp-rss → v2
+[2026-06-14T16:02:39.469Z]   [pending] #xianyu-paqu-skill
+[2026-06-14T16:02:39.469Z]   [create] #twentyfour-solarterms-video
+[2026-06-14T16:02:39.469Z]   [supersede] #clippings-content-topics → v4
+[2026-06-14T16:02:39.469Z]   [create] #weibo-video-grab
+[2026-06-14T16:02:39.477Z] [2026-06-14] step 5 ✓ (6 写入)
+[2026-06-14T16:02:39.480Z]   [report] E:\Desktop\me-os\memory\daily\2026-06-14-summary.md
+[2026-06-14T16:02:39.483Z] [2026-06-14] step 6 ✓ (E:\Desktop\me-os\memory\daily\2026-06-14-summary.md)
+[2026-06-14T16:02:39.484Z] [2026-06-14] 流水线完成
+[2026-06-15T16:00:00.012Z] 定时任务触发 (00:00)
+[2026-06-15T16:00:00.096Z] [2026-06-15] step 1 ✓ (9 段)
+[2026-06-15T16:00:25.586Z] [2026-06-15] step 2 ✓ (10 主题)
+[2026-06-15T16:01:16.221Z] [2026-06-15] step 3 ✓ (5 冲突)
+[2026-06-15T16:01:40.645Z] [2026-06-15] step 4 ✓ (create=4 update=0 supersede=4)
+[2026-06-15T16:01:40.650Z]   [create] #agent-isolation
+[2026-06-15T16:01:40.651Z]   [supersede] #nightly-compress-cron → v5
+[2026-06-15T16:01:40.653Z]   [update] #daily-morning-brief → v2
+[2026-06-15T16:01:40.654Z]   [supersede] #we-mp-rss → v3
+[2026-06-15T16:01:40.654Z]   [supersede] #trendradar → v2
+[2026-06-15T16:01:40.654Z]   [create] #computer-use
+[2026-06-15T16:01:40.654Z]   [pending] #xianyu-paqu-skill
+[2026-06-15T16:01:40.654Z]   [create] #rss-interest-profile
+[2026-06-15T16:01:40.655Z]   [supersede] #clippings-content-topics → v5
+[2026-06-15T16:01:40.665Z] [2026-06-15] step 5 ✓ (9 写入)
+[2026-06-15T16:01:40.668Z]   [report] E:\Desktop\me-os\memory\daily\2026-06-15-summary.md
+[2026-06-15T16:01:40.672Z] [2026-06-15] step 6 ✓ (E:\Desktop\me-os\memory\daily\2026-06-15-summary.md)
+[2026-06-15T16:01:40.673Z] [2026-06-15] 流水线完成

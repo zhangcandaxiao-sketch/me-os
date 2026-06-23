@@ -1,0 +1,64 @@
+{
+  "topics": [
+    {
+      "id": "clippings-path",
+      "type": "fact",
+      "headline": "飞书图片直接原文保存到指定 Clippings 目录",
+      "content": "用户通过飞书发送多张图片要求原样归档到 Clippings，不做总结。已建立\"飞书图片原样归档不总结\"规则，路径为 E:\\Desktop\\大灿的知识库\\Clippings，规则同步登记至 LONG-TERM / SKILL / MEMORY 三处。",
+      "confidence": "high",
+      "evidence": "建立\"飞书图片原样归档不总结\"规则"
+    },
+    {
+      "id": "nightly-compress-cron",
+      "type": "fact",
+      "headline": "00:00 nightly-compress 定时任务重建并验证",
+      "content": "每天 00:00 执行 node routines/nightly-compress.js 定时任务在 /compact 后多次重建，当前有效 id 4a655237，7 天有效期后需重建。",
+      "confidence": "high",
+      "evidence": "定时任务 id 4a655237（每日 00:00，7 天有效期）"
+    },
+    {
+      "id": "we-mp-rss",
+      "type": "fact",
+      "headline": "we-mp-rss 公众号抓取鉴权改用 OAuth2 JWT",
+      "content": "we-rss API 鉴权机制已升级：.env 里的 WERSS_ACCESS_KEY 不能直接当 JWT 用，需改用 admin 账密走 POST /api/v1/wx/auth/token 换 OAuth2 JWT；PDF 导出走 POST /api/v1/wx/tools/export/articles，凭据入 .env 不入脚本。本次命中 5 篇含\"Loop Engineering\"的文章落 PDF 到 E:\\Desktop\\project\\闲鱼商品\\loop engineering\\素材\\。",
+      "confidence": "high",
+      "evidence": "鉴权改用 POST /api/v1/wx/auth/token 换 JWT"
+    },
+    {
+      "id": "trendradar",
+      "type": "fact",
+      "headline": "trendradar MCP server 工具未注册需重启",
+      "content": "MCP trendradar 工具在当前 session 不可用，根因是服务进程未注入当前 session 的工具列表，配置在 ~/.claude/settings.json 第 89-95 行（type=http, url=http://localhost:3333/mcp）。需用户决定重启服务或换路径。",
+      "confidence": "high",
+      "evidence": "trendradar MCP 服务未在当前 session 注册"
+    },
+    {
+      "id": "weibo-video-grab",
+      "type": "fact",
+      "headline": "微博视频因 JS 验证无法自动抓取需用户改发截图",
+      "content": "尝试抓取微博视频链接失败，原因为 JS 验证无法直接抓取，已建议用户改发截图方式获取视频内容。",
+      "confidence": "high",
+      "evidence": "微博视频链接因 JS 验证无法直接抓取"
+    },
+    {
+      "id": "clippings-content-topics",
+      "type": "fact",
+      "headline": "2026-06-16 Clippings 归档主题分布",
+      "content": "当日 Clippings 归档 10+ 篇 .md，主题涵盖 Taste Skill、Noah Brier 个人 AI 工作流、寄生创业、鹤岗 3700 元买房、小红书家居博主副业、ProductHunt 微型 SaaS 挑战、AI News Daily 2026-06-01 等。",
+      "confidence": "high",
+      "evidence": "Taste Skill、Noah Brier AI 工作流、寄生创业、鹤岗买房"
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "open-2026-06-16-1",
+      "question": "trendradar MCP 服务是否需要重启以注册到当前 session？",
+      "context": "用户要求用 mcp__trendradar__* 分析 AI Agent 最新发展趋势，但 MCP 工具不可用，根因是服务进程未注入工具列表，配置已找到但用户尚未给出下一步指令。"
+    },
+    {
+      "id": "open-2026-06-16-2",
+      "question": "夜间压缩定时任务 7 天过期后由谁负责重建？",
+      "context": "定时任务 id 4a655237 有效期 7 天，过期后 /compact 流程将中断，需明确重建机制是自动还是手动。"
+    }
+  ]
+}

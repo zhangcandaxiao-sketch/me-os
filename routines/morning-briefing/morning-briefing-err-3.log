@@ -1,0 +1,41 @@
+[2026-06-07T00:00:01.080Z] [2026-06-06] LLM 调用失败: LLM HTTP 429: {"type":"error","error":{"type":"rate_limit_error","message":"usage limit exceeded (2056)"},"request_id":"0673e780567570d89320b0d7eefe9a28"}
+[2026-06-08T00:01:16.458Z] 飞书推送第 1 次失败: This operation was aborted
+[2026-06-08T00:01:18.474Z] 飞书推送第 2 次失败: MetaBot HTTP 500: {"success":false,"responseText":"","error":"Chat is busy with another task"}
+[2026-06-08T00:01:18.474Z] [2026-06-07] 飞书推送失败: MetaBot HTTP 500: {"success":false,"responseText":"","error":"Chat is busy with another task"}
+[2026-06-08T00:01:18.478Z] [2026-06-07] 已备份到 E:\Desktop\me-os\routines\morning-briefing\failures\2026-06-07.md
+[2026-06-09T00:00:46.003Z] 飞书推送第 1 次失败: This operation was aborted
+[2026-06-09T00:00:48.033Z] 飞书推送第 2 次失败: MetaBot HTTP 500: {"success":false,"responseText":"","error":"Chat is busy with another task"}
+[2026-06-09T00:00:48.033Z] [2026-06-08] 飞书推送失败: MetaBot HTTP 500: {"success":false,"responseText":"","error":"Chat is busy with another task"}
+[2026-06-09T00:00:48.054Z] [2026-06-08] 已备份到 E:\Desktop\me-os\routines\morning-briefing\failures\2026-06-08.md
+[2026-06-10T00:00:47.585Z] 飞书推送第 1 次失败: This operation was aborted
+[2026-06-10T00:00:49.610Z] 飞书推送第 2 次失败: MetaBot HTTP 500: {"success":false,"responseText":"","error":"Chat is busy with another task"}
+[2026-06-10T00:00:49.610Z] [2026-06-09] 飞书推送失败: MetaBot HTTP 500: {"success":false,"responseText":"","error":"Chat is busy with another task"}
+[2026-06-10T00:00:49.614Z] [2026-06-09] 已备份到 E:\Desktop\me-os\routines\morning-briefing\failures\2026-06-09.md
+[2026-06-11T00:00:39.708Z] 飞书推送第 1 次失败: This operation was aborted
+[2026-06-11T00:00:41.728Z] 飞书推送第 2 次失败: MetaBot HTTP 500: {"success":false,"responseText":"","error":"Chat is busy with another task"}
+[2026-06-11T00:00:41.728Z] [2026-06-10] 飞书推送失败: MetaBot HTTP 500: {"success":false,"responseText":"","error":"Chat is busy with another task"}
+[2026-06-11T00:00:41.749Z] [2026-06-10] 已备份到 E:\Desktop\me-os\routines\morning-briefing\failures\2026-06-10.md
+[2026-06-11T11:15:40.927Z] 飞书推送第 1 次失败: This operation was aborted
+[2026-06-11T11:15:42.954Z] 飞书推送第 2 次失败: MetaBot HTTP 500: {"success":false,"responseText":"","error":"Chat is busy with another task"}
+[2026-06-11T11:15:42.954Z] [2026-06-06] 飞书推送失败: MetaBot HTTP 500: {"success":false,"responseText":"","error":"Chat is busy with another task"}
+[2026-06-11T11:15:42.956Z] [2026-06-06] 已备份到 E:\Desktop\me-os\routines\morning-briefing\failures\2026-06-06.md
+[2026-06-12T10:48:03.665Z] 飞书推送第 1 次失败: fetch failed
+[2026-06-12T10:48:05.684Z] 飞书推送第 2 次失败: fetch failed
+[2026-06-12T10:48:05.684Z] [2026-06-11] 飞书推送失败: fetch failed
+[2026-06-12T10:48:05.686Z] [2026-06-11] 已备份到 E:\Desktop\me-os\routines\morning-briefing\failures\2026-06-11.md
+[2026-06-13T00:00:40.228Z] 飞书推送第 1 次失败: This operation was aborted
+[2026-06-13T00:00:42.248Z] 飞书推送第 2 次失败: MetaBot HTTP 500: {"success":false,"responseText":"","error":"Chat is busy with another task"}
+[2026-06-13T00:00:42.249Z] [2026-06-12] 飞书推送失败: MetaBot HTTP 500: {"success":false,"responseText":"","error":"Chat is busy with another task"}
+[2026-06-13T00:00:42.251Z] [2026-06-12] 已备份到 E:\Desktop\me-os\routines\morning-briefing\failures\2026-06-12.md
+[2026-06-14T00:00:41.353Z] 飞书推送第 1 次失败: This operation was aborted
+[2026-06-14T00:00:43.379Z] 飞书推送第 2 次失败: MetaBot HTTP 500: {"success":false,"responseText":"","error":"Chat is busy with another task"}
+[2026-06-14T00:00:43.379Z] [2026-06-13] 飞书推送失败: MetaBot HTTP 500: {"success":false,"responseText":"","error":"Chat is busy with another task"}
+[2026-06-14T00:00:43.380Z] [2026-06-13] 已备份到 E:\Desktop\me-os\routines\morning-briefing\failures\2026-06-13.md
+[2026-06-15T00:00:44.521Z] 飞书推送第 1 次失败: This operation was aborted
+[2026-06-15T00:00:46.546Z] 飞书推送第 2 次失败: MetaBot HTTP 500: {"success":false,"responseText":"","error":"Chat is busy with another task"}
+[2026-06-15T00:00:46.546Z] [2026-06-14] 飞书推送失败: MetaBot HTTP 500: {"success":false,"responseText":"","error":"Chat is busy with another task"}
+[2026-06-15T00:00:46.549Z] [2026-06-14] 已备份到 E:\Desktop\me-os\routines\morning-briefing\failures\2026-06-14.md
+[2026-06-16T00:00:49.674Z] 飞书推送第 1 次失败: This operation was aborted
+[2026-06-16T00:00:51.701Z] 飞书推送第 2 次失败: MetaBot HTTP 500: {"success":false,"responseText":"","error":"Chat is busy with another task"}
+[2026-06-16T00:00:51.701Z] [2026-06-15] 飞书推送失败: MetaBot HTTP 500: {"success":false,"responseText":"","error":"Chat is busy with another task"}
+[2026-06-16T00:00:51.713Z] [2026-06-15] 已备份到 E:\Desktop\me-os\routines\morning-briefing\failures\2026-06-15.md

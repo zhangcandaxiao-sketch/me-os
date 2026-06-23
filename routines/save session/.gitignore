@@ -1,0 +1,6 @@
+queue/*.json
+queue/*.json.tmp
+.state.json
+*-out.log
+*-err.log
+__pycache__/

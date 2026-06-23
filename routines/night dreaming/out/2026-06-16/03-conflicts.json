@@ -1,0 +1,146 @@
+{
+  "results": [
+    {
+      "new_topic_id": "clippings-path",
+      "candidates": [
+        {
+          "candidate_id": "clippings-path",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息与现有内容完全一致，三处同步登记进一步强化",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "memory-folder-rule",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新规则延续飞书图片原文保存到 Clippings 的统一规则",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "daily-morning-brief",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是图片归档规则，与早报改版主题无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "nightly-compress-cron",
+      "candidates": [
+        {
+          "candidate_id": "nightly-compress-cron",
+          "relation": "update",
+          "severity": "high",
+          "reason": "2026-06-16 再次重建验证，补充 id 与有效期",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "memory-folder-rule",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "记忆路径规则与定时任务无关",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "we-mp-rss",
+      "candidates": [
+        {
+          "candidate_id": "we-mp-rss",
+          "relation": "update",
+          "severity": "high",
+          "reason": "鉴权从 WERSS_ACCESS_KEY 升级为 OAuth2 JWT，需新增凭据获取与导出接口流程",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "memory-folder-rule",
+          "relation": "update",
+          "severity": "low",
+          "reason": "本次素材落 E:\\Desktop\\project\\闲鱼商品\\... 目录，不在 context/rss 平铺规则范围",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "daily-morning-brief",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息关于 we-rss 鉴权升级，与早报主题无关",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "trendradar",
+      "candidates": [
+        {
+          "candidate_id": "trendradar",
+          "relation": "update",
+          "severity": "high",
+          "reason": "trendradar MCP 工具未注册，配置在 settings.json 89-95 行，需重启或换路径",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "memory-folder-rule",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息与记忆操作规则无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "daily-morning-brief",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息与早报改版主题无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "weibo-video-grab",
+      "candidates": [
+        {
+          "candidate_id": "weibo-video-grab",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息与现有内容一致，强化了抓取限制事实",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "memory-folder-rule",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息与记忆操作规则无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "daily-morning-brief",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息与早报改版主题无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "clippings-content-topics",
+      "candidates": [
+        {
+          "candidate_id": "clippings-content-topics",
+          "relation": "update",
+          "severity": "high",
+          "reason": "06-16 归档主题分布取代 06-15 v5 快照",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "memory-folder-rule",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "主题分布与记忆操作规则无关",
+          "suggested_action": ""
+        }
+      ]
+    }
+  ]
+}

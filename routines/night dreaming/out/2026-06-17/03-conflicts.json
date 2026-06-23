@@ -1,0 +1,163 @@
+{
+  "results": [
+    {
+      "new_topic_id": "clippings-path",
+      "candidates": [
+        {
+          "candidate_id": "clippings-path",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息与现有内容一致，均指向 E:\\Desktop\\大灿的知识库\\Clippings",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息再次印证路径变更需同步多处的规则",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "path-sync",
+      "candidates": [
+        {
+          "candidate_id": "path-sync",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息与旧内容一致，均为路径变更同步至3处记忆",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "nightly-compress-cron",
+      "candidates": [
+        {
+          "candidate_id": "nightly-compress-cron",
+          "relation": "update",
+          "severity": "high",
+          "reason": "cron 路径含空格的目录错误导致 ENOENT，需修复",
+          "suggested_action": "immediate-fix"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "clippings-content-topics",
+      "candidates": [
+        {
+          "candidate_id": "clippings-content-topics",
+          "relation": "update",
+          "severity": "high",
+          "reason": "2026-06-17 每日归档主题快照取代 06-16 v6",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "memory-folder-rule",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是归档内容，不涉及规则变更",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "daily-morning-brief",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是归档主题，与早报改版无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "weibo-video-grab",
+      "candidates": [
+        {
+          "candidate_id": "weibo-video-grab",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息与现有内容一致，强化抓取限制事实",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "memory-folder-rule",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "记忆目录规则与微博抓取无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "daily-morning-brief",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "早报改版与微博视频抓取无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "daily-morning-brief",
+      "candidates": [
+        {
+          "candidate_id": "daily-morning-brief",
+          "relation": "update",
+          "severity": "high",
+          "reason": "新增原样转发规则、429 限流经验、定时任务 7 天过期提醒",
+          "suggested_action": "supersede"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "morning-briefing-test",
+      "candidates": [
+        {
+          "candidate_id": "memory-folder-rule",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息关于推送连通性，与记忆路径规则无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "daily-morning-brief",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "早报脚本连通性测试通过，强化推送链路可用事实",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "clippings-path",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息关于推送链路验证，与图片保存路径无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "agent-isolation",
+      "candidates": [
+        {
+          "candidate_id": "agent-isolation",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息进一步印证 Agent 独立工作空间隔离原则",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "multivar-diag",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "多变量诊断方法论与工作空间隔离无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "daily-summary-7steps",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "7步流程与 session 维度归档格式无直接关联",
+          "suggested_action": "ignore"
+        }
+      ]
+    }
+  ]
+}

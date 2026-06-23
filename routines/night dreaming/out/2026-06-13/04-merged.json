@@ -1,0 +1,84 @@
+{
+  "decisions": [
+    {
+      "candidate_id": "clippings-path",
+      "action": "ignore",
+      "existing_id": "clippings-path",
+      "new_version": 2,
+      "headline": "飞书图片直接原文保存到指定 Clippings 目录",
+      "content": "图片/链接归档固定到 E:\\Desktop\\大灿的知识库\\Clippings 并原文不总结。2026-06-13 再次确认规则一致，无变更。",
+      "change_reason": "新信息与现有路径规则完全一致，仅为强化确认，无需更新",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "path-sync",
+      "action": "ignore",
+      "existing_id": "path-sync",
+      "new_version": 1,
+      "headline": "路径变更同步规则",
+      "content": "路径变更时同步三处记忆文件（LONG-TERM / SKILL / MEMORY）。2026-06-13 确认规则一致，无需变更。",
+      "change_reason": "新信息与现有路径同步规则完全一致，文件列表相同，仅为强化确认",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "nightly-compress-cron",
+      "action": "mark-pending-verify",
+      "existing_id": "nightly-compress-cron",
+      "new_version": 3,
+      "headline": "00:00 定时执行 nightly-compress 任务（待验证脚本路径）",
+      "content": "00:00 定时执行 nightly-compress 任务已配置 cron 规则，但 routines 目录仍缺对应脚本文件。2026-06-13 发现脚本路径需进一步确认实际目标文件名，暂标记待验证。",
+      "change_reason": "现有主题已记录定时任务配置（v3），本次确认 routines 目录缺脚本但未提供具体路径细节，存在歧义",
+      "confidence": "medium"
+    },
+    {
+      "candidate_id": "trendradar",
+      "action": "ignore",
+      "existing_id": "trendradar",
+      "new_version": 1,
+      "headline": "trendradar 静态新闻站（8080 端口）",
+      "content": "trendradar 实际为 Python SimpleHTTP 静态新闻站，部署在 8080 端口。2026-06-13 再次确认技术栈与端口信息一致。",
+      "change_reason": "新信息与现有事实完全一致（Python SimpleHTTP + 8080 端口），仅为强化确认",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "quark-baocun",
+      "action": "update",
+      "existing_id": "quark-baocun",
+      "new_version": 5,
+      "headline": "夸克网盘批量转存与抓取（2026-06-13 累计 51681+）",
+      "content": "夸克网盘批量转存与抓取链路可用。2026-06-13 当日 2 条抓取成功，save_count 累计达 45420+6261（合计 51681+）。",
+      "change_reason": "新信息为累计数据更新，补充最新 save_count 数字，属事实增量补充",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "xianyu-paqu-skill",
+      "action": "mark-pending-verify",
+      "existing_id": "xianyu-paqu-skill",
+      "new_version": 2,
+      "headline": "闲鱼抓取技能升级含文案润色（2026-06-13 出现风控超时）",
+      "content": "闲鱼抓取技能升级含文案润色能力。2026-06-13 当日 1 条成功、2 条持续超时，疑似平台风控触发，具体原因待验证。",
+      "change_reason": "新信息记录异常状态（风控超时），但原因尚不明确，需后续确认是否账号/IP 封禁",
+      "confidence": "medium"
+    },
+    {
+      "candidate_id": "clippings-content-topics",
+      "action": "supersede",
+      "existing_id": "clippings-content-topics",
+      "new_version": 3,
+      "headline": "2026-06-13 Clippings 归档主题分布（Session3 8 个 md + 16+ 图）",
+      "content": "2026-06-13 Clippings 新增 Session3 共 8 个 md 文件，叠加飞书图与截图累计 16+ 条归档，涵盖多主题分布（取代 06-12 的 10+ 图记录）。",
+      "change_reason": "新信息为同日内容更新，主题分布数量与组成发生重大变化（10+ → 16+，且结构上新增 Session3 md 块）",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "daily-morning-brief",
+      "action": "mark-pending-verify",
+      "existing_id": "daily-morning-brief",
+      "new_version": 2,
+      "headline": "Clawdia 是张业灿的个人 AI 助理（早报推送状态待确认）",
+      "content": "Clawdia 是张业灿的个人 AI 助理。2026-06-13 发现 06-06 与 06-12 早报推送均显示「无回答」状态，疑似推送链路异常，待验证是数据源还是推送通道问题。",
+      "change_reason": "现有主题记录身份事实，本次新增早报推送异常状态信息，存在推送链路疑问需验证",
+      "confidence": "medium"
+    }
+  ]
+}

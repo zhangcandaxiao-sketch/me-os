@@ -1,0 +1,74 @@
+{
+  "topics": [
+    {
+      "id": "clippings-path",
+      "type": "fact",
+      "headline": "Clippings 路径统一写入三处记忆并切换",
+      "content": "飞书图片、链接、图片素材统一改存到 E:\\Desktop\\大灿的知识库\\Clippings，原样保存不总结。记忆文件 memory/LONG-TERM.md、memory/clippings_save_location.md、memory/MEMORY.md 三处已登记。",
+      "confidence": "high",
+      "evidence": "传图保存路径从默认切到 Clippings 并更新三处记忆文件"
+    },
+    {
+      "id": "clippings-content-topics",
+      "type": "fact",
+      "headline": "Clippings 持续归档新主题文章",
+      "content": "2026-06-20 新增约 18 篇 md 归档，涵盖 Noah Brier AI 工作流、寄生创业、小红书家居副业、鹤岗买房、FDE 国内落地、AI 时代最大悲剧、海葵音乐 AI Agent 工程师 JD、Obscura、agency-agents、循环工程、OKF、AliAbdaal ClaudeCode、ProductHunt 3 日挑战、微信读书邀请送书等。",
+      "confidence": "high",
+      "evidence": "E:\\Desktop\\大灿的知识库\\Clippings\\ 下新增约 18 篇 md"
+    },
+    {
+      "id": "nightly-compress-cron",
+      "type": "fact",
+      "headline": "夜间压缩定时任务修复重建",
+      "content": "删除旧 cron 任务 4a655237，新建 0fc7b351 每日 00:00 跑 routines/night dreaming/nightly-compress.js；手动启动夜间压缩 v2 6 步流水线两次（task b4zj3p8ck、bb0z4nr2o）。注意 cron 任务 7 天后自动过期需重建。",
+      "confidence": "high",
+      "evidence": "新建 0fc7b351 指向 nightly-compress.js"
+    },
+    {
+      "id": "xianyu-paqu-skill",
+      "type": "fact",
+      "headline": "闲鱼三 itemId 持续接口超时未恢复",
+      "content": "941194734752（光刻机）、1043321750721（四级词汇）、1015932346450（B站视频下载器）三个 itemId 持续接口超时未抓到，商品目录 E:\\Desktop\\project\\闲鱼商品\\ 下资深工程师电子资料集、秒发跨境电商 AI 全流程 Skill 系统、2026 高考志愿填报大数据专家版表格 excel 已建。",
+      "confidence": "high",
+      "evidence": "闲鱼三个 itemId 持续接口超时未抓到"
+    },
+    {
+      "id": "quark-baocun",
+      "type": "fact",
+      "headline": "夸克网盘批量转存累计",
+      "content": "2026-06-20 分两批转存 13 条全部成功，最高 10,431 文件；累计转存规模继续增长。",
+      "confidence": "high",
+      "evidence": "夸克转存 13/13（最高 10,431 文件）"
+    },
+    {
+      "id": "daily-morning-brief",
+      "type": "fact",
+      "headline": "每日早报原样推送 06-05 至 06-19 积压",
+      "content": "积压 14 天早报（06-05 至 06-19）以原文形式逐日补推完成；06-17 至 06-19 推送时偶发静默无回复待观察。",
+      "confidence": "high",
+      "evidence": "累计补推 14 天早报"
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "open-2026-06-20-1",
+      "question": "Q8/Q34/Q39 三张图片用户上传后无回复，是否重发？",
+      "context": "疑似网络/读取失败，待用户重发以完成归档"
+    },
+    {
+      "id": "open-2026-06-20-2",
+      "question": "闲鱼三 itemId 接口超时是否换抓取方式或放弃？",
+      "context": "941194734752、1043321750721、1015932346450 持续超时"
+    },
+    {
+      "id": "open-2026-06-20-3",
+      "question": "cron 任务 7 天后自动过期是否改为长周期或加提醒？",
+      "context": "需在 2026-06-26 前重建 0fc7b351"
+    },
+    {
+      "id": "open-2026-06-20-4",
+      "question": "06-17 至 06-19 早报推送静默无回复是否需补发？",
+      "context": "偶发静默无回复，待确认是否送达"
+    }
+  ]
+}

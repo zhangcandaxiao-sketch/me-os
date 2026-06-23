@@ -1,0 +1,116 @@
+{
+  "topics": [
+    {
+      "id": "clippings-path",
+      "type": "preference",
+      "headline": "图片与抓取素材保存路径统一为 Clippings 目录",
+      "content": "用户要求把飞书图片、AI 资料的默认保存路径统一切到 E:\\Desktop\\大灿的知识库\\Clippings，并在 LONG-TERM.md / MEMORY.md / feedback 三处登记\"原文不总结\"规则。8 次传图+1 次文本循环工程全部按原文风格落入该目录，共新增 16+ 篇归档（含 FDE 在国内、AI 时代最大的悲剧、海葵音乐 JD、agency-agents、Lovable 七条经验、发芽报告等）。",
+      "confidence": "high",
+      "evidence": "图片和抓取素材保存路径统一改成 Clippings"
+    },
+    {
+      "id": "agent-isolation",
+      "type": "methodology",
+      "headline": "Agent 组织原则：独立工作区间按目录归档",
+      "content": "用户强调每个 Agent 必须有独立工作区间，所有相关 skill、人设、py 脚本、过程文件、输出结果都按 Agent 分目录归档，不散落。约定路径 E:\\Desktop\\me-os\\agent\\<名称>/，已知 Agent 目录：英语学习老师、理论创新学习、执行任务。",
+      "confidence": "high",
+      "evidence": "每个 Agent 独立工作区间按 Agent 分目录归档不散落"
+    },
+    {
+      "id": "nightly-compress-cron",
+      "type": "fact",
+      "headline": "00:00 nightly-compress 定时任务已重建验证",
+      "content": "重建定时任务 id cd758ee2，每天 00:00 执行 node routines/nightly-compress.js，cron 引用已验证。但 Session 3 中用户发起的 `node routines/nightly-compress.js` 未收到任何回复。",
+      "confidence": "high",
+      "evidence": "定时任务 cd758ee2 每天 00:00 执行 node routines/nightly-compress.js"
+    },
+    {
+      "id": "daily-morning-brief",
+      "type": "project",
+      "headline": "早报改版：去掉工作学习建议，强化昨日总结模块",
+      "content": "用户要求调整每日早报，去掉工作和学习建议模块，把\"昨日总结\"写好（包含昨天处理的 sessions 数和对话轮数）。先讨论模板再落地，当前已探索 morning-briefing.js 脚本和 memory/daily 数据结构（已含 sessions/rounds 计数），最终格式待确认。",
+      "confidence": "high",
+      "evidence": "去掉工作和学习建议把昨日总结模块写好"
+    },
+    {
+      "id": "we-mp-rss",
+      "type": "fact",
+      "headline": "we-mp-rss webhook 域名拼写错误已修复",
+      "content": "定位 400 错根因为 webhook URL 域名 `feishuc` 拼写错误（应为 `feishu.cn`），修复后手动 POST 飞书 webhook 推送黄石发布公众号最近 5 篇成功（2026-06-13 至 2026-06-14）。但飞书端 article 格式混乱（werss 把 articles 表所有列都序列化进去）尚未给出 schema 改造方案。",
+      "confidence": "high",
+      "evidence": "webhook URL 域名 feishuc 拼写错误应为 feishu.cn"
+    },
+    {
+      "id": "trendradar",
+      "type": "capability",
+      "headline": "trendradar MCP server 已配置待重启生效",
+      "content": "按用户给定的 JSON 把 trendradar (http://localhost:3333/mcp) 写入 C:\\Users\\16008\\.claude\\settings.json 的 mcpServers 字段，type=http，curl 验证服务 v1.16.0 存活并列出工具 resolve_date_range / get_latest_news 等。MCP 需重启 Claude Code 才会在当前会话生效（当前会话仍看不到 mcp__trendradar__* 工具集）。",
+      "confidence": "high",
+      "evidence": "trendradar 已配置但 session 未注册 localhost:3333 返回 406"
+    },
+    {
+      "id": "computer-use",
+      "type": "capability",
+      "headline": "当前会话无 computer use 能力",
+      "content": "本地找不到\"易店助手\"应用，当前会话未配置 computer use MCP server。Claude Code 版本 2.1.143（当前）> 2.1.85（旧），MCP 与模型无关、minimax 通过 Anthropic 兼容 API 可跑通 MCP。官方 computer use demo 依赖 Linux/X11，Windows 需走 WSL2 或 nut.js 类第三方 MCP。",
+      "confidence": "high",
+      "evidence": "未配置 computer use MCP server 官方 demo 依赖 Linux/X11"
+    },
+    {
+      "id": "xianyu-paqu-skill",
+      "type": "fact",
+      "headline": "闲鱼接口部分 itemId 持续超时",
+      "content": "闲鱼 itemId 941194734752（光刻机）和 1043321750721（四级词汇）多次重试均 EMPTY_RESULT: TIMEOUT::接口超时，疑闲鱼侧限流/风控，待接口恢复再试。跨境电商 AI Skill（RO1jsrf）成功落盘 E:\\Desktop\\project\\闲鱼商品\\秒发跨境电商AI全流程Skill系统直接调用AI0到\\。",
+      "confidence": "high",
+      "evidence": "941194734752 光刻机 1043321750721 四级词汇多次重试均接口超时"
+    },
+    {
+      "id": "rss-interest-profile",
+      "type": "fact",
+      "headline": "RSS 用户兴趣画像提示词定稿",
+      "content": "最终版 RSS 兴趣提示词覆盖大模型/AI 产品、全球科技巨头、中国科技公司、机器人具身智能、芯片半导体、办公时间外可执行事务等 15 类领域，按重要级排序，每点一行、剔除 me-os 等分析性语言。",
+      "confidence": "medium",
+      "evidence": "覆盖 15 类领域按重要级排序每点一行"
+    },
+    {
+      "id": "clippings-content-topics",
+      "type": "fact",
+      "headline": "2026-06-15 Clippings 归档主题分布",
+      "content": "本日 Clippings 新增 8 份正文（FDE 在国内的落地、AI 时代最大的悲剧、海葵音乐·AI Agent 工程师 JD、镜像效应·握刀的手、生产型 vs 消费型、判断力·框架跃迁·认知投降、Obscura 无头浏览器、agency-agents 81 万 Star、循环工程 Loop Engineering、轻松做完的事不值钱、生产与分销、20260613 发芽报告、Lovable 七条经验等），加飞书图片 16+ 篇。",
+      "confidence": "high",
+      "evidence": "Clippings 8 份正文循环工程全部按原文风格落入"
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "open-2026-06-15-1",
+      "question": "早报改版的最终模板格式是什么？",
+      "context": "用户要求去掉工作和学习建议模块、强化\"昨日总结\"（含 sessions 数和轮数），morning-briefing.js 和 daily 数据源已摸清，但模板尚未形成共识"
+    },
+    {
+      "id": "open-2026-06-15-2",
+      "question": "下一个要创建的 Agent 是什么？定位与核心功能？",
+      "context": "用户已确立 Agent 独立目录原则并列出已有三个 Agent（英语学习老师、理论创新学习、执行任务），但未指定下一个目标"
+    },
+    {
+      "id": "open-2026-06-15-3",
+      "question": "computer use 在 Windows 下选哪个 MCP 方案落地？",
+      "context": "未装 computer use MCP server，未选型、未 claud mcp add；Windows 实操方案（WSL2 / nut.js）未定"
+    },
+    {
+      "id": "open-2026-06-15-4",
+      "question": "we-mp-rss 飞书端 article schema 如何改造？",
+      "context": "werss 把 articles 表所有列都序列化进去导致飞书端格式混乱，尚未给出 schema 改造方案"
+    },
+    {
+      "id": "open-2026-06-15-5",
+      "question": "RSS 兴趣提示词精简版是否完整落库？",
+      "context": "Q3 去掉优先级、Q6 精简分析语言两次指令返回为空，最终输出是否完整落库需复核"
+    },
+    {
+      "id": "open-2026-06-15-6",
+      "question": "nightly-compress.js 手动调用为何未触发回复？",
+      "context": "Session 3 中用户发起 `node routines/nightly-compress.js` 但未执行任何回复，待排查"
+    }
+  ]
+}

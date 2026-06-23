@@ -1,0 +1,64 @@
+{
+  "decisions": [
+    {
+      "candidate_id": "clippings-path",
+      "action": "ignore",
+      "existing_id": null,
+      "new_version": null,
+      "headline": "飞书图片直接原文保存到指定 Clippings 目录",
+      "content": "飞书图片直接原文保存到指定 Clippings 目录。",
+      "change_reason": "新信息与现有 v2 内容完全一致，属于强化信号，无新事实需登记",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "nightly-compress-cron",
+      "action": "supersede",
+      "existing_id": "nightly-compress-cron",
+      "new_version": 6,
+      "headline": "00:00 nightly-compress 定时任务重建并验证（2026-06-16）",
+      "content": "00:00 nightly-compress 定时任务于 2026-06-16 再次重建并验证，补充 cron 任务 id 与最新有效期。任务负责每日定时压缩记忆并保证可用性。",
+      "change_reason": "2026-06-16 当日再次重建验证，定时任务 id 与有效期有更新，属于版本演进",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "we-mp-rss",
+      "action": "supersede",
+      "existing_id": "we-mp-rss",
+      "new_version": 4,
+      "headline": "we-mp-rss 公众号抓取鉴权改用 OAuth2 JWT",
+      "content": "we-mp-rss 公众号抓取脚本鉴权从 WERSS_ACCESS_KEY 升级为 OAuth2 JWT，需新增凭据获取与导出接口流程；域名拼写已修复，脚本运行成功。",
+      "change_reason": "鉴权机制发生重大变更（API Key → OAuth2 JWT），属重大架构更新",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "trendradar",
+      "action": "supersede",
+      "existing_id": "trendradar",
+      "new_version": 3,
+      "headline": "trendradar MCP server 工具未注册需重启",
+      "content": "trendradar MCP server 已配置在 settings.json 89-95 行（3333 端口），但工具未注册需重启或换路径以使配置生效。",
+      "change_reason": "MCP 工具未注册是当前阻塞状态，需明确重启步骤",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "weibo-video-grab",
+      "action": "ignore",
+      "existing_id": null,
+      "new_version": null,
+      "headline": "微博视频因 JS 验证无法自动抓取需用户改发截图",
+      "content": "微博视频因 JS 验证无法自动抓取需用户改发截图。",
+      "change_reason": "新信息与现有 v1 内容完全一致，属于强化信号，无新事实需登记",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "clippings-content-topics",
+      "action": "supersede",
+      "existing_id": "clippings-content-topics",
+      "new_version": 6,
+      "headline": "2026-06-16 Clippings 归档主题分布",
+      "content": "2026-06-16 Clippings 归档主题分布快照，取代 06-15 v5 版本，反映当日飞书图片原文归档的主题构成。",
+      "change_reason": "每日归档主题分布按日刷新，06-16 取代 06-15 快照",
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "topics": [
+    {
+      "id": "clippings-path",
+      "type": "fact",
+      "headline": "图片/链接归档固定到 E:\\Desktop\\大灿的知识库\\Clippings 并原文不总结",
+      "content": "Session 3 明确改写长期记忆与索引规则，把图片识别素材和飞书图片/链接的默认保存路径固定为 E:\\Desktop\\大灿的知识库\\Clippings。Session 1 确立飞书图片归档规则为「原文不总结」，Session 3 中 Q2 文件因总结过细被要求改为保留原文。三处记忆文件（LONG-TERM / clippings_save_location.md / MEMORY）已同步登记路径。",
+      "confidence": "high",
+      "evidence": "路径纠错并同步登记至 LONG-TERM / SKILL / MEMORY 三处记忆文件"
+    },
+    {
+      "id": "path-sync",
+      "type": "preference",
+      "headline": "路径变更同步三处记忆文件（LONG-TERM / SKILL / MEMORY）",
+      "content": "归档路径调整后需同步更新 memory/LONG-TERM.md、memory/clippings_save_location.md（或对应 SKILL 文件）、memory/MEMORY.md 三处，确保后续会话能查到正确路径。",
+      "confidence": "high",
+      "evidence": "memory/LONG-TERM.md、memory/clippings_save_location.md、memory/MEMORY.md 路径同步"
+    },
+    {
+      "id": "nightly-compress-cron",
+      "type": "fact",
+      "headline": "nightly-compress 定时任务已配置但 routines 目录缺脚本",
+      "content": "Session 1 配置 id cd758ee2 定时任务每天 00:00 执行 `node routines/nightly-compress.js` 并验证 cron 引用；Session 2 实地探查发现 routines/ 目录下并无 nightly-compress.js，实际存在的是 morning-briefing/、night dreaming/、save session/、time-ping/、rss_to_md.py 等，需要确认实际目标文件名。",
+      "confidence": "high",
+      "evidence": "routines/ 目录实际清单…无 nightly-compress.js"
+    },
+    {
+      "id": "trendradar",
+      "type": "fact",
+      "headline": "trendradar 实际为 Python SimpleHTTP 静态新闻站（端口 8080）",
+      "content": "Session 2 经端口探测发现 127.0.0.1:8080 跑的是 Python 3.12 SimpleHTTP/0.6 静态服务（title=「热点新闻分析」），并非 trendrader；用户纠正后确认真实容器名为 trendradar，也在 8080 端口。其实际 API/接口路径尚未探测，是否有其它端口或后端未确认。",
+      "confidence": "high",
+      "evidence": "Server: SimpleHTTP/0.6 Python/3.12.13，title=\"热点新闻分析\""
+    },
+    {
+      "id": "quark-baocun",
+      "type": "fact",
+      "headline": "夸克网盘 2 条抓取成功，save_count 累计 45420+6261",
+      "content": "Session 3 串行重跑 4 条 Bridge 抓取任务，夸克 2 条成功落入 2026-06-08/ 目录，save_count 分别新增 45420 和 6261。夸克批量转存与抓取链路整体可用。",
+      "confidence": "high",
+      "evidence": "夸克 save_count 45420 + 6261"
+    },
+    {
+      "id": "xianyu-paqu-skill",
+      "type": "fact",
+      "headline": "闲鱼抓取 1 成功 2 持续超时（疑风控）",
+      "content": "Session 3 闲鱼 3 条任务中 1 条成功入 E:\\Desktop\\project\\闲鱼商品\\秒发跨境电商AI全流程Skill系统直接调用AI0到\\（商品.md + 1 张图），另 2 条 itemId 941194734752（光刻机）和 1043321750721（四级词汇）三次重试均 EMPTY_RESULT: TIMEOUT::接口超时，疑似平台风控，待接口恢复再试。",
+      "confidence": "high",
+      "evidence": "三次重试均 EMPTY_RESULT: TIMEOUT::接口超时，疑风控"
+    },
+    {
+      "id": "clippings-content-topics",
+      "type": "fact",
+      "headline": "当日 Clippings 新增主题（飞书图 + 截图共 16+）",
+      "content": "Session 1 归档 10+ 张飞书图片（Noah Brier AI 工作流、寄生创业、鹤岗买房、ProductHunt 微型 SaaS 挑战、小红书家居博主副业等）；Session 3 新增 8 个 md（FDE 在国内的落地、AI 时代最大的悲剧、海葵音乐 AI Agent 工程师招聘 JD、AI 时代的镜像效应、生产型 vs 消费型、AI 时代什么能力最值钱、Obscura 无头浏览器引擎、agency-agents 角色库）；早期 06-05/06-07/06-08/06-09/06-10/06-12 AI 早报原样推送归档。",
+      "confidence": "high",
+      "evidence": "Clippings 下新增 FDE在国内的落地、AI时代最大的悲剧…等 md"
+    },
+    {
+      "id": "daily-morning-brief",
+      "type": "fact",
+      "headline": "06-06/06-12 早报推送显示「无回答」状态待确认",
+      "content": "Session 1 多日早报补发首次遇 429 限流后重发成功（06-05/06-07/06-08/06-09/06-10/06-12），但 06-06 与 06-12 部分推送显示「无回答」状态，是否真实送达尚未确认。",
+      "confidence": "high",
+      "evidence": "06-06/06-12 部分早报推送显示「无回答」状态"
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "open-2026-06-13-1",
+      "question": "routines/ 目录下实际 nightly-compress 应对应哪个脚本（night dreaming/、morning-briefing/ 还是新增）？",
+      "context": "Session 1 配置的 00:00 cron 调用 routines/nightly-compress.js，但 Session 2 实地探查发现该文件不存在，目录中只有 morning-briefing/、night dreaming/、save session/、time-ping/、rss_to_md.py 等，需用户选定或新建。"
+    },
+    {
+      "id": "open-2026-06-13-2",
+      "question": "trendradar 真实 API/数据接口在哪？（8080 仅是静态 HTML）",
+      "context": "Session 2 探测 127.0.0.1:8080 返回 Python SimpleHTTP 静态「热点新闻分析」页面，用户本意是与 trendradar 容器程序通信，是否有其它端口（如 8001 类似 we-rss）或后端 API 尚未确认。"
+    },
+    {
+      "id": "open-2026-06-13-3",
+      "question": "06-06 和 06-12 AI 早报「无回答」状态是否真正送达？",
+      "context": "Session 1 多日早报补发时这两日部分推送显示无回答，需确认是限流丢弃还是平台侧正常，需要重发或人工核对。"
+    },
+    {
+      "id": "open-2026-06-13-4",
+      "question": "闲鱼 itemId 941194734752（光刻机）和 1043321750721（四级词汇）何时能恢复抓取？",
+      "context": "Session 3 三次重试均接口超时，疑平台风控，需等待接口恢复或换 IP/UA 重试。"
+    },
+    {
+      "id": "open-2026-06-13-5",
+      "question": "微博视频链接何时能用命令行方式抓取（绕过 JS 验证）？",
+      "context": "Session 1 微博视频因 JS 验证保护无法命令行抓取，临时方案是用户改发截图再归档，长期需要寻 headless 浏览器或专用脚本方案。"
+    }
+  ]
+}

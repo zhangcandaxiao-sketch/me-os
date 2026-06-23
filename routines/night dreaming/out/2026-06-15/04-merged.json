@@ -1,0 +1,104 @@
+{
+  "decisions": [
+    {
+      "candidate_id": "clippings-path",
+      "action": "ignore",
+      "existing_id": "clippings-path",
+      "new_version": 2,
+      "headline": "图片与抓取素材保存路径统一为 Clippings 目录",
+      "content": "飞书图片直接原文保存到指定 Clippings 目录；图片与抓取素材统一归档到 Clippings，无需二次整理。",
+      "change_reason": "现有 v2 主题已覆盖路径与原文保存规则，新信息为再次确认，无新增内容",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "agent-isolation",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "Agent 独立工作区间按目录归档原则",
+      "content": "Agent 组织原则：每个 Agent 拥有独立工作区间，按目录结构归档产物与上下文，避免跨 Agent 串扰。该规则为方法论层面的目录隔离规范。",
+      "change_reason": "现有列表中无 Agent 目录归档相关主题（multivar-diag 为诊断方法，不相关）",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "nightly-compress-cron",
+      "action": "supersede",
+      "existing_id": "nightly-compress-cron",
+      "new_version": 5,
+      "headline": "00:00 nightly-compress 定时任务重建并验证（2026-06-15）",
+      "content": "00:00 nightly-compress 定时任务于 2026-06-15 再次重建并验证。补充：Session 3 执行时无回复异常需关注；此前 v4 已记录重建并验证状态。",
+      "change_reason": "再次重建验证 cron，补充 Session 3 执行无回复异常，重大状态更新需 supersede",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "daily-morning-brief",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "早报改版：去掉工作学习建议，强化昨日总结模块",
+      "content": "每日早报内容改版：移除工作学习建议板块，强化昨日总结模块。当前现有 daily-morning-brief 主题为 Clawdia 身份事实，与本次改版主题不同，需要新建独立项目条目。",
+      "change_reason": "现有 daily-morning-brief 是 Clawdia 身份事实（v1 fact），与早报改版项目无关；新主题为 project 类型，需独立创建",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "we-mp-rss",
+      "action": "supersede",
+      "existing_id": "we-mp-rss",
+      "new_version": 3,
+      "headline": "we-mp-rss 公众号抓取脚本（域名拼写已修复，脚本运行成功）",
+      "content": "we-mp-rss 公众号抓取脚本的 webhook URL 域名拼写错误已修复，2026-06-15 脚本运行成功，不再出现 400 Bad Request 错误。",
+      "change_reason": "域名拼写错误已修复，脚本从失败状态转为运行成功，属于重大状态变更",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "trendradar",
+      "action": "supersede",
+      "existing_id": "trendradar",
+      "new_version": 2,
+      "headline": "trendradar MCP server 已配置（3333 端口，待重启生效）",
+      "content": "trendradar 已从静态新闻站（8080 端口）升级为 MCP server（3333 端口），提供 resolve_date_range 等工具集，配置完成待重启生效。",
+      "change_reason": "端口从 8080 变更为 3333，形态从静态站升级为 MCP server，工具集变更属于重大升级",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "computer-use",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "当前会话无 computer use 能力",
+      "content": "当前会话环境不具备 computer use 能力，无法进行桌面/浏览器自动化操作。后续涉及 GUI 自动化任务需采用其他方案（如人工触发、API 替代等）。",
+      "change_reason": "现有列表中无 computer use 能力相关主题，与 baidu-drive-pro/aria2c/transfer-sh 无关",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "xianyu-paqu-skill",
+      "action": "mark-pending-verify",
+      "existing_id": "xianyu-paqu-skill",
+      "new_version": 5,
+      "headline": "闲鱼接口部分 itemId 持续超时（待验证）",
+      "content": "夸克网盘批量转存与抓取（2026-06-13 累计 51681+）。新报告：闲鱼接口部分 itemId 持续超时，但与夸克网盘抓取主题的关联性需进一步验证是否同一抓取链路。",
+      "change_reason": "现有主题是夸克网盘抓取，新信息是闲鱼接口超时，主题类型接近但归属存疑，需验证是否为同一工具链问题",
+      "confidence": "medium"
+    },
+    {
+      "candidate_id": "rss-interest-profile",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "RSS 用户兴趣画像提示词定稿",
+      "content": "RSS 用户兴趣画像提示词已于 2026-06-15 定稿，用于根据用户历史 RSS 阅读行为生成个性化兴趣描述，辅助内容推荐与归档分类。",
+      "change_reason": "现有列表中无 RSS 兴趣提示词相关主题（memory-folder-rule/daily-morning-brief/clippings-path 均不相关）",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "clippings-content-topics",
+      "action": "supersede",
+      "existing_id": "clippings-content-topics",
+      "new_version": 5,
+      "headline": "2026-06-15 Clippings 归档主题分布",
+      "content": "2026-06-15 Clippings 归档主题分布更新：新增 8 份正文 + 16+ 张图片，取代 06-14 v4 快照。当日归档主题已重新统计，需以最新分布为准。",
+      "change_reason": "06-15 新增 8 份正文+16+图，取代 06-14 v4 快照，属于每日快照常规 supersede",
+      "confidence": "high"
+    }
+  ]
+}

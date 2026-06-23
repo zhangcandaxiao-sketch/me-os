@@ -1,0 +1,94 @@
+{
+  "decisions": [
+    {
+      "candidate_id": "clippings-path",
+      "action": "ignore",
+      "existing_id": "clippings-path",
+      "new_version": 2,
+      "headline": "飞书图片直接原文保存到指定 Clippings 目录",
+      "content": "飞书图片一律原文归档到指定 Clippings 目录，无需二次加工。2026-06-14 再次确认该规则持续生效，与 v2 一致。",
+      "change_reason": "信息与现有 v2 完全一致，无新增事实",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "path-sync",
+      "action": "ignore",
+      "existing_id": "path-sync",
+      "new_version": 1,
+      "headline": "路径变更同步规则",
+      "content": "路径变更必须三处同步登记（记忆文件夹规则、相关事实条目、当日归档）。2026-06-14 再次强化该行为模式。",
+      "change_reason": "信息与现有 v1 完全一致，仅为行为再次确认",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "nightly-compress-cron",
+      "action": "update",
+      "existing_id": "nightly-compress-cron",
+      "new_version": 3,
+      "headline": "00:00 nightly-compress 定时任务重建并验证",
+      "content": "2026-06-14 重建并验证 00:00 nightly-compress 定时任务。该条目原先被占用承载 yt-dlp YouTube 下载能力描述，但 cron 任务本身是独立的记忆压缩定时作业，本次更新将其语义回归到正确的定时任务主题，并补充当日重建验证状态。",
+      "change_reason": "现有条目 v2 内容为 YouTube 下载能力，与 nightly-compress 定时任务语义不符；2026-06-14 新事实对定时任务进行重建与验证，需纠正主题语义并叠加新事实",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "trendradar",
+      "action": "ignore",
+      "existing_id": "trendradar",
+      "new_version": 1,
+      "headline": "trendradar 静态新闻站（8080 端口）",
+      "content": "trendradar 是部署于 8080 端口的新闻聚合站，属于非交易类信息服务。2026-06-14 再次确认其服务性质与端口配置。",
+      "change_reason": "新信息与现有 v1 完全一致",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "we-mp-rss",
+      "action": "supersede",
+      "existing_id": "we-mp-rss",
+      "new_version": 2,
+      "headline": "we-mp-rss 公众号抓取脚本（webhook URL 域名拼错致 400 Bad Request）",
+      "content": "we-mp-rss 是公众号抓取脚本。2026-06-14 排查确认 werss 返回 400 Bad Request 的根因为 webhook 推送 URL 的域名拼写错误，需修正后重新推送。本版本在原 v1 基础上补充 webhook 链路与域名拼错根因。",
+      "change_reason": "新增 webhook 推送链路与域名拼错根因，属于重大故障事实补充",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "xianyu-paqu-skill",
+      "action": "mark-pending-verify",
+      "existing_id": "xianyu-paqu-skill",
+      "new_version": 6,
+      "headline": "夸克网盘批量转存与闲鱼抓取疑似限流（待核实）",
+      "content": "夸克网盘批量转存与抓取累计 51681+（截至 2026-06-13）。2026-06-14 闲鱼抓取侧遇到连续 3 次接口超时，初步怀疑平台侧限流/风控，但尚未确认根因，待后续验证后再更新。",
+      "change_reason": "新增闲鱼侧疑似限流事实未核实，需标记待验证",
+      "confidence": "medium"
+    },
+    {
+      "candidate_id": "twentyfour-solarterms-video",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "24 节气短视频批量改名完成待补充新素材",
+      "content": "2026-06-14 完成 24 节气短视频批量改名工作，进入待补充新素材阶段。属于阶段性项目状态记录。",
+      "change_reason": "现有主题列表中无匹配 id，属于新项目里程碑事实",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "clippings-content-topics",
+      "action": "supersede",
+      "existing_id": "clippings-content-topics",
+      "new_version": 4,
+      "headline": "2026-06-14 Clippings 归档主题分布（约 15 篇跨 Session）",
+      "content": "2026-06-14 当日 Clippings 归档新增约 15 篇跨 Session1/Session3 的主题分布。取代 2026-06-13 v3 的 8 个 md + 16+ 图分布快照，作为最新的归档主题清单。",
+      "change_reason": "06-14 归档主题分布整体更新，需取代 06-13 v3 的旧分布快照",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "weibo-video-grab",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "微博视频因 JS 验证无法自动抓取需用户改发截图",
+      "content": "2026-06-14 实测微博视频抓取因页面 JS 验证机制无法由脚本自动完成，需 fallback 为用户手动改发截图。属于抓取方法论条目，同时佐证多变量对照诊断的价值。",
+      "change_reason": "现有主题列表中无匹配 id，属于新方法论事实",
+      "confidence": "high"
+    }
+  ]
+}
