@@ -15,3 +15,14 @@ pnpm-lock.yaml
 # Runtime
 *.log
 *.state.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Backup / temp
+*.bak
+*.tmp
+*.orig
