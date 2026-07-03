@@ -1,3 +1,8 @@
+---
+name: whisper-transcribe
+description: 本地音视频转文字（whisper-cpp + large-v3-turbo），输出 txt/srt 字幕。处理 B 站视频、本地 mp4/webm/mkv 或任意音频文件（mp3/wav/flac/ogg）。用户说"转录/提取字幕/生成 srt/语音转文字"时触发。默认走 C:\Users\16008\whisper-cpp\models\ggml-large-v3-turbo.bin，禁止下载 openai-whisper/faster-whisper。
+---
+
 # whisper-transcribe
 
 ## 触发条件
