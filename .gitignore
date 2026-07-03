@@ -1,7 +1,17 @@
-.env
+﻿.env
 *.zip
 *.MP4
 *.mp4
 *.exe
 *.RAW
 *.raw
+
+# Node
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Runtime
+*.log
+*.state.json
