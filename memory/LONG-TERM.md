@@ -1,3 +1,75 @@
+## 每日变更流（按时间倒序）
+
+### 2026-07-02 更新
+- [superseded] 封装闲鱼商品发布 skill 端到端跑通（重构为可复用）（#xianyu-product-publish-skill v2）
+- [new] 闲鱼发布脚本迭代中暴露的 3 类坑（#xianyu-product-publish-bugs v1）
+- [updated] 闲鱼商品工作流锚定「商品子文件夹」最小单元 + 必须走添加商品跳转页（#xianyu-product-rule v4）
+- [new] 两闲鱼店 nick 与城市 ID 映射确定（#xianyu-shop-mapping v1）
+- [updated] AI 电商白皮书描述迭代：两轮从营销感改从业者口吻（#xianyu-product-polish v4）
+- [new] 资源站推广方向从主动引流转为被动收录（#quark-publish-passive-seo v1）
+- [new] 资源站单页 HTML 缺 sitemap/独立页是收录瓶颈（#resource-site-indexing-bottleneck v1）
+- [superseded] 夸克网盘批量转存：2026-07-02 再增 6 部剧共 70 文件（#quark-baocun v11）
+- [new] 山东大学程亚洲 5 项目摘要与额度汇总（#sdu-chengyazhou-projects v1）
+- [info] 补推 14 天积压早报（仍积压）（#daily-morning-brief v19）
+- [info] trendradar MCP server 工具未注册需重启（两次空会话再次确认）（#trendradar v3）
+- [pending] 待确认：新增发品流程边界：必须走添加商品跳转页、防风控单店单发（#xianyu-product-rule）
+- [pending] 待确认：新信息是同一白皮书描述迭代的新一轮改稿，非路径/版本级事实（#xianyu-product-polish）
+
+### 2026-07-01 更新
+- [updated] Clippings 图片原样归档至统一目录（#clippings-path v1）
+- [updated] nightly-compress 定时任务路径修正与过期（#nightly-compress-cron v1）
+- [updated] 学习强国黄石 PCB 原文未搜到，湖北日报替代（#huangshi-pcb-report v1）
+- [updated] 微博视频抓取受 JS 验证保护无法自动登录（#weibo-video-grab v1）
+- [updated] 补推 14 天积压早报（#daily-morning-brief v1）
+- [updated] Clippings 早报总结功能补充 14 天积压推送（#clippings-morning-summary v1）
+- [updated] me-os skills 通过 junction 共享至闲鱼商品项目（#skills-symlink-setup v1）
+- [updated] xianyu-* skill 加载失败根因：目录命名应为 .claude/skills/（#xianyu-paqu-skill v1）
+- [updated] AI 电商白皮书两版描述迭代三轮收敛（#xianyu-product-polish v1）
+- [updated] 闲鱼商品工作流锚定"商品子文件夹"最小单元（#xianyu-product-rule v1）
+- [new] 封装闲鱼商品发布 skill 端到端跑通（#xianyu-product-publish-skill v1）
+- [updated] 夸克网盘批量转存 14 条资源入库（#quark-baocun v1）
+- [updated] 微信视频号上传方案仅做能力探测未真正跑流程（#wechat-channels-publish-skill v1）
+- [updated] kb-ingest Electron 工具移植与 NSIS 打包完成（#kb-port-and-packaging v1）
+- [new] 政务知识库引入 SAG 方案调研中（#sag-research v1）
+- [new] opencli 1.8.5 与 6 skill/0 plugin 状态确认（#opencli-version-audit v1）
+- [new] 微信视频 42 道题提取 Q30–Q40 区间缺失（#wechat-video-question-extraction v1）
+- [new] 2026 高考志愿夸克网盘 share 链接项目文件待整理（#gaokao-zhiyuan-share-archive v1）
+- [pending] 待确认：junction 共享至闲鱼商品项目，数量扩展至 11 个，需验证兼容性（#skills-symlink-setup）
+- [pending] 待确认：新增工作目录锚定与子文件夹最小单元约束，是对 v2 的事实补充（#xianyu-product-rule）
+
+### 2026-06-30 更新
+- [superseded] Clippings 路径统一写入三处记忆（v9：第五次强化飞书图片原样归档）（#clippings-path v9）
+- [info] nightly-compress 定时任务路径修正完成（#nightly-compress-cron v25）
+- [updated] Clippings 第二天早报总结功能上线（v3：补推 14 天积压细节补充）（#clippings-morning-summary v3）
+- [info] 黄石 PCB 报道原文未搜到仅呈现 3 篇同主题（v2：6月4日湖北日报稿作替代）（#huangshi-pcb-report v2）
+- [new] opencli 微信视频号端到端发表首跑通（半自动）（#wechat-channels-publish-skill v1）
+- [new] 英语词汇 app 端到端跑通并 APK 云端发布（#english-vocab-apk v1）
+- [new] 夸克网盘一条龙 Phase 1 资源映射完成（#quark-html-publish v1）
+
+### 2026-06-29 更新
+- [superseded] Clippings 路径统一写入三处记忆（v8：第四次强化飞书图片原样归档）（#clippings-path v8）
+- [superseded] nightly-compress 定时任务重建项目（v24：路径修正为 routines/night dreaming/）（#nightly-compress-cron v24）
+- [pending] nightly-compress 调度任务路径错误已重建（v2：依赖切换为全局 node-cron）（#nightly-compress v2）
+- [superseded] me-os .git 仓库清理方案待执行（v3：filter-repo 计划已定）（#me-os-git-cleanup v3）
+- [superseded] 个人知识库前端移植与打包分发方案（v2：Windows 安装包 0.1.0 已出）（#kb-portable v2）
+- [superseded] 夸克网盘批量转存与抓取（v9：新增王朝霞资料转存 3432 文件）（#quark-baocun v9）
+- [new] me-os skills 通过软链接入 Claude Code（5 个已挂载 + 3 个补 frontmatter）（#skills-symlink-setup v1）
+- [superseded] 黄石 PCB 报道原文未搜到仅呈现 3 篇同主题（v2：6月4日湖北日报稿作替代）（#huangshi-pcb-report v2）
+- [superseded] Clippings 第二天早报总结功能上线（v2：补推 14 天积压）（#clippings-morning-summary v2）
+- [pending] 待确认：依赖切换全局 node-cron，待恢复本地依赖（#nightly-compress-cron）
+
+### 2026-06-28 更新
+- [updated] Clippings 路径统一写入三处记忆（v7：第三次强化飞书图片原样归档）（#clippings-path v7）
+- [superseded] 2026-06-27 早报已连续推送 14 天（含 429 限流隐患标注）（#daily-morning-brief v17）
+- [updated] nightly-compress 定时任务重建项目（#nightly-compress-cron v1）
+- [superseded] 闲鱼商品文案润色规则（v2：SKILL.md 新增语气分层/钩子原则/标签硬约束）（#xianyu-product-rule v2）
+- [new] 微信视频 AI 配音音色分析与同款检索规划（#ai-voice-analysis v1）
+- [new] 个人知识库前端移植与打包分发方案（#kb-portable v1）
+- [new] me-os .git 膨胀清理方案（#me-os-git-cleanup v1）
+- [info] 微博视频抓取限制再次确认（与 v2 一致）（#weibo-video-grab v2）
+
+---
+
 # 长期记忆
 
 > 最近更新：2026-06-22
@@ -244,24 +316,24 @@ superseded_by: #clippings-path
 ---
 
 <a id="transfer-sh"></a>
-#### transfer-sh (v1 · active · 2026-06-07)
+#### transfer-sh (v2 · active · 2026-06-28)
 
 **类型**: capability
-**置信度**: high
-**主题**: 网盘分享转存
-**当前内容**: 分享链接按日期文件夹自动转存工作流
-**最近证据**: 2026-06-07
+**置信度**: medium
+**主题**: SenseVoice API 情绪维度补全
+**当前内容**: 当前 transfer-sh 网盘分享转存能力外，扩展 SenseVoice API 情绪识别维度补全：在原有转写/BGM 标签基础上，叠加情绪标签输出（与 whisper-cpp 配合）。注：与现有 transfer-sh 网盘转存主题不同，归属语音能力侧。
+**最近证据**: 2026-06-28
 
 **变更日志**:
 | 日期 | 版本 | 旧 | 新 | 原因 |
 |---|---|---|---|---|
-| 2026-06-07 | v1 | (新建) | 日期文件夹转存 | 资源整理自动化 |
+|---|---|---|---|---|
+| 2026-06-28 | v7 | Clippings 路径统一写入三处记忆（v6：再次强化飞书图片原样归档） | Clippings 路径统一写入三处记忆（v7：第三次强化飞书图片原样归档） | 2026-06-28 Session 内再次确认飞书图片原样归档行为不变，属于同一事实的反复印证，版本号 +1。 |
+| 2026-06-28 | v2 | 网盘分享转存 | SenseVoice API 情绪维度补全 | 现有 transfer-sh 是网盘转存，与 SenseVoice 情绪补全是不同主题，candidate_id 虽同名但语义已分化，create 新条目避免污染（自动降级 create→update，id 已存在） |
 
 **待确认**: 空
 
----
-
-<a id="whisper-cpp"></a>
+---<a id="whisper-cpp"></a>
 #### whisper-cpp (v1 · active · 2026-05-23)
 
 **类型**: capability
@@ -427,31 +499,7 @@ superseded_by: #clippings-path
 
 ---
 
-<a id="clippings-path"></a>
-#### clippings-path (v6 · active · 2026-06-21)
-
-**类型**: fact
-**置信度**: high
-**主题**: Clippings 路径统一写入三处记忆（v6：再次强化飞书图片原样归档）
-**当前内容**: Clippings 路径统一写入三处记忆。v4 起明确飞书图片按原文原样归档、不做总结；v6 在 06-21 再次强化此偏好，确认飞书图片一律原样落地至 Clippings 统一路径，与 v4 策略一致并予以巩固。
-**最近证据**: 2026-06-21
-
-**变更日志**:
-| 日期 | 版本 | 旧 | 新 | 原因 |
-|---|---|---|---|---|
-|---|---|---|---|---|
-|---|---|---|---|---|
-|---|---|---|---|---|
-|---|---|---|---|---|
-| 2026-06-11 | v2 | 飞书图片直接原文保存到指定 Clippings 目录 | 飞书图片直接原文保存到指定 Clippings 目录 | 路径纠正：kb/clippings → E:\Desktop\大灿的知识库\Clippings，并固化原文保存偏好 |
-| 2026-06-18 | v3 | 飞书图片直接原文保存到指定 Clippings 目录 | Clippings 路径统一写入三处记忆 | 补充三处记忆同步写入的执行细节，与 path-sync 规则和 memory-folder-rule 保持一致 |
-| 2026-06-20 | v4 | Clippings 路径统一写入三处记忆 | Clippings 路径统一写入三处记忆 | 新信息确认飞书图片原样归档到 Clippings，与现有 v3 事实一致，作为事实补充更新 |
-| 2026-06-20 | v5 | Clippings 路径统一写入三处记忆 | Clippings 路径统一写入三处记忆（v4：飞书图片原样归档不总结） | 新增飞书图片原样归档不总结的偏好规则，作为路径归档的策略补充 |
-| 2026-06-21 | v6 | Clippings 路径统一写入三处记忆（v4：飞书图片原样归档不总结） | Clippings 路径统一写入三处记忆（v6：再次强化飞书图片原样归档） | 06-21 新信息再次确认飞书图片原样归档不总结，与 v5 既有事实一致，无需重大变更，作为同方向强化记录到 v6。 |
-
-**待确认**: 空
-
----<a id="batch-fail-handling"></a>
+<a id="batch-fail-handling"></a>
 #### batch-fail-handling (v2 · active · 2026-06-11)
 
 **类型**: fact
@@ -563,20 +611,24 @@ superseded_by: #clippings-path
 
 
 <a id="weibo-video-grab"></a>
-#### weibo-video-grab (v2 · active · 2026-06-19)
+#### weibo-video-grab (v3 · active · 2026-07-01)
 
 **类型**: fact
 **置信度**: high
-**主题**: 微博视频因 JS 验证无法自动抓取
-**当前内容**: 微博视频因 JS 验证无法自动抓取，需用户改发截图。Session 1 已标记该问题持续存在，暂无有效自动化解决方案。
-**最近证据**: 2026-06-19
+**主题**: 微博视频抓取受 JS 验证保护无法自动登录
+**当前内容**: 命令行抓取微博视频链接失败，回退让用户截图。Session 2 中 70 分钟 Anthropic Workshop 视频改由用户截图后学习落盘摘要。
+**最近证据**: 2026-07-01
 
 **变更日志**:
 | 日期 | 版本 | 旧 | 新 | 原因 |
 |---|---|---|---|---|
 |---|---|---|---|---|
-| 2026-06-14 | v1 | (新建) | 微博视频因 JS 验证无法自动抓取需用户改发截图 | 现有主题列表中无匹配 id，属于新方法论事实 |
-| 2026-06-19 | v2 | 微博视频因 JS 验证无法自动抓取需用户改发截图 | 微博视频因 JS 验证无法自动抓取 | 新信息与既有事实一致，仅补充 Session 1 标记，属事实补充 |
+|---|---|---|---|---|
+|---|---|---|---|---|
+| 2026-06-28 | v17 | 2026-06-21 早报已连续推送 14 天 | 2026-06-27 早报已连续推送 14 天（含 429 限流隐患标注） | 推送完成日期由 06-21 推进至 06-27，并新增 429 限流风险提示，属于里程碑+风险标注的重大更新。 |
+| 2026-06-28 | v23 | nightly-compress 定时任务路径修复 | nightly-compress 定时任务重建项目 | 该主题为新立项的工程项目，候选 id 在现有列表中无精确匹配。（自动降级 create→update，id 已存在） |
+| 2026-06-28 | v10 | null | xianyu-desc-gen skill 出 3 套方案并迭代 v1→v4 | 现有 xianyu-paqu-skill 是图片/早报归档规则，与文案生成 skill 迭代是不同主题，新建独立条目（自动降级 create→update，id 已存在） |
+| 2026-07-01 | v3 | 微博视频因 JS 验证无法自动抓取 | 微博视频抓取受 JS 验证保护无法自动登录 | step 4 fallback 决策（自动降级 create→update，id 已存在） |
 
 **待确认**: 空
 
@@ -677,25 +729,6 @@ superseded_by: #clippings-path
 
 
 
-<a id="xianyu-product-rule"></a>
-#### xianyu-product-rule (v1 · active · 2026-06-18)
-
-**类型**: fact
-**置信度**: high
-**主题**: 闲鱼商品文案润色规则（methodology）
-**当前内容**: 闲鱼商品文案的润色方法论：针对 xianyu-paqu-skill 抓取的超时/缺漏结果，由 skill 补刀进行文案润色，输出符合闲鱼平台风格的标题与描述。属于 methodology 类型，与 multivar-diag、daily-summary-7steps 等方法论并列。
-**最近证据**: 2026-06-18
-
-**变更日志**:
-| 日期 | 版本 | 旧 | 新 | 原因 |
-|---|---|---|---|---|
-| 2026-06-18 | v1 | (新建) | 闲鱼商品文案润色规则（methodology） | 新方法论条目，候选 id 在现有列表中无精确匹配 |
-
-**待确认**: 空
-
----
-
-
 <a id="quark-link-archive"></a>
 #### quark-link-archive (v1 · pending-verify · 2026-06-19)
 
@@ -734,13 +767,13 @@ superseded_by: #clippings-path
 
 
 <a id="xianyu-paqu-skill"></a>
-#### xianyu-paqu-skill (v9 · pending-verify · 2026-06-20)
+#### xianyu-paqu-skill (v12 · active · 2026-07-02)
 
 **类型**: fact
-**置信度**: medium
-**主题**: null
-**当前内容**: null
-**最近证据**: 2026-06-20
+**置信度**: high
+**主题**: xianyu-* skill 加载失败根因与目录清单
+**当前内容**: xianyu-* skill 加载失败根因：目录命名应为 .claude/skills/ 而非根目录。当前 xianyu-product-publish skill 已完成目录与文件清单沉淀，与 paqu-skill 同属 xianyu-* skill 族，进一步印证 .claude/skills/ 下加载正确的结论。
+**最近证据**: 2026-07-02
 
 **变更日志**:
 | 日期 | 版本 | 旧 | 新 | 原因 |
@@ -749,13 +782,11 @@ superseded_by: #clippings-path
 |---|---|---|---|---|
 |---|---|---|---|---|
 |---|---|---|---|---|
-|---|---|---|---|---|
-| 2026-06-19 | v7 | 闲鱼抓取持续超时需 skill 补刀润色（2026-06-18） | 闲鱼/夸克抓取限流与超时问题持续 | 2026-06-19 新增 Session 2 闲鱼超时与夸克 Bridge 重试具体事实，问题状态更新 |
-| 2026-06-19 | v7 | 闲鱼/夸克抓取限流与超时问题持续 | 闲鱼抓取持续超时需 skill 补刀润色（新增三个 itemId 超时事实） | 待确认：新增三个具体超时 itemId 但属待验证状态（限流恢复后才能确认 skill 补刀是否生效），标记待验证并升小版本 |
-| 2026-06-19 | v8 | 闲鱼抓取持续超时需 skill 补刀润色（新增三个 itemId 超时事实） | 闲鱼三个 itemId 持续接口超时待恢复 | 新增 3 个具体 itemId 编号及持续超时事实，属于重大状态更新 |
-| 2026-06-20 | v9 | 闲鱼三个 itemId 持续接口超时待恢复 | 闲鱼三个 itemId 持续接口超时待恢复 | 三个 itemId 与 v8 完全一致，仅日期更新，作为事实补充 |
-| 2026-06-20 | v9 | 闲鱼三个 itemId 持续接口超时待恢复 | 闲鱼商品抓取与润色 skill 状态待验证（2026-06-20） | 待确认：新信息仅确认润色覆写完成，未提供接口超时是否真正恢复的明确证据，需 pending-verify |
-| 2026-06-20 | v9 | 闲鱼商品抓取与润色 skill 状态待验证（2026-06-20） | null | 待确认：现有 v8 已记录『三个 itemId 持续接口超时待恢复』，新候选补充了商品名称与当日抓取/润色进度，但具体 itemId 与商品名的映射关系、以及进度数字未在候选描述中给出，需标记待用户确认后再 update。 |
+| 2026-06-28 | v17 | 2026-06-21 早报已连续推送 14 天 | 2026-06-27 早报已连续推送 14 天（含 429 限流隐患标注） | 推送完成日期由 06-21 推进至 06-27，并新增 429 限流风险提示，属于里程碑+风险标注的重大更新。 |
+| 2026-06-28 | v23 | nightly-compress 定时任务路径修复 | nightly-compress 定时任务重建项目 | 该主题为新立项的工程项目，候选 id 在现有列表中无精确匹配。（自动降级 create→update，id 已存在） |
+| 2026-06-28 | v10 | null | xianyu-desc-gen skill 出 3 套方案并迭代 v1→v4 | 现有 xianyu-paqu-skill 是图片/早报归档规则，与文案生成 skill 迭代是不同主题，新建独立条目（自动降级 create→update，id 已存在） |
+| 2026-07-01 | v11 | xianyu-desc-gen skill 出 3 套方案并迭代 v1→v4 | xianyu-* skill 加载失败根因：目录命名应为 .claude/skills/ | step 4 fallback 决策（自动降级 create→update，id 已存在） |
+| 2026-07-02 | v12 | xianyu-* skill 加载失败根因：目录命名应为 .claude/skills/ | xianyu-* skill 加载失败根因与目录清单 | 新增 xianyu-product-publish skill 目录与文件清单信息，强化 .claude/skills/ 加载路径结论 |
 
 **待确认**: 空
 
@@ -780,85 +811,7 @@ superseded_by: #clippings-path
 
 
 
-<a id="clippings-content-topics"></a>
-#### clippings-content-topics (v12 · active · 2026-06-20)
-
-**类型**: fact
-**置信度**: high
-**主题**: 2026-06-20 Clippings 归档主题分布
-**当前内容**: 2026-06-20 Clippings 新增 18 篇归档，主题分布快照例行更新。本日归档覆盖 YouTube/微博视频、24 节气、闲鱼商品、夸克转存、涡轴发动机等多主题类别，延续 2026-06-17 的归档策略与路径规则。
-**最近证据**: 2026-06-20
-
-**变更日志**:
-| 日期 | 版本 | 旧 | 新 | 原因 |
-|---|---|---|---|---|
-| 2026-06-20 | v12 | 2026-06-20 Clippings 归档主题分布 | 2026-06-20 Clippings 归档主题分布 | 2026-06-20 新增 18 篇归档，主题分布快照需例行 supersede。 |
-
-**待确认**: 空
-
----
-
-
-<a id="quark-baocun"></a>
-#### quark-baocun (v8 · active · 2026-06-20)
-
-**类型**: fact
-**置信度**: high
-**主题**: 夸克网盘批量转存与抓取（2026-06-20 累计更新）
-**当前内容**: 2026-06-20 夸克网盘批量转存 13 条全部成功，累计规模继续增长。延续 v5 的转存与抓取策略，累计数字已超过 51681+ 并随当日新增更新。
-**最近证据**: 2026-06-20
-
-**变更日志**:
-| 日期 | 版本 | 旧 | 新 | 原因 |
-|---|---|---|---|---|
-| 2026-06-20 | v8 | 夸克网盘批量转存与抓取（2026-06-20 累计 51681+13=51694+） | 夸克网盘批量转存与抓取（2026-06-20 累计更新） | 2026-06-20 转存 13 条全部成功，累计规模继续增长，需更新累计数字。 |
-
-**待确认**: 空
-
----
-
-
-<a id="daily-morning-brief"></a>
-#### daily-morning-brief (v16 · active · 2026-06-21)
-
-**类型**: fact
-**置信度**: high
-**主题**: 2026-06-21 早报已连续推送 14 天
-**当前内容**: 2026-06-21 早报已成功推送，累计连续 14 天稳定输出（v12 基础：2026-06-20 Clippings 归档主题分布）。早报流水线持续运行，主题分布与归档规则按既定策略执行。
-**最近证据**: 2026-06-21
-
-**变更日志**:
-| 日期 | 版本 | 旧 | 新 | 原因 |
-|---|---|---|---|---|
-|---|---|---|---|---|
-|---|---|---|---|---|
-| 2026-06-21 | v14 | 2026-06-05 至 06-20 共 14 天早报批量推送完成 | 每日早报多日连续推送 06-05 至 06-20（基于 Clippings 归档原样推送） | 现有主题为单日归档分布（v12），新信息为多日连续推送事实，属内容范围重大变更，需以新版本取代。 |
-| 2026-06-21 | v15 | 每日早报多日连续推送 06-05 至 06-20（基于 Clippings 归档原样推送） | 2026-06-21 多日早报原样推送流水 | 新增多日早报原样推送事件流水，归档分布状态已记录，需版本递进 |
-| 2026-06-21 | v16 | 2026-06-21 多日早报原样推送流水 | 2026-06-21 早报已连续推送 14 天 | 新信息（连续 14 天推送里程碑）是对 daily-morning-brief 主题的事实补充，属于时效性状态更新 |
-
-**待确认**: 空
-
----<a id="nightly-compress-cron"></a>
-#### nightly-compress-cron (v22 · active · 2026-06-22)
-
-**类型**: fact
-**置信度**: high
-**主题**: nightly-compress 定时任务路径修复
-**当前内容**: nightly-compress 定时任务的执行路径已修复，确保 cron 可正确定位并运行归档压缩流程。修复后定时任务可正常触发并完成每日记忆的压缩与归档。
-**最近证据**: 2026-06-22
-
-**变更日志**:
-| 日期 | 版本 | 旧 | 新 | 原因 |
-|---|---|---|---|---|
-|---|---|---|---|---|
-|---|---|---|---|---|
-| 2026-06-21 | v20 | 00:00 nightly-compress 定时任务路径修复完成（2026-06-21） | 00:00 nightly-compress 定时任务路径修复重建 | 路径修复属于重大事实变更，需版本升级标记修复状态与过期重建时间 |
-| 2026-06-21 | v21 | 00:00 nightly-compress 定时任务路径修复重建 | 00:00 nightly-compress 定时任务路径修复（2026-06-21） | 本次为脚本调用路径再次修正，属于事实补充（path fix），非整体方法论变更 |
-| 2026-06-22 | v22 | 00:00 nightly-compress 定时任务路径修复（2026-06-21） | nightly-compress 定时任务路径修复 | 现有列表中无 nightly-compress-cron 主题，且与 aria2c/transfer-sh/whisper-cpp 等能力条目均无关，属于新的 capability 主题（自动降级 create→update，id 已存在） |
-
-**待确认**: 空
-
----<a id="night-dreaming-pipeline"></a>
+<a id="night-dreaming-pipeline"></a>
 #### night-dreaming-pipeline (v2 · active · 2026-06-21)
 
 **类型**: fact
@@ -871,25 +824,6 @@ superseded_by: #clippings-path
 | 日期 | 版本 | 旧 | 新 | 原因 |
 |---|---|---|---|---|
 | 2026-06-21 | v2 | 每晚记忆总结 5 步结构化流水线 | 后台 v2 6 步记忆总结流水线运行中 | 流水线步骤数从 5 步变更为 6 步，属于重大版本变更，需 supersede |
-
-**待确认**: 空
-
----
-
-
-<a id="xianyu-product-polish"></a>
-#### xianyu-product-polish (v2 · active · 2026-06-22)
-
-**类型**: fact
-**置信度**: high
-**主题**: 闲鱼商品文案润色规则（v2：新增段首符/分隔符/颜文字/砍细节规范）
-**当前内容**: 闲鱼商品文案润色规则（v2）：在原有润色基础上明确四项具体规范——段首符统一、分隔符使用、颜文字点缀、砍掉冗余细节。新规范使文案风格更加对齐统一，输出更贴近目标受众的阅读习惯。
-**最近证据**: 2026-06-22
-
-**变更日志**:
-| 日期 | 版本 | 旧 | 新 | 原因 |
-|---|---|---|---|---|
-| 2026-06-22 | v2 | 闲鱼商品文案润色规则 | 闲鱼商品文案润色规则（v2：新增段首符/分隔符/颜文字/砍细节规范） | 新信息为具体的润色风格规范补充（段首符、分隔符、颜文字、砍细节），属于对原有规则的重大细化，severity=high，应作为 supersede 处理 |
 
 **待确认**: 空
 
@@ -915,19 +849,564 @@ superseded_by: #clippings-path
 ---
 
 
-<a id="clippings-morning-summary"></a>
-#### clippings-morning-summary (v1 · active · 2026-06-22)
+<a id="ai-voice-analysis"></a>
+#### ai-voice-analysis (v1 · active · 2026-06-28)
 
 **类型**: fact
-**置信度**: high
-**主题**: Clippings 第二天早报总结功能上线
-**当前内容**: Clippings 项目上线第二天早报总结功能：系统自动对前一天 Clippings 归档内容进行汇总并生成早报推送。该功能使每日信息复盘更加及时，缩短了从归档到回看的延迟。
-**最近证据**: 2026-06-22
+**置信度**: medium
+**主题**: 微信视频 AI 配音音色分析与同款检索规划
+**当前内容**: 规划针对微信视频中 AI 配音音色的分析能力，目标是识别常见 AI 配音模型（如火山/魔音/微软 Azure 等）并支持同款音色检索。需确认样本采集范围、特征提取方案（频谱/韵律/embedding）与检索库建设路径。
+**最近证据**: 2026-06-28
 
 **变更日志**:
 | 日期 | 版本 | 旧 | 新 | 原因 |
 |---|---|---|---|---|
-| 2026-06-22 | v1 | (新建) | Clippings 第二天早报总结功能上线 | 现有列表中无 clippings-morning-summary 主题，属于新的 project 类型主题，记录功能上线事件 |
+| 2026-06-28 | v1 | (新建) | 微信视频 AI 配音音色分析与同款检索规划 | 该主题为新立项的 AI 能力规划项目，候选 id 在现有列表中无精确匹配。 |
+
+**待确认**: 空
+
+---
+
+
+<a id="daily-morning-brief"></a>
+#### daily-morning-brief (v19 · active · 2026-07-01)
+
+**类型**: fact
+**置信度**: high
+**主题**: 补推 14 天积压早报
+**当前内容**: 原样推送 06-05 至 06-30 多日积压早报批。
+**最近证据**: 2026-07-01
+
+**变更日志**:
+| 日期 | 版本 | 旧 | 新 | 原因 |
+|---|---|---|---|---|
+|---|---|---|---|---|
+| 2026-06-28 | v18 | 2026-06-27 早报已连续推送 14 天（含 429 限流隐患标注） | 2026-06-28 早报补发 06-05 至 06-27 原文，途中遇 429 限流 | 将 14 天连续推送里程碑替换为 06-28 补发 23 天原文（06-05~06-27）及 429 限流事实，版本重大更新 |
+| 2026-07-01 | v19 | 2026-06-28 早报补发 06-05 至 06-27 原文，途中遇 429 限流 | 补推 14 天积压早报 | step 4 fallback 决策（自动降级 create→update，id 已存在） |
+
+**待确认**: 空
+
+---<a id="nightly-compress"></a>
+#### nightly-compress (v1 · pending-verify · 2026-06-29)
+
+**类型**: fact
+**置信度**: medium
+**主题**: nightly-compress 调度任务路径错误已重建（v2：依赖切换为全局 node-cron）
+**当前内容**: nightly-compress 调度任务路径错误已重建（v2：依赖切换为全局 node-cron）。当前以全局 node-cron 兜底运行，待 routines/night dreaming/ 路径稳定后切回本地依赖。
+**最近证据**: 2026-06-29
+
+**变更日志**:
+| 日期 | 版本 | 旧 | 新 | 原因 |
+|---|---|---|---|---|
+|---|---|---|---|---|
+| 2026-06-28 | v1 | (新建) | nightly-compress 调度任务路径错误已重建 | 现有列表无 nightly-compress 主题，新建 capability 条目记录任务修复 |
+| 2026-06-29 | v1 | nightly-compress 调度任务路径错误已重建 | nightly-compress 调度任务路径错误已重建（v2：依赖切换为全局 node-cron） | 待确认：依赖切换临时状态，需观察 7 天确认新路径稳定后再定版 |
+
+**待确认**: 空
+
+---<a id="ai-voice-fingerprint"></a>
+#### ai-voice-fingerprint (v1 · active · 2026-06-28)
+
+**类型**: fact
+**置信度**: medium
+**主题**: AI 配音音色提取与同款检索规划待交付
+**当前内容**: 规划针对 AI 配音音色做指纹提取，并建设同款音色检索能力，方案待交付。属于能力/工具类项目。
+**最近证据**: 2026-06-28
+
+**变更日志**:
+| 日期 | 版本 | 旧 | 新 | 原因 |
+|---|---|---|---|---|
+| 2026-06-28 | v1 | (新建) | AI 配音音色提取与同款检索规划待交付 | 现有列表无 ai-voice-fingerprint 主题，新建 project 条目 |
+
+**待确认**: 空
+
+---
+
+
+<a id="kb-port-and-packaging"></a>
+#### kb-port-and-packaging (v2 · active · 2026-07-01)
+
+**类型**: fact
+**置信度**: high
+**主题**: kb-ingest Electron 工具移植与 NSIS 打包完成
+**当前内容**: 修 path.txt 末尾换行导致 electron.exe 死循环的坑；用 markitdown 替换 DocWenCLI，electron-builder + PyInstaller 打出 330 MB NSIS 安装包 + 228 MB 后端 exe，新增首启向导 wizard.js。signing/auto-update/macOS·Linux 打包明确不做。
+**最近证据**: 2026-07-01
+
+**变更日志**:
+| 日期 | 版本 | 旧 | 新 | 原因 |
+|---|---|---|---|---|
+|---|---|---|---|---|
+| 2026-06-28 | v1 | (新建) | 个人知识库前端移植+文档重写+打包分阶段计划 | 现有列表无 kb-port-and-packaging 主题，新建 project 条目 |
+| 2026-07-01 | v2 | 个人知识库前端移植+文档重写+打包分阶段计划 | kb-ingest Electron 工具移植与 NSIS 打包完成 | step 4 fallback 决策（自动降级 create→update，id 已存在） |
+
+**待确认**: 空
+
+---<a id="clippings-content-topics"></a>
+#### clippings-content-topics (v13 · active · 2026-06-28)
+
+**类型**: fact
+**置信度**: high
+**主题**: 2026-06-28 Clippings 归档主题分布快照
+**当前内容**: 2026-06-28 Clippings 归档内容的主题分布快照更新，覆盖当日新增/补发的主题类别计数，作为持续滚动的分布追踪。
+**最近证据**: 2026-06-28
+
+**变更日志**:
+| 日期 | 版本 | 旧 | 新 | 原因 |
+|---|---|---|---|---|
+| 2026-06-28 | v13 | 2026-06-20 Clippings 归档主题分布 | 2026-06-28 Clippings 归档主题分布快照 | 新增 06-28 主题分布快照，supersede v12 |
+
+**待确认**: 空
+
+---
+
+
+<a id="nightly-compress-cron"></a>
+#### nightly-compress-cron (v26 · active · 2026-07-01)
+
+**类型**: fact
+**置信度**: high
+**主题**: nightly-compress 定时任务路径修正与过期
+**当前内容**: cron 任务多次重建并修正路径至 routines/night dreaming/nightly-compress.js，任务 id bc77de22 因 7 天自动过期需周期性重建。save_session_summary.py 本次输出 18 条有效记录。
+**最近证据**: 2026-07-01
+
+**变更日志**:
+| 日期 | 版本 | 旧 | 新 | 原因 |
+|---|---|---|---|---|
+|---|---|---|---|---|
+|---|---|---|---|---|
+| 2026-06-29 | v24 | nightly-compress 定时任务重建项目 | nightly-compress 定时任务重建项目（v24：路径修正为 routines/night dreaming/） | 路径从旧位置修正至 routines/night dreaming/，cron id 更新，7天过期机制启用 |
+| 2026-06-29 | v25 | nightly-compress 定时任务重建项目（v24：路径修正为 routines/night dreaming/） | nightly-compress 定时任务路径修正完成 | 路径修正细节确认，与 v24 内容一致，属于事实补充确认 |
+| 2026-07-01 | v26 | nightly-compress 定时任务路径修正完成 | nightly-compress 定时任务路径修正与过期 | step 4 fallback 决策（自动降级 create→update，id 已存在） |
+
+**待确认**: 空
+
+---<a id="kb-portable"></a>
+#### kb-portable (v2 · active · 2026-06-29)
+
+**类型**: fact
+**置信度**: high
+**主题**: 个人知识库前端移植与打包分发方案（v2：Windows 安装包 0.1.0 已出）
+**当前内容**: 个人知识库前端移植与打包分发方案（v2：Windows 安装包 0.1.0 已出）。选型 Electron + PyInstaller，NSIS 安装包 330MB，daemon 进程 228MB；Windows 0.1.0 安装包已出，待真机安装验证。
+**最近证据**: 2026-06-29
+
+**变更日志**:
+| 日期 | 版本 | 旧 | 新 | 原因 |
+|---|---|---|---|---|
+| 2026-06-29 | v2 | 个人知识库前端移植与打包分发方案 | 个人知识库前端移植与打包分发方案（v2：Windows 安装包 0.1.0 已出） | v2 落地里程碑：选型定型与 Windows 包首发 |
+
+**待确认**: 空
+
+---
+
+
+<a id="huangshi-pcb-report"></a>
+#### huangshi-pcb-report (v3 · active · 2026-07-01)
+
+**类型**: fact
+**置信度**: high
+**主题**: 学习强国黄石 PCB 原文未搜到，湖北日报替代
+**当前内容**: 学习强国《以"一板"兴一城》精确标题未搜到，仅匹配到同主题 3 篇，改用 6 月 4 日湖北日报原文呈现。
+**最近证据**: 2026-07-01
+
+**变更日志**:
+| 日期 | 版本 | 旧 | 新 | 原因 |
+|---|---|---|---|---|
+|---|---|---|---|---|
+| 2026-06-29 | v2 | 黄石 PCB 报道原文未搜到仅呈现 3 篇同主题 | 黄石 PCB 报道原文未搜到仅呈现 3 篇同主题（v2：6月4日湖北日报稿作替代） | v2 新增 6/29 搜索尝试结果与替代源 |
+| 2026-07-01 | v3 | 黄石 PCB 报道原文未搜到仅呈现 3 篇同主题（v2：6月4日湖北日报稿作替代） | 学习强国黄石 PCB 原文未搜到，湖北日报替代 | step 4 fallback 决策（自动降级 create→update，id 已存在） |
+
+**待确认**: 空
+
+---<a id="clippings-morning-summary"></a>
+#### clippings-morning-summary (v4 · active · 2026-07-01)
+
+**类型**: fact
+**置信度**: high
+**主题**: Clippings 早报总结功能补充 14 天积压推送
+**当前内容**: 补推 14 天积压早报细节补充完毕。
+**最近证据**: 2026-07-01
+
+**变更日志**:
+| 日期 | 版本 | 旧 | 新 | 原因 |
+|---|---|---|---|---|
+|---|---|---|---|---|
+|---|---|---|---|---|
+| 2026-06-29 | v2 | Clippings 第二天早报总结功能上线 | Clippings 第二天早报总结功能上线（v2：补推 14 天积压） | v2 上线并完成历史积压补推，属功能迭代与新事实 |
+| 2026-06-30 | v3 | Clippings 第二天早报总结功能上线（v2：补推 14 天积压） | Clippings 第二天早报总结功能上线（v3：补推 14 天积压细节补充） | 2026-06-30 执行 14 天积压补推，补充具体补推范围与限流处理细节 |
+| 2026-07-01 | v4 | Clippings 第二天早报总结功能上线（v3：补推 14 天积压细节补充） | Clippings 早报总结功能补充 14 天积压推送 | step 4 fallback 决策（自动降级 create→update，id 已存在） |
+
+**待确认**: 空
+
+---<a id="me-os-git-cleanup"></a>
+#### me-os-git-cleanup (v4 · active · 2026-06-29)
+
+**类型**: fact
+**置信度**: high
+**主题**: me-os .git 仓库 filter-repo 清理方案执行中
+**当前内容**: me-os .git 仓库清理方案（v4：filter-repo 计划已细化，新增 .gitignore 四条规则及 routines 目录临时绕过方案，待正式执行清理）。
+**最近证据**: 2026-06-29
+
+**变更日志**:
+| 日期 | 版本 | 旧 | 新 | 原因 |
+|---|---|---|---|---|
+| 2026-06-29 | v4 | me-os .git 仓库清理方案待执行（v3：filter-repo 计划已定） | me-os .git 仓库 filter-repo 清理方案执行中 | 新增 .gitignore 四条规则及 routines 临时绕过方案细节，属重大方案变更 |
+
+**待确认**: 空
+
+---
+
+
+<a id="skills-symlink-setup"></a>
+#### skills-symlink-setup (v3 · active · 2026-07-01)
+
+**类型**: fact
+**置信度**: medium
+**主题**: me-os skills 通过 junction 共享至闲鱼商品项目
+**当前内容**: 在 E:\Desktop\闲鱼商品\.claude\skills\ 下用 mklink /J /D 建 11 个 junction 指向 me-os skill 子目录。junction 兼容性未验证，需在闲鱼商品目录重启 Claude Code 确认；若失败改用 mklink /D 重试。
+**最近证据**: 2026-07-01
+
+**变更日志**:
+| 日期 | 版本 | 旧 | 新 | 原因 |
+|---|---|---|---|---|
+|---|---|---|---|---|
+| 2026-06-29 | v2 | me-os skills 通过软链接入 Claude Code（5 个已挂载 + 3 个补 frontmatter） | me-os skills 通过软链接入 Claude Code 已完成 | 5 个 skill 软链已建、3 个 frontmatter 已补齐，明确 xianyu-paqu 因冲突未挂载，属重大进展 |
+| 2026-07-01 | v3 | me-os skills 通过软链接入 Claude Code 已完成 | me-os skills 通过 junction 共享至闲鱼商品项目 | step 4 fallback 决策（自动降级 create→update，id 已存在） |
+
+**待确认**: 空
+
+---<a id="clippings-path"></a>
+#### clippings-path (v10 · active · 2026-07-01)
+
+**类型**: fact
+**置信度**: high
+**主题**: Clippings 图片原样归档至统一目录
+**当前内容**: 飞书图片素材统一原样落盘到 E:\Desktop\大灿的知识库\Clippings，路径规则已写入 memory/LONG-TERM.md、新建 memory/clippings_save_location.md 与 MEMORY.md 索引。Session 1 新增 10+ 篇、Session 2 新增 22 篇原文 md，覆盖 Noah Brier AI 工作流、寄生创业、AI Agent JD 等主题。
+**最近证据**: 2026-07-01
+
+**变更日志**:
+| 日期 | 版本 | 旧 | 新 | 原因 |
+|---|---|---|---|---|
+|---|---|---|---|---|
+| 2026-06-30 | v9 | Clippings 路径统一写入三处记忆（v8：第四次强化飞书图片原样归档） | Clippings 路径统一写入三处记忆（v9：第五次强化飞书图片原样归档） | 2026-06-30 再次确认飞书图片原样归档至 Clippings 持续有效，第五次强化记录 |
+| 2026-07-01 | v10 | Clippings 路径统一写入三处记忆（v9：第五次强化飞书图片原样归档） | Clippings 图片原样归档至统一目录 | step 4 fallback 决策（自动降级 create→update，id 已存在） |
+
+**待确认**: 空
+
+---<a id="wechat-channels-publish-skill"></a>
+#### wechat-channels-publish-skill (v2 · active · 2026-07-01)
+
+**类型**: fact
+**置信度**: high
+**主题**: 微信视频号上传方案仅做能力探测未真正跑流程
+**当前内容**: Session 5 调研 opencli 微信视频号适配器，仅做能力探测，未真正跑流程。Session 2 端到端发表首跑通为半自动。
+**最近证据**: 2026-07-01
+
+**变更日志**:
+| 日期 | 版本 | 旧 | 新 | 原因 |
+|---|---|---|---|---|
+|---|---|---|---|---|
+| 2026-06-30 | v1 | (新建) | opencli 微信视频号端到端发表首跑通（半自动） | 新主题，首次记录 opencli 微信视频号发表能力跑通 |
+| 2026-07-01 | v2 | opencli 微信视频号端到端发表首跑通（半自动） | 微信视频号上传方案仅做能力探测未真正跑流程 | step 4 fallback 决策（自动降级 create→update，id 已存在） |
+
+**待确认**: 空
+
+---<a id="english-vocab-apk"></a>
+#### english-vocab-apk (v1 · active · 2026-06-30)
+
+**类型**: fact
+**置信度**: high
+**主题**: 英语词汇 app 端到端跑通并 APK 云端发布
+**当前内容**: 英语词汇学习 app 端到端流程已跑通，包括词汇数据接入、前端展示、学习交互与后端存储闭环。APK 已通过云端构建并发布，可供安装测试。该 app 与英语学习老师角色主题互补，形成内容生产到产品交付的完整链路。
+**最近证据**: 2026-06-30
+
+**变更日志**:
+| 日期 | 版本 | 旧 | 新 | 原因 |
+|---|---|---|---|---|
+| 2026-06-30 | v1 | (新建) | 英语词汇 app 端到端跑通并 APK 云端发布 | 新主题，首次记录英语词汇 app 端到端跑通及 APK 云端发布 |
+
+**待确认**: 空
+
+---
+
+
+<a id="quark-html-publish"></a>
+#### quark-html-publish (v1 · active · 2026-06-30)
+
+**类型**: fact
+**置信度**: high
+**主题**: 夸克网盘一条龙 Phase 1 资源映射完成
+**当前内容**: 夸克网盘一条龙项目 Phase 1（资源映射）阶段完成。已完成夸克网盘资源目录与本地索引的映射关系建立，为后续 Phase 2（内容发布为 HTML 页面）奠定基础。该项目与 quark-baocun 主题（批量转存）形成上下游协作。
+**最近证据**: 2026-06-30
+
+**变更日志**:
+| 日期 | 版本 | 旧 | 新 | 原因 |
+|---|---|---|---|---|
+| 2026-06-30 | v1 | (新建) | 夸克网盘一条龙 Phase 1 资源映射完成 | 新主题，首次记录夸克网盘一条龙 Phase 1 资源映射完成 |
+
+**待确认**: 空
+
+---
+
+
+<a id="sag-research"></a>
+#### sag-research (v1 · active · 2026-07-01)
+
+**类型**: fact
+**置信度**: medium
+**主题**: 政务知识库引入 SAG 方案调研中
+**当前内容**: 调研 SAG（SQL-Augmented Generation）方案：PostgreSQL + pgvector 全栈，event + entities 多跳推理，已建分支 sag-research/ 进入研究。尚未产出本地知识库的落地计划。
+**最近证据**: 2026-07-01
+
+**变更日志**:
+| 日期 | 版本 | 旧 | 新 | 原因 |
+|---|---|---|---|---|
+| 2026-07-01 | v1 | (新建) | 政务知识库引入 SAG 方案调研中 | step 4 fallback 决策 |
+
+**待确认**: 空
+
+---
+
+
+<a id="opencli-version-audit"></a>
+#### opencli-version-audit (v2 · active · 2026-07-02)
+
+**类型**: fact
+**置信度**: high
+**主题**: opencli 1.8.5 + browser skill 后台批量发商品
+**当前内容**: opencli 1.8.5 与 6 skill/0 plugin 状态确认；其 browser skill 已实际应用于 ed.weeeg.com 后台批量发商品流程，进一步印证 opencli 可用性。注意：后端「列表无新增」可能为误报，实际发布成功即可完成。
+**最近证据**: 2026-07-02
+
+**变更日志**:
+| 日期 | 版本 | 旧 | 新 | 原因 |
+|---|---|---|---|---|
+|---|---|---|---|---|
+| 2026-07-01 | v1 | (新建) | opencli 1.8.5 与 6 skill/0 plugin 状态确认 | step 4 fallback 决策 |
+| 2026-07-02 | v2 | opencli 1.8.5 与 6 skill/0 plugin 状态确认 | opencli 1.8.5 + browser skill 后台批量发商品 | 新增 opencli browser skill 实际应用于闲鱼批量发商品的实践印证，及后端「列表无新增」误报提示 |
+
+**待确认**: 空
+
+---<a id="wechat-video-question-extraction"></a>
+#### wechat-video-question-extraction (v1 · active · 2026-07-01)
+
+**类型**: fact
+**置信度**: high
+**主题**: 微信视频 42 道题提取 Q30–Q40 区间缺失
+**当前内容**: 调用 video-learning skill 处理 83a9dbd9f8632fa9faba4b41872cf0db_raw.mp4，按截断分段抓取题目，Q30–Q40 区间未截到，42 道题尚未完整提取与写入 MD。
+**最近证据**: 2026-07-01
+
+**变更日志**:
+| 日期 | 版本 | 旧 | 新 | 原因 |
+|---|---|---|---|---|
+| 2026-07-01 | v1 | (新建) | 微信视频 42 道题提取 Q30–Q40 区间缺失 | step 4 fallback 决策 |
+
+**待确认**: 空
+
+---
+
+
+<a id="gaokao-zhiyuan-share-archive"></a>
+#### gaokao-zhiyuan-share-archive (v1 · active · 2026-07-01)
+
+**类型**: fact
+**置信度**: medium
+**主题**: 2026 高考志愿夸克网盘 share 链接项目文件待整理
+**当前内容**: 根目录 24 个散落文件（share_list_06-23.txt 等）属一次性工作产物，入口在 context/quark-share-2026-gaokao.md。规划归到 context/projects/ 下对应项目目录，删除 raw 副本 5 个、临时脚本 1 个，日志命名统一为 share_2026-MM-DD.log。用户尚未拍板命名与执行。
+**最近证据**: 2026-07-01
+
+**变更日志**:
+| 日期 | 版本 | 旧 | 新 | 原因 |
+|---|---|---|---|---|
+| 2026-07-01 | v1 | (新建) | 2026 高考志愿夸克网盘 share 链接项目文件待整理 | step 4 fallback 决策 |
+
+**待确认**: 空
+
+---
+
+
+<a id="xianyu-product-publish-bugs"></a>
+#### xianyu-product-publish-bugs (v1 · active · 2026-07-02)
+
+**类型**: fact
+**置信度**: medium
+**主题**: 闲鱼发布脚本迭代中暴露的 3 类坑
+**当前内容**: 闲鱼商品发布脚本在端到端跑通过程中沉淀 3 类常见坑：(1) 上传链路依赖 upload_server 端口可达，端口被占用会静默失败；(2) DOM 文本匹配偶发不对（与 batch-fail-handling 强化点一致）需复核；(3) 多店批量时风控触发概率上升，需单店单发规避。
+**最近证据**: 2026-07-02
+
+**变更日志**:
+| 日期 | 版本 | 旧 | 新 | 原因 |
+|---|---|---|---|---|
+| 2026-07-02 | v1 | (新建) | 闲鱼发布脚本迭代中暴露的 3 类坑 | 新主题，方法论沉淀 |
+
+**待确认**: 空
+
+---
+
+
+<a id="xianyu-shop-mapping"></a>
+#### xianyu-shop-mapping (v1 · active · 2026-07-02)
+
+**类型**: fact
+**置信度**: high
+**主题**: 两闲鱼店 nick 与城市 ID 映射确定
+**当前内容**: 闲鱼两个店铺的 nick 与城市 ID 映射已确定，作为发品时城市自动填充、跨店批量时的路由依据。该映射补充了 xianyu-quark-bridge 中 Clawdia 是张业灿个人 AI 助理的事实，并配合 batch-fail-handling 在 DOM 文本匹配偶发不对时降级为前台可见模式复核。
+**最近证据**: 2026-07-02
+
+**变更日志**:
+| 日期 | 版本 | 旧 | 新 | 原因 |
+|---|---|---|---|---|
+| 2026-07-02 | v1 | (新建) | 两闲鱼店 nick 与城市 ID 映射确定 | 新主题，事实沉淀 |
+
+**待确认**: 空
+
+---
+
+
+<a id="quark-publish-passive-seo"></a>
+#### quark-publish-passive-seo (v1 · active · 2026-07-02)
+
+**类型**: fact
+**置信度**: medium
+**主题**: 资源站推广方向从主动引流转为被动收录
+**当前内容**: 夸克资源站推广策略调整：由主动引流（外链、群推）转向被动收录（依赖搜索引擎与平台自然抓取）。决策背景与 resource-site-indexing-bottleneck（单页 HTML 缺 sitemap/独立页是收录瓶颈）一致——在补齐收录基础设施前，主动引流性价比低，先做被动收录打底。
+**最近证据**: 2026-07-02
+
+**变更日志**:
+| 日期 | 版本 | 旧 | 新 | 原因 |
+|---|---|---|---|---|
+| 2026-07-02 | v1 | (新建) | 资源站推广方向从主动引流转为被动收录 | 新主题，方法论变更 |
+
+**待确认**: 空
+
+---
+
+
+<a id="resource-site-indexing-bottleneck"></a>
+#### resource-site-indexing-bottleneck (v1 · active · 2026-07-02)
+
+**类型**: fact
+**置信度**: medium
+**主题**: 资源站单页 HTML 缺 sitemap/独立页是收录瓶颈
+**当前内容**: 资源站当前为单页 HTML 结构，缺少 sitemap.xml 与独立详情页，导致搜索引擎与夸克收录效率低。这是收录侧的明确瓶颈；对应推广侧已从主动引流转为被动收录（见 quark-publish-passive-seo），下一阶段需补齐 sitemap 与独立页改造。
+**最近证据**: 2026-07-02
+
+**变更日志**:
+| 日期 | 版本 | 旧 | 新 | 原因 |
+|---|---|---|---|---|
+| 2026-07-02 | v1 | (新建) | 资源站单页 HTML 缺 sitemap/独立页是收录瓶颈 | 新主题，项目级瓶颈沉淀 |
+
+**待确认**: 空
+
+---
+
+
+<a id="sdu-chengyazhou-projects"></a>
+#### sdu-chengyazhou-projects (v1 · active · 2026-07-02)
+
+**类型**: fact
+**置信度**: medium
+**主题**: 山东大学程亚洲 5 项目摘要与额度汇总
+**当前内容**: 汇总山东大学程亚洲老师的 5 个项目摘要与对应额度，作为政务知识库（SAG 方案调研中）的学者项目参考样本。该事实与 xianyu-quark-bridge 无关、与 batch-fail-handling 无关，独立存档。
+**最近证据**: 2026-07-02
+
+**变更日志**:
+| 日期 | 版本 | 旧 | 新 | 原因 |
+|---|---|---|---|---|
+| 2026-07-02 | v1 | (新建) | 山东大学程亚洲 5 项目摘要与额度汇总 | 新主题，事实沉淀 |
+
+**待确认**: 空
+
+---
+
+
+<a id="xianyu-product-publish-skill"></a>
+#### xianyu-product-publish-skill (v3 · active · 2026-07-02)
+
+**类型**: fact
+**置信度**: high
+**主题**: 封装闲鱼商品发布 skill 端到端跑通并沉淀
+**当前内容**: xianyu-product-publish skill 端到端跑通，publish.py 重构支持外部传参，3 处 bug 已修；店铺匹配方式与图床方案变更，发布流程锚定添加商品跳转页防风控。整套发布经验已沉淀为 skill，位于 .claude/skills/ 下。
+**最近证据**: 2026-07-02
+
+**变更日志**:
+| 日期 | 版本 | 旧 | 新 | 原因 |
+|---|---|---|---|---|
+| 2026-07-02 | v3 | 封装闲鱼商品发布 skill 端到端跑通（重构为可复用） | 封装闲鱼商品发布 skill 端到端跑通并沉淀 | publish.py 重构支持外部传参，3 处 bug 修复，店铺匹配与图床方案变更，端到端跑通并完整沉淀为 skill |
+
+**待确认**: 空
+
+---
+
+
+<a id="xianyu-product-polish"></a>
+#### xianyu-product-polish (v5 · active · 2026-07-02)
+
+**类型**: fact
+**置信度**: high
+**主题**: AI 电商白皮书描述两轮反馈收敛到从业者口吻
+**当前内容**: AI 电商白皮书商品描述按两轮反馈收敛：从首版删营销感词、去除副标题帽子，第二轮切换从业者口语化表达并精简字段，最终版去除模板口吻与品类。迭代路径为 v1 营销感 → v2 去副标题 → v3 从业者口语定稿。
+**最近证据**: 2026-07-02
+
+**变更日志**:
+| 日期 | 版本 | 旧 | 新 | 原因 |
+|---|---|---|---|---|
+| 2026-07-02 | v5 | AI 电商白皮书描述迭代：两轮从营销感改从业者口吻 | AI 电商白皮书描述两轮反馈收敛到从业者口吻 | 迭代轮次从三轮收敛简化为两轮，新增从业者口语化方向与删营销感词策略 |
+
+**待确认**: 空
+
+---
+
+
+<a id="xianyu-product-rule"></a>
+#### xianyu-product-rule (v5 · active · 2026-07-02)
+
+**类型**: fact
+**置信度**: high
+**主题**: 发商品必须走添加商品跳转页并防风控
+**当前内容**: 闲鱼商品工作流锚定商品子文件夹最小单元，新增发布流程硬约束：必须走添加商品跳转页（而非详情页直接发），每店一商品防风控，整套经验沉淀为 xianyu-product-publish skill。
+**最近证据**: 2026-07-02
+
+**变更日志**:
+| 日期 | 版本 | 旧 | 新 | 原因 |
+|---|---|---|---|---|
+| 2026-07-02 | v5 | 闲鱼商品工作流锚定「商品子文件夹」最小单元 + 必须走添加商品跳转页 | 发商品必须走添加商品跳转页并防风控 | 新增发布路径硬约束（添加商品跳转页）、防风控策略（一店一商品）、skill 化沉淀要求 |
+
+**待确认**: 空
+
+---
+
+
+<a id="quark-baocun"></a>
+#### quark-baocun (v12 · active · 2026-07-02)
+
+**类型**: fact
+**置信度**: high
+**主题**: 夸克网盘批量转存 6 部剧集并决策主推被动收录
+**当前内容**: 夸克网盘批量转存持续推进，第3批新增6部剧集共70个文件入库（累计14条资源）。主推策略决策：从主动发现+推荐转为被动收录模式，资源靠攒不靠推。
+**最近证据**: 2026-07-02
+
+**变更日志**:
+| 日期 | 版本 | 旧 | 新 | 原因 |
+|---|---|---|---|---|
+| 2026-07-02 | v12 | 夸克网盘批量转存：2026-07-02 再增 6 部剧共 70 文件 | 夸克网盘批量转存 6 部剧集并决策主推被动收录 | 新增第3批6部剧集70文件转存，主推方向由主动发现转为被动收录 |
+
+**待确认**: 空
+
+---
+
+
+<a id="sdu-chengyazhou-grants"></a>
+#### sdu-chengyazhou-grants (v1 · active · 2026-07-02)
+
+**类型**: fact
+**置信度**: medium
+**主题**: 程亚洲 5 项目摘要与资助额度反查汇总
+**当前内容**: 完成程亚洲 5 个项目摘要与资助额度的公开库反查汇总，从公开库登录转向反查路径，可用于后续项目档案补全与对账。
+**最近证据**: 2026-07-02
+
+**变更日志**:
+| 日期 | 版本 | 旧 | 新 | 原因 |
+|---|---|---|---|---|
+| 2026-07-02 | v1 | (新建) | 程亚洲 5 项目摘要与资助额度反查汇总 | 新主题，学术项目反查成果首次入库 |
 
 **待确认**: 空
 
