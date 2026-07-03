@@ -1,0 +1,104 @@
+{
+  "decisions": [
+    {
+      "candidate_id": "clippings-path",
+      "action": "ignore",
+      "existing_id": "clippings-path",
+      "new_version": null,
+      "headline": "Clippings 路径统一到 E:\\Desktop\\大灿的知识库\\Clippings",
+      "content": "Clippings 路径统一到 E:\\Desktop\\大灿的知识库\\Clippings，已与 v7 内容一致，无需变更。",
+      "change_reason": "再次确认路径与三处登记规则，与现有 v7 完全一致",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "summary-style",
+      "action": "update",
+      "existing_id": "summary-style",
+      "new_version": 4,
+      "headline": "图片/早报按原文不总结归档推送",
+      "content": "图片/早报按原文不总结归档推送。Clippings 内容归档与早报生成时不做摘要干预，原文落盘后再做后续处理，规则自 v3 确认以来持续生效。",
+      "change_reason": "新信息再次确认该偏好规则持续有效，常规版本递增",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "daily-morning-brief",
+      "action": "supersede",
+      "existing_id": "daily-morning-brief",
+      "new_version": 25,
+      "headline": "nightly-compress 定时任务路径修正为 night dreaming 子目录",
+      "content": "nightly-compress 定时任务路径修正为 night dreaming 子目录。cron 任务 id 再次重建 0fc7b351→9c904cc5，并发现 /compact 后任务丢失的新问题，需持续监控 cron 持久化状态。",
+      "change_reason": "cron id 重建且发现 /compact 后任务丢失的新问题，重大变更",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "nightly-compress-cron",
+      "action": "supersede",
+      "existing_id": "nightly-compress-cron",
+      "new_version": 24,
+      "headline": "nightly-compress 定时任务路径修复（任务 id 重建 4a655237→9c904cc5）",
+      "content": "nightly-compress 定时任务路径修复，任务 id 再次重建 0fc7b351→9c904cc5，需持续维护并验证 cron 在 /compact 后仍能持久化运行。",
+      "change_reason": "cron id 第二次重建，需更新最新任务 id 并标注维护状态",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "xianyu-paqu-skill",
+      "action": "ignore",
+      "existing_id": "xianyu-paqu-skill",
+      "new_version": null,
+      "headline": "早报 06-05 至 06-24 共 14 天原样补推完成",
+      "content": "早报 06-05 至 06-24 共 14 天原样推送完成（含 429 限流重发），与现有 v11 内容完全一致。",
+      "change_reason": "新信息与现有记录完全一致，无需变更",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "xianyu-api-rate-limit",
+      "action": "ignore",
+      "existing_id": "xianyu-api-rate-limit",
+      "new_version": null,
+      "headline": "闲鱼 3 个 itemId 持续接口超时疑似侧限流",
+      "content": "闲鱼 3 个 itemId 持续接口超时疑似侧限流，限流现象持续未变化，与现有 v1 记录一致。",
+      "change_reason": "同主题限流问题持续，无新增事实",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "quark-baocun",
+      "action": "supersede",
+      "existing_id": "quark-baocun",
+      "new_version": 12,
+      "headline": "夸克转存+分享累计更新（v12）",
+      "content": "夸克转存+分享累计更新 v12：v11→v12 新增 Session 2 批量转存记录（落盘路径 2026-06-08/2026-06-23），累计转存与分享流程持续稳定运行。",
+      "change_reason": "版本递增，新增 Session 2 批量转存记录",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "clippings-content-topics",
+      "action": "supersede",
+      "existing_id": "clippings-content-topics",
+      "new_version": 15,
+      "headline": "2026-06-26 Clippings 归档主题分布（v15）",
+      "content": "2026-06-26 Clippings 归档主题分布 v15：归档篇数与主题列表较 v14 持续扩展，更新当日主题分布快照。",
+      "change_reason": "常规版本更新，主题分布快照递增",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "xianyu-product-polish",
+      "action": "mark-pending-verify",
+      "existing_id": "xianyu-product-polish",
+      "new_version": null,
+      "headline": "闲鱼商品抓取后按 xianyu-paqu skill 补做文案润色覆写",
+      "content": "Session 2 闲鱼商品抓取后按 xianyu-paqu skill 补做文案润色覆写，新增执行实例待核验是否覆盖至 v4 宝子话术替换规则。",
+      "change_reason": "新增执行实例与现有 v5 QuadRemesher 文案迭代记录的关系待澄清",
+      "confidence": "medium"
+    },
+    {
+      "candidate_id": "speech-draft-15th-five-year",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "青年干部大研讨发言稿《在大赛与招商之间》2000 字定稿",
+      "content": "青年干部大研讨发言稿《在大赛与招商之间》2000 字定稿完成，项目归档为正式定稿版本。",
+      "change_reason": "新主题首次入库，无现有匹配项",
+      "confidence": "high"
+    }
+  ]
+}

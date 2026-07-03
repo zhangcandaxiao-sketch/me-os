@@ -1,0 +1,215 @@
+{
+  "results": [
+    {
+      "new_topic_id": "clippings-path",
+      "candidates": [
+        {
+          "candidate_id": "clippings-path",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "再次确认路径与飞书图片原样归档规则，方向一致",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "路径切换与三处记忆写入再次得到确认",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息与身份主题无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "xianyu-paqu-skill",
+      "candidates": [
+        {
+          "candidate_id": "xianyu-paqu-skill",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "该候选是图片/早报归档规则，与闲鱼文案 skill 迭代无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "该候选是路径切换记忆，与闲鱼文案 skill 迭代无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "该候选是 Clawdia 身份事实，与闲鱼文案 skill 迭代无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "daily-morning-brief",
+      "candidates": [
+        {
+          "candidate_id": "daily-morning-brief",
+          "relation": "update",
+          "severity": "high",
+          "reason": "早报推送实为补发 06-05 至 06-27 原文，途中遇 429 限流",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "与 Clippings 路径切换无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "与闲鱼夸克桥接无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "nightly-compress",
+      "candidates": [
+        {
+          "candidate_id": "aria2c",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是 nightly-compress 任务，与 aria2c 无关"
+        },
+        {
+          "candidate_id": "transfer-sh",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是定时任务修复，与 transfer-sh 无关"
+        },
+        {
+          "candidate_id": "whisper-cpp",
+          "relation": "update",
+          "severity": "low",
+          "reason": "新信息涉及 night-dreaming v2 6 步流水线，但 whisper-cpp 是底层工具，关系间接",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "weibo-video-grab",
+      "candidates": [
+        {
+          "candidate_id": "weibo-video-grab",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "再次确认微博视频 JS 验证无法抓取，需用户截图，与 v2 一致",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "clippings-content-topics",
+      "candidates": [
+        {
+          "candidate_id": "clippings-content-topics",
+          "relation": "update",
+          "severity": "high",
+          "reason": "2026-06-28 新增主题分布快照，需 supersede v12",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息为归档主题，与路径同步无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息与闲鱼夸克桥接及身份无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "huangshi-pcb-report",
+      "candidates": [
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是黄石PCB原文核查，与Clippings路径切换无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "候选主题缺失实际内容，新信息为黄石PCB核查，与身份/闲鱼夸克无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "clippings-path",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是黄石PCB原文核查待办，与Clippings归档策略无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "transfer-sh",
+      "candidates": [
+        {
+          "candidate_id": "transfer-sh",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "网盘转存与 SenseVoice 情绪识别无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "aria2c",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "下载器与语音情绪识别无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "whisper-cpp",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "确认当前仅返回转写/BGM，无情绪标签",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "daily-summary-7steps",
+      "candidates": [
+        {
+          "candidate_id": "daily-summary-7steps",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息是该流程当日执行记录，未变更方法论本身",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "multivar-diag",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "7步流程执行与多变量诊断方法论无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    }
+  ]
+}

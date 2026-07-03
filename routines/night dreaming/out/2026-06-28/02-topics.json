@@ -1,0 +1,142 @@
+{
+  "topics": [
+    {
+      "id": "clippings-path",
+      "type": "fact",
+      "headline": "Clippings 路径再次确认并归档飞书图片 10+ 篇",
+      "content": "路径正式切换到 E:\\Desktop\\大灿的知识库\\Clippings 并写入三处记忆；当日新增 10+ 篇飞书图片原文归档（Noah Brier AI 工作流、寄生创业、鹤岗买房、小红书副业、ProductHunt 挑战、微信读书活动、AI News Daily 等），确认\"飞书图片即原文不总结\"规则。",
+      "confidence": "high",
+      "evidence": "保存飞书图片原文至 Clippings"
+    },
+    {
+      "id": "xianyu-paqu-skill",
+      "type": "fact",
+      "headline": "xianyu-desc-gen skill 出 3 套方案并迭代 v1→v4",
+      "content": "调用 xianyu-desc-gen skill 完成 Blender Quad Remesher 1.40 闲鱼文案撰写，3 套方案（职场技能副业者/稀缺资源兴趣收藏者/学生入门者）经 4 轮反馈迭代，版本号 1.40 显式标注、口吻俏皮开场收尾+专业中间、宝子称呼、好评赠 Blender 教程钩子、曝光标签限定 3 分类+2 地域=5 个；同步更新 SKILL.md 新增语气分层/钩子原则/末尾曝光标签硬约束 3 章节。",
+      "confidence": "high",
+      "evidence": "调用本地的 xianyu-desc-gen skill"
+    },
+    {
+      "id": "daily-morning-brief",
+      "type": "fact",
+      "headline": "早报连续推送 14 天遇 429 限流",
+      "content": "2026-06-28 推送 06-05 至 06-27 共 14 天早报原文，途中遇 429 限流重发；大量早报原文未读、无人监督是当前积压问题。",
+      "confidence": "high",
+      "evidence": "推送 06-05 至 06-27 共 14 天早报"
+    },
+    {
+      "id": "nightly-compress",
+      "type": "capability",
+      "headline": "nightly-compress 调度任务路径错误已重建",
+      "content": "nightly 定时任务路径错误已纠正（routines/night dreaming/nightly-compress.js），重建 cron id 9c904cc5（00:00 触发），7 天后自动过期需重建；当日运行 v2 6 步流水线多个 task id（b4zj3p8ck / bb0z4nr2o / bygwozwrr / bcxpdrbne / blxe87i37）。",
+      "confidence": "high",
+      "evidence": "定位 nightly 定时任务路径错误"
+    },
+    {
+      "id": "weibo-video-grab",
+      "type": "fact",
+      "headline": "微博视频链接因 JS 验证无法抓取待截图",
+      "content": "微博视频因 JS 验证无法自动抓取，需用户提供截图作为替代输入；该限制在本次会话再次确认。",
+      "confidence": "high",
+      "evidence": "微博视频链接因 JS 验证无法抓取"
+    },
+    {
+      "id": "ai-voice-fingerprint",
+      "type": "project",
+      "headline": "AI 配音音色提取与同款检索规划待交付",
+      "content": "对 6.29 秒短视频跑 SenseVoiceSmall 转录（仅返回 BGM 标签、无情绪标签）和 F0 频谱提取，LRA 1.1 LU / 全程无静音为初步 AI 配音特征；wxMeta WXVer=671107638 确认原视频来自微信生态；情绪维度需调 SenseVoice API 补全、同款检索入口清单未交付。",
+      "confidence": "high",
+      "evidence": "提取 AI 配音音色并分析特征"
+    },
+    {
+      "id": "kb-port-and-packaging",
+      "type": "project",
+      "headline": "个人知识库前端移植+文档重写+打包分阶段计划",
+      "content": "把另一台电脑的个人知识库前端移植到 E:\\Desktop\\大灿的知识库 跑通，决定用 markitdown 替换 DocWenCLI（体积省约 64%）、electron-builder + PyInstaller 做打包；KB/notes/ 本地为空但 git 历史有 100 篇需独立处理；范围分阶段，三目标（本地跑通/文档重写/打包分发）不全做，过时 claude.md 重写未执行。",
+      "confidence": "high",
+      "evidence": "用 markitdown 替换 DocWenCLI"
+    },
+    {
+      "id": "me-os-git-cleanup",
+      "type": "project",
+      "headline": "me-os .git 仓库清理方案待执行",
+      "content": "me-os .git 膨胀到 8.2 GB，调查发现首提交塞入漫剧 mp4 约 6GB、youdaonote.exe 116MB、视频音频 165MB、node_modules 67MB 且从未跑过 git gc；设计 filter-repo 重写历史方案（移除非代码大文件 + 保留 me-os 实际代码），需本地全备份 + force push；.gitignore 计划追加 *.zip / *.MP4 / *.exe / *.RAW；清理后预计降到几百 MB。",
+      "confidence": "high",
+      "evidence": ".git 膨胀到 8.2 GB"
+    },
+    {
+      "id": "clippings-content-topics",
+      "type": "fact",
+      "headline": "Clippings 新增主题分布补充",
+      "content": "2026-06-28 归档新增 10+ 篇主题：AI 工作流方法论（Noah Brier）、寄生创业模式、鹤岗买房、小红书家居博主副业、ProductHunt 微型 SaaS 挑战、微信读书活动、AI News Daily 等。",
+      "confidence": "medium",
+      "evidence": "新增 10+ 篇 Noah Brier AI 工作流等"
+    },
+    {
+      "id": "huangshi-pcb-report",
+      "type": "fact",
+      "headline": "黄石 PCB 报道原文未搜到仅呈现 3 篇同主题",
+      "content": "用户要求查《以\"一板\"兴一城：黄石锻造中部 AI 算力 PCB 第一城》原文未果，仅找到 3 篇同主题文章呈现，原文是否存在于 Clippings 待后续核查。",
+      "confidence": "medium",
+      "evidence": "黄石 PCB 报道原文未搜到"
+    },
+    {
+      "id": "transfer-sh",
+      "type": "capability",
+      "headline": "SenseVoice API 情绪维度补全",
+      "content": "SenseVoiceSmall 转录未触发情绪标签，后续需直接调 SenseVoice API 补全情绪维度；whisper-cpp 与 SenseVoiceSmall 当前仅返回 BGM/转写标签。",
+      "confidence": "medium",
+      "evidence": "SenseVoiceSmall 只返回 BGM 标签"
+    },
+    {
+      "id": "daily-summary-7steps",
+      "type": "methodology",
+      "headline": "每日记忆 7 步流程当日执行情况",
+      "content": "2026-06-28 完成 5 段 Session 摘要（dd9305a1/344b317b/fde2e1e5/5599f292/404c4afb），涉及 Clippings 归档、早报推送、nightly 调度、技能迭代、知识库移植、仓库清理多个主题；按 7 步流水线汇总。",
+      "confidence": "high",
+      "evidence": "保留 5 段，原 3987 字符"
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "open-2026-06-28-1",
+      "question": "Blender Quad Remesher 1.40 闲鱼文案 v4 方案的宝子称呼最终评分是否确认？",
+      "context": "用户中断在 4 轮反馈中，v4 评分未给出，标签规则已限定 3 分类+2 地域=5 个"
+    },
+    {
+      "id": "open-2026-06-28-2",
+      "question": "黄石 PCB 报道《以\"一板\"兴一城》原文是否需要用户提供？",
+      "context": "搜索未果仅呈现 3 篇同主题文章，原文可能不在 Clippings"
+    },
+    {
+      "id": "open-2026-06-28-3",
+      "question": "me-os .git filter-repo 清理是否在备份后执行？",
+      "context": "清理方案涉及重写历史 4187dc3 后所有 commit，需本地全备份 + force push；具体执行节点未敲定"
+    },
+    {
+      "id": "open-2026-06-28-4",
+      "question": "过时的 claude.md 和规则文件按现有结构重写何时执行？",
+      "context": "知识库移植项目决定分阶段推进，文档重写尚未实际执行"
+    },
+    {
+      "id": "open-2026-06-28-5",
+      "question": "AI 配音同款检索的具体入口清单是否后续交付？",
+      "context": "用户选择只到入口级别，规划已写但清单未交付"
+    },
+    {
+      "id": "open-2026-06-28-6",
+      "question": "KB/notes/ 本地为空但 git 历史有 100 篇如何处理？",
+      "context": "知识库移植中发现的独立问题，未纳入分阶段计划"
+    },
+    {
+      "id": "open-2026-06-28-7",
+      "question": "cron id 9c904cc5 7 天后过期是否需提前重建？",
+      "context": "nightly-compress 调度 cron 7 天自动过期需重建机制"
+    },
+    {
+      "id": "open-2026-06-28-8",
+      "question": "大量未读早报原文是否需要监督机制？",
+      "context": "14 天早报连续推送但无人监督，原文积压严重"
+    }
+  ]
+}

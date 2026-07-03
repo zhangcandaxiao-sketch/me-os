@@ -1,0 +1,134 @@
+{
+  "decisions": [
+    {
+      "candidate_id": "daily-morning-brief",
+      "action": "supersede",
+      "existing_id": "daily-morning-brief",
+      "new_version": 23,
+      "headline": "nightly-compress 定时任务路径修复并重建 cron 0fc7b351",
+      "content": "nightly-compress 旧 cron 4a655237 因路径含空格失效，已删除并重建为新 cron 0fc7b351。任务路径正确指向 Clippings 目录，路径细节同步至三处记忆。新 cron 同样是 7 天短时任务，需配合 nightly-compress-task 持续重建流程。",
+      "change_reason": "cron ID 从 4a655237 重建为 0fc7b351，路径含空格问题需在新版本明确记录",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "nightly-compress-task",
+      "action": "mark-pending-verify",
+      "existing_id": "nightly-compress-task",
+      "new_version": 2,
+      "headline": "nightly-compress 重建后仍是 7 天短时任务需持续重建",
+      "content": "cron 0fc7b351 重建后确认仍为 7 天短期任务，生命周期问题未根治。daily-morning-brief 的路径修复案例印证该 cron 频繁失效需要周期性重建。需确认是否存在长期 cron 配置方案或自动化重建机制。",
+      "change_reason": "新 cron 重建事实已记录，但短时任务根因未解，需进一步核实长期方案",
+      "confidence": "medium"
+    },
+    {
+      "candidate_id": "daily-summary-7steps",
+      "action": "supersede",
+      "existing_id": "daily-summary-7steps",
+      "new_version": 3,
+      "headline": "summary 写作从给人看改为模型自用紧凑条目",
+      "content": "每日记忆 7 步流程中第⑦步摘要写作目标整体改向：从面向人阅读的可读性优先，改为面向模型自用的高密度紧凑条目。摘要不再追求文采与可读性，转而追求信息密度、关键词覆盖与结构化标签，方便后续检索与上下文注入。",
+      "change_reason": "summary 写作方法论发生根本方向转变，从人读改为模型自用",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "video-learning-skill",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "video-learning skill 路径决策树重写",
+      "content": "video-learning skill 的路径决策树已重写，优化对不同视频源（本地文件、YouTube、微博等）的分支判断逻辑。决策树覆盖视频获取、转录、理解、归档全链路，与 whisper-cpp 本地转录能力配合使用。",
+      "change_reason": "新主题，video-learning skill 路径决策树重写属新增能力记录",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "minimax-video-api",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "MiniMax understand_image 视频理解能力确认",
+      "content": "MiniMax 模型 understand_image 接口已确认支持视频理解能力，可直接对视频文件进行多模态分析。该能力与本地 whisper-cpp 转录形成互补：whisper 处理音频转文字，understand_image 处理画面内容理解。",
+      "change_reason": "新主题，MiniMax 视频理解能力属新增 capability 记录",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "video-file-location",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "视频文件统一存 E:\\Desktop\\video downloading\\ 按视频名建子文件夹",
+      "content": "视频文件统一归档到 E:\\Desktop\\video downloading\\ 根目录下，每个视频单独建子文件夹存放原视频、音频、转录文本与截图。规则遵循 path-sync 路径同步原则，MEMORY.md 索引已同步更新。",
+      "change_reason": "新主题，视频文件归档位置规则属新增 fact",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "clippings-path",
+      "action": "update",
+      "existing_id": "clippings-path",
+      "new_version": 7,
+      "headline": "Clippings 路径统一到 E:\\Desktop\\大灿的知识库\\Clippings",
+      "content": "Clippings 素材路径统一到 E:\\Desktop\\大灿的知识库\\Clippings，路径切换已完成并写入三处记忆（MEMORY.md、对应主题、CLAWDIA.md）。v7 再次确认路径统一与三处记忆同步规则延续有效，遵循 path-sync 路径同步方法论。",
+      "change_reason": "v7 再次确认路径事实并强化三处记忆同步规则",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "xianyu-paqu-skill",
+      "action": "mark-pending-verify",
+      "existing_id": "xianyu-paqu-skill",
+      "new_version": 4,
+      "headline": "飞书图片与早报按原文不总结归档推送",
+      "content": "v4 增加 6+ 张图片长文场景原样归档确认，规则延续 v3：飞书图片与早报按原文不总结、不改写直接归档推送。新增场景包括多图长文混合消息，与现有规则一致并细化适用范围。待核实是否存在图片+文字混合时的特殊处理例外。",
+      "change_reason": "v4 补充多图长文场景，但图片+文字混合场景边界需进一步核实",
+      "confidence": "medium"
+    },
+    {
+      "candidate_id": "xianyu-product-polish",
+      "action": "supersede",
+      "existing_id": "xianyu-product-polish",
+      "new_version": 3,
+      "headline": "闲鱼商品文案润色持续推进（v3：当日执行细节+协议/画像框架）",
+      "content": "闲鱼商品文案润色 v3 推进：当日执行细节更新，并引入协议/画像框架用于约束润色输出。文案润色继续遵循段首符、分隔符、颜文字、砍细节等 v2 规范，同时叠加画像驱动的语气校准。",
+      "change_reason": "v3 叠加协议/画像框架与当日执行细节，属方法论重大补充",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "xianyu-main-image",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "闲鱼主图两段式生产流程确定",
+      "content": "闲鱼主图生产采用两段式流程：第一段生成基础商品展示图（白底/场景底），第二段叠加文案钩子与卖点标注。两段式设计便于复用基础图并快速迭代文案层，提升主图生产效率。",
+      "change_reason": "新主题，闲鱼主图生产流程属新增 project 记录",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "weibo-video-grab",
+      "action": "mark-pending-verify",
+      "existing_id": "weibo-video-grab",
+      "new_version": 3,
+      "headline": "微博视频命令行无法绕 JS 登录验证",
+      "content": "v3 追加证据：微博视频命令行抓取在 m.weibo.cn 路径持续遭遇 JS 登录验证拦截，无法通过纯命令行方式绕过。问题自 v1 起持续存在，需核实是否可通过登录态 cookie 注入或浏览器自动化方案替代。待验证 cookie 注入可行性。",
+      "change_reason": "v3 补充具体路径与持续性证据，但 cookie 注入方案可行性需进一步验证",
+      "confidence": "medium"
+    },
+    {
+      "candidate_id": "quark-baocun",
+      "action": "supersede",
+      "existing_id": "quark-baocun",
+      "new_version": 10,
+      "headline": "夸克网盘批量转存累计更新（v10：新增 14 条转存+短码分享+链接重试）",
+      "content": "夸克网盘批量转存 v10 累计更新：新增 14 条转存记录，补充短码分享链接解析能力，并加入链接失效重试机制。opencli 夸克 adapter 新增 share 命令配合使用，转存成功率与异常处理能力进一步提升。",
+      "change_reason": "v10 累计新增 14 条转存与短码分享、重试机制，属功能重大迭代",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "xianyu-api-rate-limit",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "闲鱼 3 个 itemId 持续接口超时疑似侧限流",
+      "content": "闲鱼 API 出现 3 个 itemId 持续接口超时，疑似闲鱼侧对请求频率或来源 IP 实施限流。问题与 clippings-path 中的 batch-fail-handling 降级方案一致，需采取分批间隔退避、单 item 重试或切换 IP 等降级措施。",
+      "change_reason": "新主题，闲鱼接口限流问题属新增 fact，与现有 batch-fail 降级方案关联但独立记录",
+      "confidence": "medium"
+    }
+  ]
+}

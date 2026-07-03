@@ -1,0 +1,74 @@
+{
+  "decisions": [
+    {
+      "candidate_id": "nightly-compress-cron",
+      "action": "update",
+      "existing_id": "nightly-compress-cron",
+      "new_version": 25,
+      "headline": "nightly-compress 定时任务路径修正完成",
+      "content": "nightly-compress 定时任务重建项目（v25：路径修正完成，最终写入 routines/night dreaming/ 目录，cron 配置 7 天过期机制已稳定运行）。",
+      "change_reason": "路径修正细节确认，与 v24 内容一致，属于事实补充确认",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "me-os-git-cleanup",
+      "action": "supersede",
+      "existing_id": "me-os-git-cleanup",
+      "new_version": 4,
+      "headline": "me-os .git 仓库 filter-repo 清理方案执行中",
+      "content": "me-os .git 仓库清理方案（v4：filter-repo 计划已细化，新增 .gitignore 四条规则及 routines 目录临时绕过方案，待正式执行清理）。",
+      "change_reason": "新增 .gitignore 四条规则及 routines 临时绕过方案细节，属重大方案变更",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "kb-portable",
+      "action": "ignore",
+      "existing_id": "kb-portable",
+      "new_version": null,
+      "headline": "KB Ingest Windows 安装包 0.1.0 出包",
+      "content": null,
+      "change_reason": "新信息与 v2 已记录的 Windows 0.1.0 出包事实完全一致，无需更新",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "quark-baocun",
+      "action": "ignore",
+      "existing_id": "quark-baocun",
+      "new_version": null,
+      "headline": "王朝霞资料夸克链接转存完成",
+      "content": null,
+      "change_reason": "新信息与 v9 已记录的王朝霞资料转存 3432 文件内容一致",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "skills-symlink-setup",
+      "action": "supersede",
+      "existing_id": "skills-symlink-setup",
+      "new_version": 2,
+      "headline": "me-os skills 通过软链接入 Claude Code 已完成",
+      "content": "me-os skills 通过软链接入 Claude Code（v2：5 个 skill 软链已建立、3 个 frontmatter 已补齐，xianyu-paqu 因命名冲突未挂载）。",
+      "change_reason": "5 个 skill 软链已建、3 个 frontmatter 已补齐，明确 xianyu-paqu 因冲突未挂载，属重大进展",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "clippings-morning-summary",
+      "action": "ignore",
+      "existing_id": "clippings-morning-summary",
+      "new_version": null,
+      "headline": "Clippings 14 天积压早报已补推",
+      "content": null,
+      "change_reason": "新信息确认 v2 补推 14 天积压已完成，与现有内容一致",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "huangshi-pcb-report",
+      "action": "ignore",
+      "existing_id": "huangshi-pcb-report",
+      "new_version": null,
+      "headline": "6月18日学习强国黄石 PCB 报道原文仍未找到",
+      "content": null,
+      "change_reason": "新信息印证 6/29 再次搜索未果、退回 6/4 湖北日报替代的事实，与 v2 内容一致",
+      "confidence": "high"
+    }
+  ]
+}

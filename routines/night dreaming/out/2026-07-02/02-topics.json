@@ -1,0 +1,119 @@
+{
+  "topics": [
+    {
+      "id": "xianyu-product-publish-skill",
+      "type": "capability",
+      "headline": "闲鱼商品发布 skill 端到端跑通并封装",
+      "content": "Session 9c8ef67e 把 opencli 控制 ed.weeeg.com 后台的批量发商品流程重构为可复用的 skill，目录在 C:\\Users\\16008\\.claude\\skills\\xianyu-product-publish\\，含 SKILL.md / README.md / scripts/publish.py / prepare_product.py / upload_server.py。publish.py 支持外部传入 title/desc/CITY_IDS，已成功发布商品 ID 1062557310052。",
+      "confidence": "high",
+      "evidence": "封装闲鱼商品发布 skill 端到端跑通"
+    },
+    {
+      "id": "xianyu-product-publish-bugs",
+      "type": "methodology",
+      "headline": "闲鱼发布脚本迭代中暴露的 3 类坑",
+      "content": "跑通过程中修出 3 类 bug：商品.md 缺价字段补默认 9.99；el-cascader 误把黑龙江当广东（深圳南山/宝安区 ID 分别 2342/2343）；描述需同步填到标题+商店描述两个字段。另有 5 张腾讯云 CDN 图 size=0 损坏，改用本地图经 upload_server.py 重传 COS。",
+      "confidence": "high",
+      "evidence": "修 3 处 bug... 5 张腾讯云 CDN 图 size=0 损坏"
+    },
+    {
+      "id": "xianyu-product-rule",
+      "type": "methodology",
+      "headline": "闲鱼发商品必须走添加商品跳转页",
+      "content": "用户多次纠正流程：必须走后台「添加商品」跳转页、不许直接乱填表单字段、自动发货类目不用管、防风控每店只发一个。这些边界条件已写入 skill 上下文。",
+      "confidence": "high",
+      "evidence": "必须走添加商品跳转页、不许乱填... 每店只发一个"
+    },
+    {
+      "id": "xianyu-shop-mapping",
+      "type": "fact",
+      "headline": "两闲鱼店 nick 与城市 ID 映射确定",
+      "content": "西瓜瓜好好吃 = xy073324796303，城市候选 [19, 234, 2342 南山区]；解忧杂货铺 = 我叫张灿大笑，城市候选 [19, 234, 2343 宝安区]。店铺选择走 DOM 文本匹配偶发不对需复核，ID 与 nick 映射尚未硬编码进 SKILL.md。",
+      "confidence": "high",
+      "evidence": "xy073324796303 / 我叫张灿大笑，城市 ID [19,234,2342 南山]/[19,234,2343 宝安]"
+    },
+    {
+      "id": "xianyu-product-polish",
+      "type": "fact",
+      "headline": "AI 电商白皮书商品描述两轮从营销感改从业者口吻",
+      "content": "Session 518fa4f4 定稿的两份描述：先去掉「大厂案例」「头部团队」「100+案例」换成「成熟玩家」「多商家案例」，再把行业分析师口吻换成从业者口语（「我做这行这几年」「我去年帮学弟改简历」），保留 7 大场景/5 大行业差异/双盘发货/5 个 tag 结构。",
+      "confidence": "high",
+      "evidence": "AI 电商白皮书两版描述迭代三轮收敛"
+    },
+    {
+      "id": "quark-publish-passive-seo",
+      "type": "methodology",
+      "headline": "资源站推广方向从主动引流转为被动收录",
+      "content": "Session 7d67f96c 转存 6 部夸克剧（问心2、食神百厨大战、斩神之凡尘神域 S2、盘龙、X战警97 S2、福尔摩斯小姐3）共 70 文件，并按真实剧名追加到 resources.json。决策：放弃 Telegram/小红书主动引流，主推让聚合站与搜索站自动爬取的被动收录策略。",
+      "confidence": "high",
+      "evidence": "主推方向是被动收录（让聚合站爬取），而非主动引流"
+    },
+    {
+      "id": "resource-site-indexing-bottleneck",
+      "type": "project",
+      "headline": "资源站单页 HTML 缺 sitemap/独立页是收录瓶颈",
+      "content": "当前资源站仍是单页 HTML，仅 135 条；缺 sitemap.xml、robots.txt、独立资源页，是被动收录最大的结构性瓶颈。落地步骤待用户确认后推进。",
+      "confidence": "medium",
+      "evidence": "当前站点 135 条仍为单页 HTML，缺 sitemap/robots/独立资源页"
+    },
+    {
+      "id": "quark-baocun",
+      "type": "fact",
+      "headline": "2026-07-02 再转存 6 部夸克剧共 70 文件",
+      "content": "继 v10 14 条入库后，2026-07-02 当日新增 6 部剧（问心2、食神·百厨大战、斩神之凡尘神域第二季、盘龙、X战警97第二季、福尔摩斯小姐3）共 70 个文件落盘到 2026-07-01/，resources.json 形近字混淆已修正。",
+      "confidence": "high",
+      "evidence": "夸克网盘批量转存 14 条资源入库"
+    },
+    {
+      "id": "sdu-chengyazhou-projects",
+      "type": "fact",
+      "headline": "山东大学程亚洲 5 项目摘要与额度汇总",
+      "content": "Session 36cd6043 反查到程亚洲教育路径 2003-2016、2009-10 入职，名下 5 个项目摘要与资助额度通过 faculty.sdu.edu.cn/chengyazhou、MedSci NSFC、物理学院立项公示等渠道汇总。公开 NSFC/省基金库需登录，WebFetch 拿不到完整字段；横向基础物理实验项目开发可能无公示。",
+      "confidence": "high",
+      "evidence": "汇总 5 个项目的摘要 + 资助额度... 横向项目无公示"
+    },
+    {
+      "id": "daily-morning-brief",
+      "type": "fact",
+      "headline": "早报补推仍积压 14 天未完成",
+      "content": "Session 9c8ef67e 工作流未完成项：早报补推未做；解忧杂货铺宝安区版主图仍空白（CDN URL 损坏待重新经 upload_server.py 上传）。",
+      "confidence": "high",
+      "evidence": "早报补推未做... 主图仍空白待修"
+    },
+    {
+      "id": "trendradar",
+      "type": "fact",
+      "headline": "TrendRadar 两次空会话",
+      "content": "Session 019f1e3e（23:05）和 Session 019f235e（23:10）两次进入 E:\\Desktop\\TrendRadar 均 0 轮。trendradar MCP server 工具仍未注册。",
+      "confidence": "high",
+      "evidence": "trendradar MCP server 工具未注册需重启"
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "open-2026-07-02-1",
+      "question": "资源站被动收录策略的具体落地步骤（sitemap/robots/独立资源页分阶段改造）是否开始推进？",
+      "context": "用户调研确认了主推被动收录，但具体分步方案待用户拍板后再动手；当前 135 条单页 HTML 是最大瓶颈"
+    },
+    {
+      "id": "open-2026-07-02-2",
+      "question": "闲鱼店铺 ID 与 nick 的硬编码映射是否补进 SKILL.md？",
+      "context": "当前 skill 还依赖 DOM 文本匹配偶发不对，需要把 xy073324796303=西瓜瓜好好吃、我叫张灿大笑=解忧杂货铺、城市 ID 2342/2343 钉死"
+    },
+    {
+      "id": "open-2026-07-02-3",
+      "question": "解忧杂货铺宝安区版主图空白问题如何修复——是重跑 upload_server.py 还是换源？",
+      "context": "CDN URL size=0 损坏待重新上传；早报补推也一并积压"
+    },
+    {
+      "id": "open-2026-07-02-4",
+      "question": "程亚洲横向「基础物理实验项目开发」是否有公示渠道？",
+      "context": "因公开 NSFC/省基金库需登录，WebFetch 拿不到完整字段，横向项目可能无公示数据"
+    },
+    {
+      "id": "open-2026-07-02-5",
+      "question": "解忧杂货铺店是否要走宝安区还是改回其他城市？",
+      "context": "解忧杂货铺宝安区版主图空白，正在跑但未完成，是否换地址重测"
+    }
+  ]
+}

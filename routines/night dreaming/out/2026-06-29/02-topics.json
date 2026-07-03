@@ -1,0 +1,87 @@
+{
+  "topics": [
+    {
+      "id": "nightly-compress-cron",
+      "type": "fact",
+      "headline": "nightly-compress 定时任务路径修正完成",
+      "content": "每日 00:00 的 nightly-compress 定时任务路径从 routines/nightly-compress.js 修正为 routines/night dreaming/nightly-compress.js，最新 id bc77de22；该 cron 7 天后（~07-04）会自动过期需重建。期间触发多条 manual 早报发送（task id bb0z4nr2o / bygwozwrr / bcxpdrbne / blxe87i37 等）和手动启动 nightly 脚本。",
+      "confidence": "high",
+      "evidence": "路径修正为 routines/night dreaming/nightly-compress.js，最新 id bc77de22"
+    },
+    {
+      "id": "me-os-git-cleanup",
+      "type": "fact",
+      "headline": "me-os 仓库 filter-repo 清理方案待执行",
+      "content": "首次提交 4187dc3 一次性塞入 ~6GB mp4、youdaonote.exe、node_modules，filter-repo 删除 routines/node_modules 等历史 blob 的命令已设计但用户未确认执行。.gitignore 追加 .zip / .MP4 / .exe / .RAW 四条规则；routines 临时改用全局 node-cron@4.2.1 绕过本地 node_modules 缺失。后续需 npm install 恢复本地依赖 + git gc + force push。",
+      "confidence": "high",
+      "evidence": "filter-repo 历史清理命令尚未真正执行（用户没确认/未跑）"
+    },
+    {
+      "id": "kb-portable",
+      "type": "fact",
+      "headline": "KB Ingest Windows 安装包 0.1.0 出包",
+      "content": "移植的 Electron + Python 知识库入库工具端到端跑通：前端拖文件 → daemon → markitdown → AI 填 frontmatter → 路由落盘；DocWenCLI 替换为 markitdown。electron-builder 出 NSIS 安装包 330 MB（KB Ingest-Setup-0.1.0.exe），PyInstaller 打 Python daemon 单 exe 228 MB，附 build-installer.ps1 一键脚本和首启 3 步向导。对抗性代码审查发现 40 个问题，已修 🔴 必修（config 白名单、daemon validate_ai、CSP 内联 JS 提取、首启 wizard 替换 alert）和部分 🟡 项（graceful shutdown、error 人性化、PIL 依赖验证排除）。",
+      "confidence": "high",
+      "evidence": "KB Ingest-Setup-0.1.0.exe 330 MB（NSIS 安装包）"
+    },
+    {
+      "id": "quark-baocun",
+      "type": "fact",
+      "headline": "王朝霞资料夸克链接转存完成",
+      "content": "转存一条夸克链接到 2026-06-29 文件夹，落盘 3432 个文件到 11 个子目录，生成可分享外链 https://pan.quark.cn/s/0e11762976c9（有效期 2099-12-31）。",
+      "confidence": "high",
+      "evidence": "pan.quark.cn/s/0e11762976c9（有效期 2099-12-31）"
+    },
+    {
+      "id": "skills-symlink-setup",
+      "type": "fact",
+      "headline": "me-os 5 个 skill 通过软链接入 Claude Code",
+      "content": "Claude Code 只扫描 .claude/skills/ 而不扫 workspace 的 skills/，于是在项目级 E:\\Desktop\\me-os\\.claude\\skills\\ 下为 video-learning / weixin-channels-publish / whisper-transcribe / xianyu-desc-gen / xianyu-imag-gen 5 个 skill 建软链指向 E:\\Desktop\\me-os\\skills\\，并补齐 3 个缺失的 YAML frontmatter description。xianyu-paqu 因全局同名冲突暂未挂载。软链后本会话 system prompt 描述仍为空，需重启 Claude Code 验证自动触发。",
+      "confidence": "high",
+      "evidence": "5 个软链位于 E:\\Desktop\\me-os\\.claude\\skills\\（video-learning 等）"
+    },
+    {
+      "id": "clippings-morning-summary",
+      "type": "fact",
+      "headline": "Clippings 14 天积压早报已补推",
+      "content": "按指示补推 06-05 至 06-28 共 14 天早报，配合飞书图片原样归档 10+ 张到 Clippings（含 Noah Brier 工作流、寄生创业、鹤岗买房、小红书副业、ProductHunt 挑战、AI News Daily 33 篇、taste-skill-note-20260527.png 等）。",
+      "confidence": "high",
+      "evidence": "补推 06-05 至 06-28 共 14 天早报"
+    },
+    {
+      "id": "huangshi-pcb-report",
+      "type": "fact",
+      "headline": "6月18日学习强国黄石 PCB 报道原文仍未找到",
+      "content": "6月18日学习强国《以\"一板\"兴一城：黄石锻造中部AI算力PCB第一城》搜索 7 次未匹配，最终退回 6月4日湖北日报同主题原文作替代。",
+      "confidence": "high",
+      "evidence": "6月18日 学习强国...未找到原文"
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "open-2026-06-29-1",
+      "question": "filter-repo 历史清理命令是否要在本次会话执行？",
+      "context": "me-os .git 仓库 8GB 过大，方案已设计（删除 routines/node_modules 等历史 blob），需用户确认后跑 filter-repo + git gc + force push"
+    },
+    {
+      "id": "open-2026-06-29-2",
+      "question": "xianyu-paqu skill 如何处理全局同名冲突？",
+      "context": "me-os skills 下 xianyu-paqu 与全局已有同名 skill 冲突，需要决定是覆盖还是重命名后再建软链"
+    },
+    {
+      "id": "open-2026-06-29-3",
+      "question": "KB/notes/ 本地为空与 git 历史 100 篇不一致问题如何排查？",
+      "context": "KB Ingest 移植跑通后发现 KB/notes/ 目录本地为空，但 git 历史显示有 100 篇笔记，源头未定位"
+    },
+    {
+      "id": "open-2026-06-29-4",
+      "question": "KB Ingest 首启向导是否需要在干净 Windows 装机实测？",
+      "context": "首启 3 步向导在本机调通过，但未在干净 Windows 装机上端到端验证；剩余 🟡 高价值项 18+ 个未修（auto-update 检测、配置迁移、macOS/Linux 打包等已明确不做）"
+    },
+    {
+      "id": "open-2026-06-29-5",
+      "question": "nightly-compress cron ~07-04 过期后谁来重建？",
+      "content": "bc77de22 任务 7 天后自动过期，需要约定是定时自动重建还是由会话触发时再修"
+    }
+  ]
+}

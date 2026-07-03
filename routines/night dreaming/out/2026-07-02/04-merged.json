@@ -1,0 +1,74 @@
+{
+  "decisions": [
+    {
+      "candidate_id": "xianyu-product-publish-skill",
+      "action": "supersede",
+      "existing_id": "xianyu-product-publish-skill",
+      "new_version": 2,
+      "headline": "封装闲鱼商品发布 skill 端到端跑通并沉淀",
+      "content": "xianyu-product-publish skill 端到端跑通，publish.py 重构支持外部传参，3 处 bug 已修；店铺匹配方式与图床方案变更，发布流程锚定添加商品跳转页防风控。整套发布经验已沉淀为 skill，位于 .claude/skills/ 下。",
+      "change_reason": "publish.py 重构支持外部传参，3 处 bug 修复，店铺匹配与图床方案变更，端到端跑通并完整沉淀为 skill",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "xianyu-product-polish",
+      "action": "supersede",
+      "existing_id": "xianyu-product-polish",
+      "new_version": 4,
+      "headline": "AI 电商白皮书描述两轮反馈收敛到从业者口吻",
+      "content": "AI 电商白皮书商品描述按两轮反馈收敛：从首版删营销感词、去除副标题帽子，第二轮切换从业者口语化表达并精简字段，最终版去除模板口吻与品类。迭代路径为 v1 营销感 → v2 去副标题 → v3 从业者口语定稿。",
+      "change_reason": "迭代轮次从三轮收敛简化为两轮，新增从业者口语化方向与删营销感词策略",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "xianyu-product-rule",
+      "action": "supersede",
+      "existing_id": "xianyu-product-rule",
+      "new_version": 4,
+      "headline": "发商品必须走添加商品跳转页并防风控",
+      "content": "闲鱼商品工作流锚定商品子文件夹最小单元，新增发布流程硬约束：必须走添加商品跳转页（而非详情页直接发），每店一商品防风控，整套经验沉淀为 xianyu-product-publish skill。",
+      "change_reason": "新增发布路径硬约束（添加商品跳转页）、防风控策略（一店一商品）、skill 化沉淀要求",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "quark-baocun",
+      "action": "supersede",
+      "existing_id": "quark-baocun",
+      "new_version": 11,
+      "headline": "夸克网盘批量转存 6 部剧集并决策主推被动收录",
+      "content": "夸克网盘批量转存持续推进，第3批新增6部剧集共70个文件入库（累计14条资源）。主推策略决策：从主动发现+推荐转为被动收录模式，资源靠攒不靠推。",
+      "change_reason": "新增第3批6部剧集70文件转存，主推方向由主动发现转为被动收录",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "xianyu-paqu-skill",
+      "action": "update",
+      "existing_id": "xianyu-paqu-skill",
+      "new_version": 12,
+      "headline": "xianyu-* skill 加载失败根因与目录清单",
+      "content": "xianyu-* skill 加载失败根因：目录命名应为 .claude/skills/ 而非根目录。当前 xianyu-product-publish skill 已完成目录与文件清单沉淀，与 paqu-skill 同属 xianyu-* skill 族，进一步印证 .claude/skills/ 下加载正确的结论。",
+      "change_reason": "新增 xianyu-product-publish skill 目录与文件清单信息，强化 .claude/skills/ 加载路径结论",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "opencli-version-audit",
+      "action": "update",
+      "existing_id": "opencli-version-audit",
+      "new_version": 2,
+      "headline": "opencli 1.8.5 + browser skill 后台批量发商品",
+      "content": "opencli 1.8.5 与 6 skill/0 plugin 状态确认；其 browser skill 已实际应用于 ed.weeeg.com 后台批量发商品流程，进一步印证 opencli 可用性。注意：后端「列表无新增」可能为误报，实际发布成功即可完成。",
+      "change_reason": "新增 opencli browser skill 实际应用于闲鱼批量发商品的实践印证，及后端「列表无新增」误报提示",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "sdu-chengyazhou-grants",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "程亚洲 5 项目摘要与资助额度反查汇总",
+      "content": "完成程亚洲 5 个项目摘要与资助额度的公开库反查汇总，从公开库登录转向反查路径，可用于后续项目档案补全与对账。",
+      "change_reason": "新主题，学术项目反查成果首次入库",
+      "confidence": "medium"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "topics": [
+    {
+      "id": "daily-morning-brief",
+      "type": "fact",
+      "headline": "nightly-compress 定时任务路径修复并重建",
+      "content": "nightly-compress 脚本实际在 routines/night dreaming/（目录名带空格），旧 cron 4a655237 因路径错误失效，已删除并重建 cron 0fc7b351，每天 00:00 触发执行。",
+      "confidence": "high",
+      "evidence": "cron 0fc7b351 每天 00:00 跑 routines/night dreaming/nightly-compress.js"
+    },
+    {
+      "id": "nightly-compress-task",
+      "type": "fact",
+      "headline": "新 cron 0fc7b351 仍是 7 天短时任务需持续重建",
+      "content": "v3 备注：重建后的 cron 0fc7b351 仍是 7 天短时任务，2026-06-24 再次到期需重建，路径正确但生命周期管理问题未根治。",
+      "confidence": "high",
+      "evidence": "新 cron 0fc7b351 仍是 7 天短时任务，到期需重建"
+    },
+    {
+      "id": "daily-summary-7steps",
+      "type": "methodology",
+      "headline": "summary 写作从给人看改为模型自用紧凑条目",
+      "content": "nightly routine Step 6 的 prompt 与 lib/report.js 生成的 summary 失焦，堆了目标进度/明日重点等无用人话；改写方向：优先记录新增 skill/agent/功能、新跑通路径、对上数改动、失败点、坑/未完成，砍掉冗余章节，字段用纯文本标签不分级渲染，参考 5 月底 high-density summary 样本。",
+      "confidence": "high",
+      "evidence": "summary 优先记录新增 skill/agent/功能、新跑通路径、对上数改动、失败点、坑/未完成"
+    },
+    {
+      "id": "video-learning-skill",
+      "type": "capability",
+      "headline": "video-learning skill 路径决策树重写",
+      "content": "根据视频 10 的反馈改写 SKILL.md 路径选择决策树：默认 MiniMax API 改为时长 ≥10 min 直接 SenseVoiceSmall，省掉试错 30-60 秒；新增 6 类敏感内容预判清单；同步修正 CLAUDE.md 旧规则。3 段视频转录均 <60 秒完成。",
+      "confidence": "high",
+      "evidence": "时长 ≥10 min 直接 SenseVoiceSmall，省掉试错 30-60 秒"
+    },
+    {
+      "id": "minimax-video-api",
+      "type": "capability",
+      "headline": "MiniMax understand_image 视频理解能力确认",
+      "content": "MiniMax API 可直接吃视频无需预抽帧抽音，Files API 512MB 上限失败时回退 base64 ≤35MB 切块路径；50 分钟全视频走 35MB 切 5 段 base64 跑通。MiniMax understand_image 需用户同意不自动用。",
+      "confidence": "high",
+      "evidence": "MiniMax API 直接吃视频（无需预抽帧抽音）、Files API 512MB 上限、base64 切块三种输入方式"
+    },
+    {
+      "id": "video-file-location",
+      "type": "fact",
+      "headline": "视频文件统一存 E:\\Desktop\\video downloading\\ 按视频名建子文件夹",
+      "content": "v2 落地规则：原始视频文件迁到 E:\\Desktop\\video downloading\\ 按视频名建子文件夹，me-os 只保留文字稿进 context\\video learning\\；MEMORY.md 索引已更新。",
+      "confidence": "high",
+      "evidence": "视频文件存 E:\\Desktop\\video downloading\\ 按视频名建子文件夹"
+    },
+    {
+      "id": "clippings-path",
+      "type": "fact",
+      "headline": "Clippings 素材路径统一到 E:\\Desktop\\大灿的知识库\\Clippings",
+      "content": "v7：三处记忆文件 LONG-TERM.md、clippings_save_location.md、MEMORY.md 同步确认 Clippings 素材保存路径；当日按新路径落盘 20+ 篇图片/文本素材（FDE、Obscura、agency-agents、WeKnora、Loop 等）。",
+      "confidence": "high",
+      "evidence": "改 Clippings 素材保存路径（LONG-TERM.md、clippings_save_location.md、MEMORY.md 三处同步）"
+    },
+    {
+      "id": "xianyu-paqu-skill",
+      "type": "fact",
+      "headline": "飞书图片与早报按原文不总结归档推送",
+      "content": "v4：飞书发来 6+ 张图片和长文原样归档到 Clippings（Noah Brier 工作流、寄生创业、小红书副业、鹤岗买房、微信读书活动、ProductHunt 挑战等）；14 天积压早报（06-05 至 06-23）原样推送。",
+      "confidence": "high",
+      "evidence": "飞书发来多张图片和长文要求原样归档到 Clippings"
+    },
+    {
+      "id": "xianyu-product-polish",
+      "type": "fact",
+      "headline": "闲鱼商品文案润色持续推进",
+      "content": "v3：当日抓 4 个闲鱼商品并润色 3 个（资深工程师电子资料集、跨境电商 AI Skill 系统、2026 高考志愿填报 excel 已覆写）；Quad Remesher 1.40 中文文案走 xianyu-desc-gen 技能协议分 2 轮采集，搭建 3 个买家画像框架，突出百度+夸克双网盘 24h 自动发货。",
+      "confidence": "high",
+      "evidence": "Quad Remesher 1.40 中文商品文案初版；xianyu-desc-gen 技能路径在本地已确认"
+    },
+    {
+      "id": "xianyu-main-image",
+      "type": "project",
+      "headline": "闲鱼主图两段式生产流程确定",
+      "content": "Quad Remesher 闲鱼主图项目确定 1:1 主图、4 模型对比 + 红色营销区布局；v1 AI 直出版式成功但中文全为乱码，决策改为 AI 生成布局 + PIL 合成中文两段式流程，v2 待完成中文合成。",
+      "confidence": "high",
+      "evidence": "切换到 AI 生成布局 + PIL 合成中文两段式方案"
+    },
+    {
+      "id": "weibo-video-grab",
+      "type": "fact",
+      "headline": "微博视频命令行无法绕 JS 登录验证",
+      "content": "v3：m.weibo.cn 视频链接命令行仍无法绕 JS 验证抓取，已告知用户改发截图方式。",
+      "confidence": "high",
+      "evidence": "微博视频链接（m.weibo.cn）命令行无法绕 JS 登录验证"
+    },
+    {
+      "id": "quark-baocun",
+      "type": "fact",
+      "headline": "夸克网盘批量转存累计更新",
+      "content": "v10：当日转存 14 条夸克分享（6.19 学习分享 11 条落 2026-06-08/、高考志愿 3 条落 2026-06-23/，共 21,622 文件）；一条龙返回 3 条新 share_url；一建 2 条链接过期后重试成功。",
+      "confidence": "high",
+      "evidence": "转存 14 条夸克分享（含 6.19 学习分享 11 条 + 高考志愿 3 条）"
+    },
+    {
+      "id": "xianyu-api-rate-limit",
+      "type": "fact",
+      "headline": "闲鱼 3 个 itemId 持续接口超时疑似侧限流",
+      "content": "v1：闲鱼 3 个 itemId（941194734752 光刻机 / 1043321750721 四级词汇 / 1015932346450 B 站下载器）持续接口超时，疑似闲鱼侧限流，非 skill 问题。",
+      "confidence": "medium",
+      "evidence": "闲鱼 3 个 itemId 持续接口超时...疑似闲鱼侧限流"
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "open-2026-06-24-1",
+      "question": "summary.md 重写后是否回放 2026-06-23 数据验证新形态？",
+      "context": "用户已定位 nightly routine Step 6 prompt 与 lib/report.js 失焦根因，但尚未动手改写，需回放验证新格式。"
+    },
+    {
+      "id": "open-2026-06-24-2",
+      "question": "第 3 个买家画像具体定位是什么？Quad Remesher 商品最终文案何时定稿？",
+      "context": "xianyu-desc-gen 第 2 轮问题（产品差异点、买家承诺）未发出，画像框架停在 3 套但第 3 套未构建。"
+    },
+    {
+      "id": "open-2026-06-24-3",
+      "question": "《以\"一板\"兴一城：黄石 PCB》原文是否需要补充检索路径或换关键词？",
+      "context": "搜索未找到完全匹配标题文章，已呈现 3 篇同主题文章待用户确认。"
+    },
+    {
+      "id": "open-2026-06-24-4",
+      "question": "v2 闲鱼主图中文文字 PIL 合成何时执行？",
+      "context": "v1 主图布局可用但中文乱码，待切到两段式流程完成 v2。"
+    }
+  ]
+}

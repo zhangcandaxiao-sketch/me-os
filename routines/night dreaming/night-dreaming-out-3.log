@@ -114,3 +114,98 @@
 [2026-06-22T16:00:37.444Z]   [report] E:\Desktop\me-os\memory\daily\2026-06-22-summary.md
 [2026-06-22T16:00:37.454Z] [2026-06-22] step 6 ✓ (E:\Desktop\me-os\memory\daily\2026-06-22-summary.md)
 [2026-06-22T16:00:37.455Z] [2026-06-22] 流水线完成
+[2026-06-29T00:13:42.777Z] night-dreaming 启动 (v2 — 6 步流水线)
+[2026-06-29T00:13:42.778Z] 模型: MiniMax-M3-highspeed
+[2026-06-29T00:13:42.778Z] 端点: https://api.minimaxi.com/anthropic
+[2026-06-29T00:13:42.789Z] Catch-up: lastSummarizedDate=2026-06-28 → 目标 2026-06-28
+[2026-06-29T00:13:42.856Z] 已调度: 每天本地 00:00:00 触发 (cron: 0 0 0 * * *)
+[2026-06-29T00:13:42.857Z] 按 Ctrl+C 停止；PM2 会自动拉起
+[2026-06-29T16:00:00.173Z] 定时任务触发 (00:00)
+[2026-06-29T16:00:00.242Z] [2026-06-29] step 1 ✓ (4 段)
+[2026-06-29T16:00:16.237Z] [2026-06-29] step 2 ✓ (9 主题)
+[2026-06-29T16:00:48.591Z] [2026-06-29] step 3 ✓ (8 冲突)
+[2026-06-29T16:01:03.069Z] [2026-06-29] step 4 ✓ (create=1 update=0 supersede=7)
+[2026-06-29T16:01:03.078Z]   [supersede] #clippings-path → v8
+[2026-06-29T16:01:03.079Z]   [supersede] #nightly-compress-cron → v24
+[2026-06-29T16:01:03.080Z]   [pending] #nightly-compress
+[2026-06-29T16:01:03.081Z]   [supersede] #me-os-git-cleanup → v3
+[2026-06-29T16:01:03.081Z]   [supersede] #kb-portable → v2
+[2026-06-29T16:01:03.082Z]   [supersede] #quark-baocun → v9
+[2026-06-29T16:01:03.082Z]   [create] #skills-symlink-setup
+[2026-06-29T16:01:03.083Z]   [supersede] #huangshi-pcb-report → v2
+[2026-06-29T16:01:03.083Z]   [supersede] #clippings-morning-summary → v2
+[2026-06-29T16:01:03.093Z] [2026-06-29] step 5 ✓ (9 写入)
+[2026-06-29T16:01:03.101Z]   [report] E:\Desktop\me-os\memory\daily\2026-06-29-summary.md
+[2026-06-29T16:01:03.111Z] [2026-06-29] step 6 ✓ (E:\Desktop\me-os\memory\daily\2026-06-29-summary.md)
+[2026-06-29T16:01:03.112Z] [2026-06-29] 流水线完成
+[2026-06-30T05:10:48.168Z] night-dreaming 启动 (v2 — 6 步流水线)
+[2026-06-30T05:10:48.169Z] 模型: MiniMax-M3-highspeed
+[2026-06-30T05:10:48.169Z] 端点: https://api.minimaxi.com/anthropic
+[2026-06-30T05:10:48.185Z] Catch-up: lastSummarizedDate=2026-06-29 → 目标 2026-06-29
+[2026-06-30T05:10:48.259Z] 已调度: 每天本地 00:00:00 触发 (cron: 0 0 0 * * *)
+[2026-06-30T05:10:48.259Z] 按 Ctrl+C 停止；PM2 会自动拉起
+[2026-06-30T16:00:00.317Z] 定时任务触发 (00:00)
+[2026-06-30T16:00:00.395Z] [2026-06-30] step 1 ✓ (5 段)
+[2026-06-30T16:00:13.085Z] [2026-06-30] step 2 ✓ (7 主题)
+[2026-06-30T16:00:38.205Z] [2026-06-30] step 3 ✓ (1 冲突)
+[2026-06-30T16:00:52.470Z] [2026-06-30] step 4 ✓ (create=3 update=1 supersede=1)
+[2026-06-30T16:00:52.482Z]   [supersede] #clippings-path → v9
+[2026-06-30T16:00:52.482Z]   [update] #clippings-morning-summary → v3
+[2026-06-30T16:00:52.483Z]   [create] #wechat-channels-publish-skill
+[2026-06-30T16:00:52.483Z]   [create] #english-vocab-apk
+[2026-06-30T16:00:52.483Z]   [create] #quark-html-publish
+[2026-06-30T16:00:52.488Z] [2026-06-30] step 5 ✓ (5 写入)
+[2026-06-30T16:00:52.491Z]   [report] E:\Desktop\me-os\memory\daily\2026-06-30-summary.md
+[2026-06-30T16:00:52.496Z] [2026-06-30] step 6 ✓ (E:\Desktop\me-os\memory\daily\2026-06-30-summary.md)
+[2026-06-30T16:00:52.497Z] [2026-06-30] 流水线完成
+[2026-07-01T05:11:41.123Z] night-dreaming 启动 (v2 — 6 步流水线)
+[2026-07-01T05:11:41.125Z] 模型: MiniMax-M3-highspeed
+[2026-07-01T05:11:41.125Z] 端点: https://api.minimaxi.com/anthropic
+[2026-07-01T05:11:41.136Z] Catch-up: lastSummarizedDate=2026-06-30 → 目标 2026-06-30
+[2026-07-01T05:11:41.156Z] 已调度: 每天本地 00:00:00 触发 (cron: 0 0 0 * * *)
+[2026-07-01T05:11:41.156Z] 按 Ctrl+C 停止；PM2 会自动拉起
+[2026-07-01T16:00:00.906Z] 定时任务触发 (00:00)
+[2026-07-01T16:00:01.036Z] [2026-07-01] step 1 ✓ (10 段)
+[2026-07-01T16:00:34.052Z] [2026-07-01] step 2 ✓ (18 主题)
+[2026-07-01T16:01:31.505Z] [2026-07-01] step 3 ✓ (8 冲突)
+[2026-07-01T16:02:09.397Z] [2026-07-01] step 4 ✓ (create=18 update=0 supersede=0)
+[2026-07-01T16:02:09.403Z]   [update] #clippings-path → v10
+[2026-07-01T16:02:09.403Z]   [update] #nightly-compress-cron → v26
+[2026-07-01T16:02:09.404Z]   [update] #huangshi-pcb-report → v3
+[2026-07-01T16:02:09.405Z]   [update] #weibo-video-grab → v3
+[2026-07-01T16:02:09.405Z]   [update] #daily-morning-brief → v19
+[2026-07-01T16:02:09.405Z]   [update] #clippings-morning-summary → v4
+[2026-07-01T16:02:09.406Z]   [update] #skills-symlink-setup → v3
+[2026-07-01T16:02:09.406Z]   [update] #xianyu-paqu-skill → v11
+[2026-07-01T16:02:09.406Z]   [update] #xianyu-product-polish → v3
+[2026-07-01T16:02:09.406Z]   [update] #xianyu-product-rule → v3
+[2026-07-01T16:02:09.407Z]   [create] #xianyu-product-publish-skill
+[2026-07-01T16:02:09.407Z]   [update] #quark-baocun → v10
+[2026-07-01T16:02:09.411Z]   [update] #wechat-channels-publish-skill → v2
+[2026-07-01T16:02:09.411Z]   [update] #kb-port-and-packaging → v2
+[2026-07-01T16:02:09.411Z]   [create] #sag-research
+[2026-07-01T16:02:09.411Z]   [create] #opencli-version-audit
+[2026-07-01T16:02:09.411Z]   [create] #wechat-video-question-extraction
+[2026-07-01T16:02:09.412Z]   [create] #gaokao-zhiyuan-share-archive
+[2026-07-01T16:02:09.419Z] [2026-07-01] step 5 ✓ (18 写入)
+[2026-07-01T16:02:09.424Z]   [report] E:\Desktop\me-os\memory\daily\2026-07-01-summary.md
+[2026-07-01T16:02:09.429Z] [2026-07-01] step 6 ✓ (E:\Desktop\me-os\memory\daily\2026-07-01-summary.md)
+[2026-07-01T16:02:09.430Z] [2026-07-01] 流水线完成
+[2026-07-02T16:00:01.202Z] 定时任务触发 (00:00)
+[2026-07-02T16:00:01.290Z] [2026-07-02] step 1 ✓ (8 段)
+[2026-07-02T16:00:34.679Z] [2026-07-02] step 2 ✓ (11 主题)
+[2026-07-02T16:01:09.057Z] [2026-07-02] step 3 ✓ (4 冲突)
+[2026-07-02T16:01:54.073Z] [2026-07-02] step 4 ✓ (create=5 update=2 supersede=2)
+[2026-07-02T16:01:54.083Z]   [supersede] #xianyu-product-publish-skill → v2
+[2026-07-02T16:01:54.083Z]   [create] #xianyu-product-publish-bugs
+[2026-07-02T16:01:54.084Z]   [update] #xianyu-product-rule → v4
+[2026-07-02T16:01:54.084Z]   [create] #xianyu-shop-mapping
+[2026-07-02T16:01:54.084Z]   [update] #xianyu-product-polish → v4
+[2026-07-02T16:01:54.085Z]   [create] #quark-publish-passive-seo
+[2026-07-02T16:01:54.085Z]   [create] #resource-site-indexing-bottleneck
+[2026-07-02T16:01:54.089Z]   [supersede] #quark-baocun → v11
+[2026-07-02T16:01:54.090Z]   [create] #sdu-chengyazhou-projects
+[2026-07-02T16:01:54.099Z] [2026-07-02] step 5 ✓ (9 写入)
+[2026-07-02T16:01:54.104Z]   [report] E:\Desktop\me-os\memory\daily\2026-07-02-summary.md
+[2026-07-02T16:01:54.109Z] [2026-07-02] step 6 ✓ (E:\Desktop\me-os\memory\daily\2026-07-02-summary.md)
+[2026-07-02T16:01:54.117Z] [2026-07-02] 流水线完成

@@ -1,0 +1,124 @@
+{
+  "decisions": [
+    {
+      "candidate_id": "clippings-path",
+      "action": "ignore",
+      "existing_id": "clippings-path",
+      "new_version": null,
+      "headline": null,
+      "content": null,
+      "change_reason": "再次确认路径与飞书图片原样归档规则，v6 已涵盖，无新信息",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "xianyu-paqu-skill",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "xianyu-desc-gen skill 出 3 套方案并迭代 v1→v4",
+      "content": "xianyu-desc-gen skill 针对单条商品输出 3 套候选文案方案，并经多轮迭代从 v1 演进到 v4，逐步收敛到用户偏好的格式。",
+      "change_reason": "现有 xianyu-paqu-skill 是图片/早报归档规则，与文案生成 skill 迭代是不同主题，新建独立条目",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "daily-morning-brief",
+      "action": "supersede",
+      "existing_id": "daily-morning-brief",
+      "new_version": 17,
+      "headline": "2026-06-28 早报补发 06-05 至 06-27 原文，途中遇 429 限流",
+      "content": "2026-06-28 早报实为补发 06-05 至 06-27 期间缺失的原文归档推送，连续推送 14 天里程碑因补发而被刷新。推送过程中遭遇 429 限流，需降速或分批处理。",
+      "change_reason": "将 14 天连续推送里程碑替换为 06-28 补发 23 天原文（06-05~06-27）及 429 限流事实，版本重大更新",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "nightly-compress",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "nightly-compress 调度任务路径错误已重建",
+      "content": "nightly-compress 定时任务因脚本路径错误导致调度失败，已重建任务配置并修正路径，恢复正常夜间压缩流水线。",
+      "change_reason": "现有列表无 nightly-compress 主题，新建 capability 条目记录任务修复",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "weibo-video-grab",
+      "action": "ignore",
+      "existing_id": "weibo-video-grab",
+      "new_version": null,
+      "headline": null,
+      "content": null,
+      "change_reason": "再次确认微博视频 JS 验证无法抓取需用户截图，与 v2 内容一致，无新增信息",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "ai-voice-fingerprint",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "AI 配音音色提取与同款检索规划待交付",
+      "content": "规划针对 AI 配音音色做指纹提取，并建设同款音色检索能力，方案待交付。属于能力/工具类项目。",
+      "change_reason": "现有列表无 ai-voice-fingerprint 主题，新建 project 条目",
+      "confidence": "medium"
+    },
+    {
+      "candidate_id": "kb-port-and-packaging",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "个人知识库前端移植+文档重写+打包分阶段计划",
+      "content": "个人知识库计划分阶段推进：前端移植到新框架、配套文档重写、以及最终打包发布，阶段任务待执行。",
+      "change_reason": "现有列表无 kb-port-and-packaging 主题，新建 project 条目",
+      "confidence": "medium"
+    },
+    {
+      "candidate_id": "me-os-git-cleanup",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "me-os .git 仓库清理方案待执行",
+      "content": "me-os 项目的 .git 仓库因历史累积存在冗余，需制定清理方案（删除大文件/重写历史/重置忽略规则）并执行。",
+      "change_reason": "现有列表无 me-os-git-cleanup 主题，新建 project 条目",
+      "confidence": "medium"
+    },
+    {
+      "candidate_id": "clippings-content-topics",
+      "action": "supersede",
+      "existing_id": "clippings-content-topics",
+      "new_version": 13,
+      "headline": "2026-06-28 Clippings 归档主题分布快照",
+      "content": "2026-06-28 Clippings 归档内容的主题分布快照更新，覆盖当日新增/补发的主题类别计数，作为持续滚动的分布追踪。",
+      "change_reason": "新增 06-28 主题分布快照，supersede v12",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "huangshi-pcb-report",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "黄石 PCB 报道原文未搜到仅呈现 3 篇同主题",
+      "content": "针对黄石 PCB 主题在 Clippings 检索原文时未命中，仅获得 3 篇同主题报道，需进一步确认是否存在原文档案或以同主题报道替代。",
+      "change_reason": "现有列表无 huangshi-pcb-report 主题，新建 fact 条目记录原文缺失情况",
+      "confidence": "medium"
+    },
+    {
+      "candidate_id": "transfer-sh",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "SenseVoice API 情绪维度补全",
+      "content": "当前 transfer-sh 网盘分享转存能力外，扩展 SenseVoice API 情绪识别维度补全：在原有转写/BGM 标签基础上，叠加情绪标签输出（与 whisper-cpp 配合）。注：与现有 transfer-sh 网盘转存主题不同，归属语音能力侧。",
+      "change_reason": "现有 transfer-sh 是网盘转存，与 SenseVoice 情绪补全是不同主题，candidate_id 虽同名但语义已分化，create 新条目避免污染",
+      "confidence": "medium"
+    },
+    {
+      "candidate_id": "daily-summary-7steps",
+      "action": "ignore",
+      "existing_id": "daily-summary-7steps",
+      "new_version": null,
+      "headline": null,
+      "content": null,
+      "change_reason": "新信息是 7 步流程当日执行记录，未变更方法论本身，已在 v2 涵盖",
+      "confidence": "high"
+    }
+  ]
+}

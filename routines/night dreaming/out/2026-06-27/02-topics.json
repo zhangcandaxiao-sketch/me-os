@@ -1,0 +1,85 @@
+{
+  "topics": [
+    {
+      "id": "fb-2026-06-27-1",
+      "type": "fact",
+      "headline": "完成\"奋进'十五五'支点建新功\"青年干部大研讨发言稿多轮迭代，产出约 2200 字定稿并写入项目计划文件",
+      "content": "完成\"奋进'十五五'支点建新功\"青年干部大研讨发言稿多轮迭代，产出约 2200 字定稿并写入项目计划文件",
+      "confidence": "medium",
+      "evidence": ""
+    },
+    {
+      "id": "fb-2026-06-27-2",
+      "type": "fact",
+      "headline": "二次填充\"融进来—沉下来—提起来\"三段结构发言稿至约 3000 字，落地科技招商场景案例与三个思维小标题",
+      "content": "二次填充\"融进来—沉下来—提起来\"三段结构发言稿至约 3000 字，落地科技招商场景案例与三个思维小标题",
+      "confidence": "medium",
+      "evidence": ""
+    },
+    {
+      "id": "fb-2026-06-27-3",
+      "type": "fact",
+      "headline": "抓取并归档微博视频《推荐一个 Anthropic 工程师做的 Workshop》至 Clippings 目录",
+      "content": "抓取并归档微博视频《推荐一个 Anthropic 工程师做的 Workshop》至 Clippings 目录",
+      "confidence": "medium",
+      "evidence": ""
+    },
+    {
+      "id": "fb-2026-06-27-4",
+      "type": "fact",
+      "headline": "修复每日早报脚本两类异常：屏蔽误入会话 + 长会话按时间窗口过滤，避免历史污染",
+      "content": "修复每日早报脚本两类异常：屏蔽误入会话 + 长会话按时间窗口过滤，避免历史污染",
+      "confidence": "medium",
+      "evidence": ""
+    },
+    {
+      "id": "fb-2026-06-27-5",
+      "type": "fact",
+      "headline": "summarize-worker.js 新增的 `BLOCKED_SESSION_IDS` / `PERSISTENT_SESSION_IDS` 过滤逻辑尚未跑",
+      "content": "summarize-worker.js 新增的 `BLOCKED_SESSION_IDS` / `PERSISTENT_SESSION_IDS` 过滤逻辑尚未跑",
+      "confidence": "medium",
+      "evidence": ""
+    },
+    {
+      "id": "fb-2026-06-27-6",
+      "type": "fact",
+      "headline": "需排查其他可能受历史污染的类似长会话，评估是否纳入 `PERSISTENT_SESSION_IDS` 名单",
+      "content": "需排查其他可能受历史污染的类似长会话，评估是否纳入 `PERSISTENT_SESSION_IDS` 名单",
+      "confidence": "medium",
+      "evidence": ""
+    },
+    {
+      "id": "fb-2026-06-27-7",
+      "type": "preference",
+      "headline": "发言稿类任务偏好多轮迭代（1500→2000→重构结构→按提纲填充），每次明确指定字数、侧重点与结构层次",
+      "content": "发言稿类任务偏好多轮迭代（1500→2000→重构结构→按提纲填充），每次明确指定字数、侧重点与结构层次",
+      "confidence": "medium",
+      "evidence": ""
+    },
+    {
+      "id": "fb-2026-06-27-8",
+      "type": "preference",
+      "headline": "高度重视\"真情实感\"与具体场景绑定（科长原话、协调会、苏州考察等），反对空话套话",
+      "content": "高度重视\"真情实感\"与具体场景绑定（科长原话、协调会、苏州考察等），反对空话套话",
+      "confidence": "medium",
+      "evidence": ""
+    },
+    {
+      "id": "fb-2026-06-27-9",
+      "type": "preference",
+      "headline": "文档产出倾向落在项目计划文件 / 知识库指定目录，署名固定为\"黄石市创新发展中心科技招商科 张业灿\"",
+      "content": "文档产出倾向落在项目计划文件 / 知识库指定目录，署名固定为\"黄石市创新发展中心科技招商科 张业灿\"",
+      "confidence": "medium",
+      "evidence": ""
+    },
+    {
+      "id": "fb-2026-06-27-10",
+      "type": "preference",
+      "headline": "早报/总结类自动化对历史污染敏感，发现问题会立即要求改 worker 逻辑而非简单修补数据",
+      "content": "早报/总结类自动化对历史污染敏感，发现问题会立即要求改 worker 逻辑而非简单修补数据",
+      "confidence": "medium",
+      "evidence": ""
+    }
+  ],
+  "open_questions": []
+}

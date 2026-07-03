@@ -1,0 +1,262 @@
+{
+  "results": [
+    {
+      "new_topic_id": "clippings-path",
+      "candidates": [
+        {
+          "candidate_id": "clippings-path",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "2026-06-23 再次确认路径与三处同步规则，与 v7 一致",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息再次执行三处记忆同步，强化 path-sync 规则",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "本段实际为 clawdia-identity，与新信息无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "daily-morning-brief",
+      "candidates": [
+        {
+          "candidate_id": "daily-morning-brief",
+          "relation": "update",
+          "severity": "high",
+          "reason": "cron 0fc7b351 路径再修正，需记录新路径与过期日",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新路径变更符合三处同步规则，属强化",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "与定时任务路径修复无关",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "nightly-compress-task",
+      "candidates": [
+        {
+          "candidate_id": "nightly-compress-task",
+          "relation": "update",
+          "severity": "high",
+          "reason": "补充污染机制：summarize-worker 兜底输出空模板，且修复方向为源头过滤",
+          "suggested_action": "mark-pending-verify"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "与 Clippings 路径同步主题无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "与 Clawdia 身份主题无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "opencli-quark-share",
+      "candidates": [
+        {
+          "candidate_id": "opencli-quark-share",
+          "relation": "update",
+          "severity": "high",
+          "reason": "补充 share 实现细节：3 个 endpoint 串联、task_sync 字段、pwd_id 短码、failed_count 含义",
+          "suggested_action": "supersede"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "whisper-cpp",
+      "candidates": [
+        {
+          "candidate_id": "whisper-cpp",
+          "relation": "update",
+          "severity": "high",
+          "reason": "默认路径、模型清理、删除3个旧模型保留2份、性能实测",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "aria2c",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "与下载器无关",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "transfer-sh",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "与转存无关",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "xianyu-product-polish",
+      "candidates": [
+        {
+          "candidate_id": "xianyu-product-polish",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "三份画像差异化描述生成属于v3画像框架的具体执行实例",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "本条是画像生成执行，非路径同步",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "本条与quark桥接/身份主题无关",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "xianyu-api-rate-limit",
+      "candidates": [
+        {
+          "candidate_id": "xianyu-api-rate-limit",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息与该主题内容一致，强化限流事实",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "路径同步主题与闲鱼限流无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "身份/桥接主题与闲鱼限流无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "quark-baocun",
+      "candidates": [
+        {
+          "candidate_id": "quark-baocun",
+          "relation": "update",
+          "severity": "high",
+          "reason": "v10→v11，新增具体转存记录与 share 命令实测",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是夸克转存累计，与路径同步规则无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息未涉及身份或闲鱼桥接主题",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "clippings-content-topics",
+      "candidates": [
+        {
+          "candidate_id": "clippings-content-topics",
+          "relation": "update",
+          "severity": "high",
+          "reason": "v13 仅记 7+ 篇，v14 新增 30+ 篇且主题列表扩展",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是主题分布快照，与路径同步无关",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "候选内容为 Clawdia 身份定义，与主题分布无关",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "theo-digest-timezone-bug",
+      "candidates": [
+        {
+          "candidate_id": "multivar-diag",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "本条是 theo-digest 时区 bug，与多变量诊断方法论无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "xianyu-paqu-skill",
+      "candidates": [
+        {
+          "candidate_id": "xianyu-paqu-skill",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "早报原样推送14天，验证按原文归档规则",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "内容涉及推送与搜索，与路径同步无关",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "内容为早报推送事实，与Clawdia身份无关",
+          "suggested_action": ""
+        }
+      ]
+    }
+  ]
+}

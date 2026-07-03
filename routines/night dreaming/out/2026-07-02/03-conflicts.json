@@ -1,0 +1,130 @@
+{
+  "results": [
+    {
+      "new_topic_id": "xianyu-product-publish-skill",
+      "candidates": [
+        {
+          "candidate_id": "xianyu-product-publish-skill",
+          "relation": "update",
+          "severity": "high",
+          "reason": "publish.py 重构支持外部传参，3 处 bug 已修，店铺匹配方式与图床方案变更",
+          "suggested_action": "supersede"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "xianyu-product-polish",
+      "candidates": [
+        {
+          "candidate_id": "xianyu-product-polish",
+          "relation": "update",
+          "severity": "high",
+          "reason": "迭代轮次从三轮收敛变为两轮，删营销感词+切从业者口语",
+          "suggested_action": "supersede"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "xianyu-product-rule",
+      "candidates": [
+        {
+          "candidate_id": "xianyu-product-rule",
+          "relation": "update",
+          "severity": "high",
+          "reason": "新增发布流程硬约束：必须走添加商品跳转页、防风控每店一商品、整套经验沉淀为 skill",
+          "suggested_action": "supersede"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "quark-baocun",
+      "candidates": [
+        {
+          "candidate_id": "quark-baocun",
+          "relation": "update",
+          "severity": "high",
+          "reason": "新增第3批6部剧集70文件转存及主推方向转为被动收录",
+          "suggested_action": "supersede"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "xianyu-paqu-skill",
+      "candidates": [
+        {
+          "candidate_id": "xianyu-paqu-skill",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息描述 xianyu-product-publish skill，与 paqu-skill 同属 xianyu-* skill 族，强化目录在 .claude/skills/ 下加载正确的结论",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "aria2c",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "aria2c 是下载器，与闲鱼发布 skill 无关",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "transfer-sh",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "transfer-sh 是网盘转存/SenseVoice 情绪能力，与闲鱼发布 skill 无关",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "opencli-version-audit",
+      "candidates": [
+        {
+          "candidate_id": "opencli-version-audit",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息展示了 opencli browser skill 的实际应用，进一步印证其可用性",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息涉及闲鱼商品发布流程，与 Clippings 路径同步无关",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "update",
+          "severity": "medium",
+          "reason": "新信息揭示后端「列表无新增」为误报，实际发布成功即可完成，需补充此事实并标注两店名与城市 ID 集",
+          "suggested_action": "mark-pending-verify"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "sdu-chengyazhou-grants",
+      "candidates": [
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "程亚洲项目反查与路径同步主题无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是学术项目检索，与身份主题无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "batch-fail-handling",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "公开库登录转反查与批处理降级无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    }
+  ]
+}

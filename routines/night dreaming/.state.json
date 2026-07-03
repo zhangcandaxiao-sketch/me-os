@@ -1,5 +1,5 @@
 {
-  "lastSummarizedDate": "2026-06-22",
+  "lastSummarizedDate": "2026-07-02",
   "history": [
     "2026-06-03",
     "2026-06-04",
@@ -20,9 +20,14 @@
     "2026-06-19",
     "2026-06-20",
     "2026-06-21",
-    "2026-06-22"
+    "2026-06-22",
+    "2026-06-28",
+    "2026-06-29",
+    "2026-06-30",
+    "2026-07-01",
+    "2026-07-02"
   ],
-  "lastRunAt": "2026-06-22T16:00:37.454Z",
+  "lastRunAt": "2026-07-02T16:02:30.147Z",
   "lastError": null,
   "pipelineState": {
     "2026-06-10": {
@@ -723,6 +728,276 @@
         "created": 2,
         "updated": 0,
         "superseded": 2,
+        "pending": 0
+      },
+      "lastError": null
+    },
+    "2026-06-28": {
+      "startedAt": "2026-06-28T16:00:00.865Z",
+      "completedAt": "2026-06-28T16:01:48.273Z",
+      "steps": {
+        "1-clean": {
+          "status": "done",
+          "kept": 5,
+          "outFile": "E:\\Desktop\\me-os\\routines\\night dreaming\\out\\2026-06-28\\01-cleaned.md"
+        },
+        "2-topics": {
+          "status": "done",
+          "count": 12,
+          "outFile": "E:\\Desktop\\me-os\\routines\\night dreaming\\out\\2026-06-28\\02-topics.json",
+          "usedFallback": false
+        },
+        "3-conflicts": {
+          "status": "done",
+          "count": 3,
+          "outFile": "E:\\Desktop\\me-os\\routines\\night dreaming\\out\\2026-06-28\\03-conflicts.json",
+          "themesScanned": 26
+        },
+        "4-merge": {
+          "status": "done",
+          "created": 7,
+          "updated": 0,
+          "superseded": 2,
+          "pending": 0,
+          "ignored": 3,
+          "outFile": "E:\\Desktop\\me-os\\routines\\night dreaming\\out\\2026-06-28\\04-merged.json"
+        },
+        "5-store": {
+          "status": "done",
+          "longTermWrites": 9,
+          "outFile": "E:\\Desktop\\me-os\\routines\\night dreaming\\out\\2026-06-28\\05-stored.txt"
+        },
+        "6-report": {
+          "status": "done",
+          "outFile": "E:\\Desktop\\me-os\\memory\\daily\\2026-06-28-summary.md"
+        }
+      },
+      "metrics": {
+        "topics": 12,
+        "conflicts": 3,
+        "autoFixed": 0,
+        "pendingVerify": 0,
+        "longTermWrites": 9,
+        "cleanedKept": 5,
+        "created": 7,
+        "updated": 0,
+        "superseded": 2,
+        "pending": 0
+      },
+      "lastError": null
+    },
+    "2026-06-29": {
+      "startedAt": "2026-06-29T16:54:28.597Z",
+      "completedAt": "2026-06-29T16:55:59.751Z",
+      "steps": {
+        "1-clean": {
+          "status": "done",
+          "kept": 4,
+          "outFile": "E:\\Desktop\\me-os\\routines\\night dreaming\\out\\2026-06-29\\01-cleaned.md"
+        },
+        "2-topics": {
+          "status": "done",
+          "count": 7,
+          "outFile": "E:\\Desktop\\me-os\\routines\\night dreaming\\out\\2026-06-29\\02-topics.json",
+          "usedFallback": false
+        },
+        "3-conflicts": {
+          "status": "done",
+          "count": 2,
+          "outFile": "E:\\Desktop\\me-os\\routines\\night dreaming\\out\\2026-06-29\\03-conflicts.json",
+          "themesScanned": 35
+        },
+        "4-merge": {
+          "status": "done",
+          "created": 0,
+          "updated": 1,
+          "superseded": 2,
+          "pending": 0,
+          "ignored": 4,
+          "outFile": "E:\\Desktop\\me-os\\routines\\night dreaming\\out\\2026-06-29\\04-merged.json"
+        },
+        "5-store": {
+          "status": "done",
+          "longTermWrites": 3,
+          "outFile": "E:\\Desktop\\me-os\\routines\\night dreaming\\out\\2026-06-29\\05-stored.txt"
+        },
+        "6-report": {
+          "status": "done",
+          "outFile": "E:\\Desktop\\me-os\\memory\\daily\\2026-06-29-summary.md"
+        }
+      },
+      "metrics": {
+        "topics": 7,
+        "conflicts": 2,
+        "autoFixed": 0,
+        "pendingVerify": 0,
+        "longTermWrites": 3,
+        "cleanedKept": 4,
+        "created": 0,
+        "updated": 1,
+        "superseded": 2,
+        "pending": 0
+      },
+      "lastError": null
+    },
+    "2026-06-30": {
+      "startedAt": "2026-06-30T16:00:00.373Z",
+      "completedAt": "2026-06-30T16:00:52.496Z",
+      "steps": {
+        "1-clean": {
+          "status": "done",
+          "kept": 5,
+          "outFile": "E:\\Desktop\\me-os\\routines\\night dreaming\\out\\2026-06-30\\01-cleaned.md"
+        },
+        "2-topics": {
+          "status": "done",
+          "count": 7,
+          "outFile": "E:\\Desktop\\me-os\\routines\\night dreaming\\out\\2026-06-30\\02-topics.json",
+          "usedFallback": false
+        },
+        "3-conflicts": {
+          "status": "done",
+          "count": 1,
+          "outFile": "E:\\Desktop\\me-os\\routines\\night dreaming\\out\\2026-06-30\\03-conflicts.json",
+          "themesScanned": 34
+        },
+        "4-merge": {
+          "status": "done",
+          "created": 3,
+          "updated": 1,
+          "superseded": 1,
+          "pending": 0,
+          "ignored": 2,
+          "outFile": "E:\\Desktop\\me-os\\routines\\night dreaming\\out\\2026-06-30\\04-merged.json"
+        },
+        "5-store": {
+          "status": "done",
+          "longTermWrites": 5,
+          "outFile": "E:\\Desktop\\me-os\\routines\\night dreaming\\out\\2026-06-30\\05-stored.txt"
+        },
+        "6-report": {
+          "status": "done",
+          "outFile": "E:\\Desktop\\me-os\\memory\\daily\\2026-06-30-summary.md"
+        }
+      },
+      "metrics": {
+        "topics": 7,
+        "conflicts": 1,
+        "autoFixed": 0,
+        "pendingVerify": 0,
+        "longTermWrites": 5,
+        "cleanedKept": 5,
+        "created": 3,
+        "updated": 1,
+        "superseded": 1,
+        "pending": 0
+      },
+      "lastError": null
+    },
+    "2026-07-01": {
+      "startedAt": "2026-07-01T16:00:00.993Z",
+      "completedAt": "2026-07-01T16:02:09.429Z",
+      "steps": {
+        "1-clean": {
+          "status": "done",
+          "kept": 10,
+          "outFile": "E:\\Desktop\\me-os\\routines\\night dreaming\\out\\2026-07-01\\01-cleaned.md"
+        },
+        "2-topics": {
+          "status": "done",
+          "count": 18,
+          "outFile": "E:\\Desktop\\me-os\\routines\\night dreaming\\out\\2026-07-01\\02-topics.json",
+          "usedFallback": false
+        },
+        "3-conflicts": {
+          "status": "done",
+          "count": 8,
+          "outFile": "E:\\Desktop\\me-os\\routines\\night dreaming\\out\\2026-07-01\\03-conflicts.json",
+          "themesScanned": 36
+        },
+        "4-merge": {
+          "status": "done",
+          "created": 18,
+          "updated": 0,
+          "superseded": 0,
+          "pending": 0,
+          "ignored": 0,
+          "outFile": "E:\\Desktop\\me-os\\routines\\night dreaming\\out\\2026-07-01\\04-merged.json"
+        },
+        "5-store": {
+          "status": "done",
+          "longTermWrites": 18,
+          "outFile": "E:\\Desktop\\me-os\\routines\\night dreaming\\out\\2026-07-01\\05-stored.txt"
+        },
+        "6-report": {
+          "status": "done",
+          "outFile": "E:\\Desktop\\me-os\\memory\\daily\\2026-07-01-summary.md"
+        }
+      },
+      "metrics": {
+        "topics": 18,
+        "conflicts": 8,
+        "autoFixed": 0,
+        "pendingVerify": 0,
+        "longTermWrites": 18,
+        "cleanedKept": 10,
+        "created": 18,
+        "updated": 0,
+        "superseded": 0,
+        "pending": 0
+      },
+      "lastError": null
+    },
+    "2026-07-02": {
+      "startedAt": "2026-07-02T16:00:01.242Z",
+      "completedAt": "2026-07-02T16:02:30.147Z",
+      "steps": {
+        "1-clean": {
+          "status": "done",
+          "kept": 8,
+          "outFile": "E:\\Desktop\\me-os\\routines\\night dreaming\\out\\2026-07-02\\01-cleaned.md"
+        },
+        "2-topics": {
+          "status": "done",
+          "count": 7,
+          "outFile": "E:\\Desktop\\me-os\\routines\\night dreaming\\out\\2026-07-02\\02-topics.json",
+          "usedFallback": false
+        },
+        "3-conflicts": {
+          "status": "done",
+          "count": 5,
+          "outFile": "E:\\Desktop\\me-os\\routines\\night dreaming\\out\\2026-07-02\\03-conflicts.json",
+          "themesScanned": 32
+        },
+        "4-merge": {
+          "status": "done",
+          "created": 1,
+          "updated": 2,
+          "superseded": 4,
+          "pending": 0,
+          "ignored": 0,
+          "outFile": "E:\\Desktop\\me-os\\routines\\night dreaming\\out\\2026-07-02\\04-merged.json"
+        },
+        "5-store": {
+          "status": "done",
+          "longTermWrites": 7,
+          "outFile": "E:\\Desktop\\me-os\\routines\\night dreaming\\out\\2026-07-02\\05-stored.txt"
+        },
+        "6-report": {
+          "status": "done",
+          "outFile": "E:\\Desktop\\me-os\\memory\\daily\\2026-07-02-summary.md"
+        }
+      },
+      "metrics": {
+        "topics": 7,
+        "conflicts": 5,
+        "autoFixed": 0,
+        "pendingVerify": 0,
+        "longTermWrites": 7,
+        "cleanedKept": 8,
+        "created": 1,
+        "updated": 2,
+        "superseded": 4,
         "pending": 0
       },
       "lastError": null

@@ -1,0 +1,300 @@
+{
+  "results": [
+    {
+      "new_topic_id": "daily-morning-brief",
+      "candidates": [
+        {
+          "candidate_id": "daily-morning-brief",
+          "relation": "update",
+          "severity": "high",
+          "reason": "cron 从 4a655237 失效重建为 0fc7b351，路径含空格的细节需补充",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "路径修复案例再次印证路径变更需同步记忆的规则",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息与闲鱼/夸克桥接及身份主题无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "nightly-compress-task",
+      "candidates": [
+        {
+          "candidate_id": "nightly-compress-task",
+          "relation": "update",
+          "severity": "high",
+          "reason": "重建后仍是 7 天短时任务，生命周期问题未根治",
+          "suggested_action": "mark-pending-verify"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息确认路径正确，与路径同步规则一致",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "该候选与定时任务重建无关联",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "daily-summary-7steps",
+      "candidates": [
+        {
+          "candidate_id": "daily-summary-7steps",
+          "relation": "update",
+          "severity": "high",
+          "reason": "summary 写作目标与方法论整体改向，从人读改为模型自用高密度",
+          "suggested_action": "supersede"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "video-learning-skill",
+      "candidates": [
+        {
+          "candidate_id": "aria2c",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是 video-learning skill，与 aria2c 下载器无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "transfer-sh",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是视频转录 skill，与网盘转存无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "whisper-cpp",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息确认视频转录流程生效，强化该能力",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "minimax-video-api",
+      "candidates": [
+        {
+          "candidate_id": "aria2c",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "aria2c 是下载器，与 MiniMax 视频理解能力无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "transfer-sh",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "transfer-sh 是网盘转存，与 MiniMax 视频理解能力无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "whisper-cpp",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "whisper.cpp 是本地转录，与 MiniMax 云端视频理解无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "video-file-location",
+      "candidates": [
+        {
+          "candidate_id": "path-sync",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息遵循 path-sync 规则，同步更新了 MEMORY.md 索引",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息为视频文件归档规则，与闲鱼夸克链路无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "clippings-path",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息针对视频文件，非 Clippings 路径规则",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "clippings-path",
+      "candidates": [
+        {
+          "candidate_id": "clippings-path",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "v7 再次确认路径统一与三处记忆同步，延续 v6 方向",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息证实路径切换完成且沿用新路径，强化既有事实",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "主题为 Clippings 归档路径，与身份主题无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "xianyu-paqu-skill",
+      "candidates": [
+        {
+          "candidate_id": "xianyu-paqu-skill",
+          "relation": "update",
+          "severity": "medium",
+          "reason": "v4 增加 6+ 张图片长文原样归档场景，与 v3 规则一致并细化",
+          "suggested_action": "mark-pending-verify"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息涉及归档内容，不涉及路径切换",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息与 Clawdia 身份定义无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "xianyu-product-polish",
+      "candidates": [
+        {
+          "candidate_id": "xianyu-product-polish",
+          "relation": "update",
+          "severity": "medium",
+          "reason": "v3 推进：当日执行细节+协议/画像框架",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "与 Clippings 路径同步无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "未涉及 xianyu-quark-bridge 主题内容",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "weibo-video-grab",
+      "candidates": [
+        {
+          "candidate_id": "weibo-video-grab",
+          "relation": "update",
+          "severity": "medium",
+          "reason": "追加 v3 证据：问题持续，补充具体路径 m.weibo.cn",
+          "suggested_action": "mark-pending-verify"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "微博视频抓取与路径同步无关",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "微博视频抓取与闲鱼桥接无关",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "quark-baocun",
+      "candidates": [
+        {
+          "candidate_id": "quark-baocun",
+          "relation": "update",
+          "severity": "high",
+          "reason": "v10 累计更新：新增 14 条转存、短码分享及链接重试",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息为转存功能更新，与路径同步规则无关",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息为夸克转存功能更新，与闲鱼桥接无关",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "xianyu-api-rate-limit",
+      "candidates": [
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息讲闲鱼接口超时，与 Clippings 路径切换无关"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息闲鱼侧限流超时，与批处理降级方案及闲鱼转存事实一致，强化既有记录"
+        },
+        {
+          "candidate_id": "clippings-path",
+          "relation": "reinforce",
+          "severity": "low",
+          "reason": "batch-fail-handling 子段与闲鱼超时降级一致，强化现有事实",
+          "suggested_action": "ignore"
+        }
+      ]
+    }
+  ]
+}

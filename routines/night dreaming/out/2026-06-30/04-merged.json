@@ -1,0 +1,74 @@
+{
+  "decisions": [
+    {
+      "candidate_id": "clippings-path",
+      "action": "supersede",
+      "existing_id": "clippings-path",
+      "new_version": 9,
+      "headline": "Clippings 路径统一写入三处记忆（v9：第五次强化飞书图片原样归档）",
+      "content": "Clippings 路径已在 2026-06-30 第五次强化飞书图片原样归档的事实。飞书图片（消息卡片/lark img）须保持原样写入 Clippings，不做格式转换或压缩，规则持续生效。路径同步规则仍由 path-sync 主题承载，本主题聚焦飞书图片归档的稳定性与持续性。",
+      "change_reason": "2026-06-30 再次确认飞书图片原样归档至 Clippings 持续有效，第五次强化记录",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "nightly-compress-cron",
+      "action": "ignore",
+      "existing_id": "nightly-compress-cron",
+      "new_version": 25,
+      "headline": "nightly-compress 定时任务路径修正完成",
+      "content": "nightly-compress 定时任务路径修正完成。",
+      "change_reason": "新信息与 v25 一致，确认路径修正与 7 天过期机制，无新增事实",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "clippings-morning-summary",
+      "action": "update",
+      "existing_id": "clippings-morning-summary",
+      "new_version": 3,
+      "headline": "Clippings 第二天早报总结功能上线（v3：补推 14 天积压细节补充）",
+      "content": "Clippings 第二天早报总结功能已上线。v3 在 v2 基础上补充 14 天积压补推的执行细节，包括补推范围（06-05 至 06-27 缺失早报）、限流处理（429 重试退避）与最终送达确认。该功能确保历史积压早报不再丢失。",
+      "change_reason": "2026-06-30 执行 14 天积压补推，补充具体补推范围与限流处理细节",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "huangshi-pcb-report",
+      "action": "ignore",
+      "existing_id": "huangshi-pcb-report",
+      "new_version": 2,
+      "headline": "黄石 PCB 报道原文未搜到仅呈现 3 篇同主题（v2：6月4日湖北日报稿作替代）",
+      "content": "黄石 PCB 报道原文未搜到仅呈现 3 篇同主题（v2：6月4日湖北日报稿作替代）。",
+      "change_reason": "2026-06-30 再次搜索仍未命中 6月18日原标题，延续 v2 替代结论，无新信息",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "wechat-channels-publish-skill",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "opencli 微信视频号端到端发表首跑通（半自动）",
+      "content": "通过 opencli 完成微信视频号端到端发表流程首跑通，当前为半自动模式。流程涵盖视频上传、标题/描述填写、封面选择与发布确认等关键步骤，仍需人工介入部分环节（如最终发布确认）。下一步计划迭代为全自动化。",
+      "change_reason": "新主题，首次记录 opencli 微信视频号发表能力跑通",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "english-vocab-apk",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "英语词汇 app 端到端跑通并 APK 云端发布",
+      "content": "英语词汇学习 app 端到端流程已跑通，包括词汇数据接入、前端展示、学习交互与后端存储闭环。APK 已通过云端构建并发布，可供安装测试。该 app 与英语学习老师角色主题互补，形成内容生产到产品交付的完整链路。",
+      "change_reason": "新主题，首次记录英语词汇 app 端到端跑通及 APK 云端发布",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "quark-html-publish",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "夸克网盘一条龙 Phase 1 资源映射完成",
+      "content": "夸克网盘一条龙项目 Phase 1（资源映射）阶段完成。已完成夸克网盘资源目录与本地索引的映射关系建立，为后续 Phase 2（内容发布为 HTML 页面）奠定基础。该项目与 quark-baocun 主题（批量转存）形成上下游协作。",
+      "change_reason": "新主题，首次记录夸克网盘一条龙 Phase 1 资源映射完成",
+      "confidence": "high"
+    }
+  ]
+}

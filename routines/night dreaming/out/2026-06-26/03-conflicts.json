@@ -1,0 +1,224 @@
+{
+  "results": [
+    {
+      "new_topic_id": "clippings-path",
+      "candidates": [
+        {
+          "candidate_id": "clippings-path",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息再次确认路径与三处登记规则，与 v7 一致",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息证实三处记忆同步规则持续有效",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息仅涉及 Clippings 路径与落盘清单，与闲鱼/夸克项目无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "summary-style",
+      "candidates": [
+        {
+          "candidate_id": "summary-style",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息与候选内容一致，强化该偏好规则",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "daily-morning-brief",
+      "candidates": [
+        {
+          "candidate_id": "daily-morning-brief",
+          "relation": "update",
+          "severity": "high",
+          "reason": "cron id 从 0fc7b351 变为 9c904cc5，且发现 /compact 后任务丢失的新问题",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "路径变更同步记忆的规则再次被印证",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "涉及 nightly-compress 定时任务，与闲鱼夸克桥无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "nightly-compress-cron",
+      "candidates": [
+        {
+          "candidate_id": "nightly-compress-cron",
+          "relation": "update",
+          "severity": "high",
+          "reason": "cron 任务 id 再次重建 0fc7b351→9c904cc5，且需持续维护",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是 cron id 重建，与路径同步规则无关",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息与闲鱼夸克桥接及 Clawdia 身份均无关",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "xianyu-paqu-skill",
+      "candidates": [
+        {
+          "candidate_id": "xianyu-paqu-skill",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息与现有内容完全一致，14天推送+429重发已记录",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是早报推送事实，与路径同步无关",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是早报推送，与quark-bridge项目无关",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "xianyu-api-rate-limit",
+      "candidates": [
+        {
+          "candidate_id": "xianyu-api-rate-limit",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "同主题限流问题持续，未变化",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息涉及限流与OCR，与路径同步无关",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息为限流现象，与clean.js修复无关",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "quark-baocun",
+      "candidates": [
+        {
+          "candidate_id": "quark-baocun",
+          "relation": "update",
+          "severity": "high",
+          "reason": "v11→v12 累计版本递增，新增 Session 2 批量转存记录",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "落盘路径 2026-06-08/2026-06-23 符合路径同步规则",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "夸克转存+分享流程与 bridge 链路一致",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "clippings-content-topics",
+      "candidates": [
+        {
+          "candidate_id": "clippings-content-topics",
+          "relation": "update",
+          "severity": "medium",
+          "reason": "v14→v15 归档篇数与主题列表持续扩展，属常规版本更新",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息为主题分布快照，与路径同步规则无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息为 Clippings 主题分布，与闲鱼夸克项目修复无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "xianyu-product-polish",
+      "candidates": [
+        {
+          "candidate_id": "xianyu-product-polish",
+          "relation": "update",
+          "severity": "medium",
+          "reason": "Session 2 抓取后按 skill 补做文案润色覆写，新增执行实例",
+          "suggested_action": "mark-pending-verify"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "落盘路径是项目级子目录，与 Clippings 路径同步规则无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息仅涉及文案润色与落盘，未涉及抓取链路或 clean.js",
+          "suggested_action": "ignore"
+        }
+      ]
+    }
+  ]
+}

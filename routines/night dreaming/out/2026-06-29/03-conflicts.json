@@ -1,0 +1,186 @@
+{
+  "results": [
+    {
+      "new_topic_id": "nightly-compress-cron",
+      "candidates": [
+        {
+          "candidate_id": "nightly-compress-cron",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息与现有 v24 内容一致：路径修正、id、7天过期",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "本条关于 cron 路径修正，与 Clippings 路径同步规则无关",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "本条是 cron 任务事实，与身份主题无关",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "me-os-git-cleanup",
+      "candidates": [
+        {
+          "candidate_id": "me-os-git-cleanup",
+          "relation": "update",
+          "severity": "high",
+          "reason": "新增 .gitignore 四条规则及 routines 临时绕过方案细节",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息关于 me-os git 清理，与 Clippings 路径无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息关于 me-os git 清理，与 Clawdia 身份定义无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "kb-portable",
+      "candidates": [
+        {
+          "candidate_id": "kb-portable",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息与 v2 内容一致，均为 Windows 0.1.0 出包事实",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "路径同步主题与 KB 安装包打包无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "身份事实与 KB 打包事件无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "quark-baocun",
+      "candidates": [
+        {
+          "candidate_id": "quark-baocun",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息与 v9 已记录的王朝霞资料转存 3432 文件内容一致",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "夸克转存外链与 Clippings 路径同步无关",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "夸克转存事实与 Clawdia 身份定义无关",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "skills-symlink-setup",
+      "candidates": [
+        {
+          "candidate_id": "skills-symlink-setup",
+          "relation": "update",
+          "severity": "high",
+          "reason": "5 个 skill 软链已建、3 个 frontmatter 已补齐，且明确 xianyu-paqu 因冲突未挂载",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息讲 skills 软链挂载，与 Clippings 路径同步规则无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "候选段内容为 Clawdia 身份定义，与 skills 软链无关联",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "clippings-morning-summary",
+      "candidates": [
+        {
+          "candidate_id": "clippings-morning-summary",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息确认 v2 补推 14 天积压已完成，与当前内容一致",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息涉及补推早报内容，与路径同步规则无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息与身份/闲鱼夸克桥接主题均无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "huangshi-pcb-report",
+      "candidates": [
+        {
+          "candidate_id": "huangshi-pcb-report",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息印证 6/29 再次搜索未果、退回 6/4 湖北日报替代的事实",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息仅涉及黄石 PCB 报道，与 Clippings 路径切换无关",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息与闲鱼/quark 桥接及 Clawdia 身份均无关",
+          "suggested_action": ""
+        }
+      ]
+    }
+  ]
+}

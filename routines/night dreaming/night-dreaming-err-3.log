@@ -14,3 +14,36 @@
 [2026-06-21T16:00:46.220Z]   [supersede] 决策版本 v18 倒退，强制 v19
 [2026-06-22T16:00:37.416Z]   [create] #nightly-compress-cron 已存在（id 冲突），强制降级为 update
 [2026-06-22T16:00:37.417Z]   [update] 决策版本 v1 倒退，强制 v22
+[2026-07-01T16:00:41.269Z] callLLMJson 第 1 次失败: LLM HTTP 529: {"type":"error","error":{"type":"overloaded_error","message":"overloaded_error (529)"},"request_id":"06946ca94347541a0a36c7ec64de7379"}
+[2026-07-01T16:00:53.200Z] callLLMJson 第 1 次失败: LLM HTTP 529: {"type":"error","error":{"type":"overloaded_error","message":"overloaded_error (529)"},"request_id":"06946cb51fa653d165e2c945523236df"}
+[2026-07-01T16:01:32.170Z] callLLMJson 第 1 次失败: LLM HTTP 529: {"type":"error","error":{"type":"overloaded_error","message":"overloaded_error (529)"},"request_id":"06946cdb7db87c355a913a149480d134"}
+[2026-07-01T16:02:09.394Z] callLLMJson 第 2 次失败: Expected ',' or '}' after property value in JSON at position 3991 (line 98 column 44)
+[2026-07-01T16:02:09.395Z] [2026-07-01] step 4 LLM 失败: Expected ',' or '}' after property value in JSON at position 3991 (line 98 column 44)，fallback 为全部 create
+[2026-07-01T16:02:09.402Z]   [create] #clippings-path 已存在（id 冲突），强制降级为 update
+[2026-07-01T16:02:09.403Z]   [update] 决策版本 v1 倒退，强制 v10
+[2026-07-01T16:02:09.403Z]   [create] #nightly-compress-cron 已存在（id 冲突），强制降级为 update
+[2026-07-01T16:02:09.403Z]   [update] 决策版本 v1 倒退，强制 v26
+[2026-07-01T16:02:09.403Z]   [create] #huangshi-pcb-report 已存在（id 冲突），强制降级为 update
+[2026-07-01T16:02:09.404Z]   [update] 决策版本 v1 倒退，强制 v3
+[2026-07-01T16:02:09.404Z]   [create] #weibo-video-grab 已存在（id 冲突），强制降级为 update
+[2026-07-01T16:02:09.404Z]   [update] 决策版本 v1 倒退，强制 v3
+[2026-07-01T16:02:09.405Z]   [create] #daily-morning-brief 已存在（id 冲突），强制降级为 update
+[2026-07-01T16:02:09.405Z]   [update] 决策版本 v1 倒退，强制 v19
+[2026-07-01T16:02:09.405Z]   [create] #clippings-morning-summary 已存在（id 冲突），强制降级为 update
+[2026-07-01T16:02:09.405Z]   [update] 决策版本 v1 倒退，强制 v4
+[2026-07-01T16:02:09.406Z]   [create] #skills-symlink-setup 已存在（id 冲突），强制降级为 update
+[2026-07-01T16:02:09.406Z]   [update] 决策版本 v1 倒退，强制 v3
+[2026-07-01T16:02:09.406Z]   [create] #xianyu-paqu-skill 已存在（id 冲突），强制降级为 update
+[2026-07-01T16:02:09.406Z]   [update] 决策版本 v1 倒退，强制 v11
+[2026-07-01T16:02:09.406Z]   [create] #xianyu-product-polish 已存在（id 冲突），强制降级为 update
+[2026-07-01T16:02:09.406Z]   [update] 决策版本 v1 倒退，强制 v3
+[2026-07-01T16:02:09.406Z]   [create] #xianyu-product-rule 已存在（id 冲突），强制降级为 update
+[2026-07-01T16:02:09.406Z]   [update] 决策版本 v1 倒退，强制 v3
+[2026-07-01T16:02:09.407Z]   [create] #quark-baocun 已存在（id 冲突），强制降级为 update
+[2026-07-01T16:02:09.407Z]   [update] 决策版本 v1 倒退，强制 v10
+[2026-07-01T16:02:09.411Z]   [create] #wechat-channels-publish-skill 已存在（id 冲突），强制降级为 update
+[2026-07-01T16:02:09.411Z]   [update] 决策版本 v1 倒退，强制 v2
+[2026-07-01T16:02:09.411Z]   [create] #kb-port-and-packaging 已存在（id 冲突），强制降级为 update
+[2026-07-01T16:02:09.411Z]   [update] 决策版本 v1 倒退，强制 v2
+[2026-07-02T16:00:17.093Z] callLLMJson 第 1 次失败: Expected ',' or '}' after property value in JSON at position 1070 (line 23 column 30)
+[2026-07-02T16:01:32.550Z] callLLMJson 第 1 次失败: Expected ',' or '}' after property value in JSON at position 453 (line 9 column 190)

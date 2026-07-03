@@ -1,0 +1,114 @@
+{
+  "decisions": [
+    {
+      "candidate_id": "clippings-path",
+      "action": "ignore",
+      "existing_id": "clippings-path",
+      "new_version": 7,
+      "headline": "Clippings 路径统一到 E:\\Desktop\\大灿的知识库\\Clippings",
+      "content": "Clippings 路径正式统一为 E:\\Desktop\\大灿的知识库\\Clippings。2026-06-23 再次确认并完成三处记忆同步，规则与 v7 一致，无新增变更。",
+      "change_reason": "2026-06-23 再次确认路径与三处同步规则，与现有 v7 内容完全一致，无需更新",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "daily-morning-brief",
+      "action": "supersede",
+      "existing_id": "daily-morning-brief",
+      "new_version": 24,
+      "headline": "nightly-compress 定时任务路径修正为 night dreaming 子目录",
+      "content": "daily-morning-brief 关联的 nightly-compress 定时任务路径再次修正，目标目录改为 night dreaming 子目录。cron 0fc7b351 重建并启用，旧路径已过期作废，需记录新路径与过期日。",
+      "change_reason": "cron 0fc7b351 路径再次变更（night dreaming 子目录），属重大路径变更，应升版 v23→v24",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "nightly-compress-task",
+      "action": "mark-pending-verify",
+      "existing_id": "nightly-compress-task",
+      "new_version": 1,
+      "headline": "早报无摘要根因为 0 轮 session 污染 summarize-worker（待验证）",
+      "content": "早报无摘要的根因初步定位为 0 轮 session 污染 summarize-worker，summarize-worker 兜底输出空模板。修复方向为源头过滤污染 session，但完整修复方案尚未端到端验证，待合并验证后更新。",
+      "change_reason": "补充污染机制细节与修复方向，但完整修复尚未验证，需观察下游效果后确认",
+      "confidence": "medium"
+    },
+    {
+      "candidate_id": "opencli-quark-share",
+      "action": "supersede",
+      "existing_id": "opencli-quark-share",
+      "new_version": 2,
+      "headline": "opencli 夸克网盘 adapter 新增 share 命令并实测",
+      "content": "opencli 夸克网盘 adapter 新增 share 命令并完成实测。实现细节：3 个 endpoint 串联（创建任务→轮询 task_sync 字段→返回 pwd_id 短码），failed_count 表示失败计数。命令可直接输出可分享短码。",
+      "change_reason": "从 v1 仅记录新增命令，补充完整 share 实现细节（endpoint 串联、task_sync 字段、pwd_id 短码、failed_count 含义），属重大内容补全",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "whisper-cpp",
+      "action": "supersede",
+      "existing_id": "whisper-cpp",
+      "new_version": 2,
+      "headline": "whisper-cpp+large-v3-turbo 设为本地视频语音转录默认路径",
+      "content": "whisper-cpp 本地语音转录能力升级：确认 whisper-cpp + large-v3-turbo 组合作为本地视频语音转录的默认路径。模型清理后删除 3 个旧模型，保留 2 份核心模型，并附性能实测数据。",
+      "change_reason": "从 v1 仅记录能力存在，升级为含默认模型选择、模型清理结果、性能实测的完整方案，属重大变更",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "xianyu-product-polish",
+      "action": "update",
+      "existing_id": "xianyu-product-polish",
+      "new_version": 4,
+      "headline": "闲鱼商品三份画像差异化描述生成完成（v3 框架执行实例）",
+      "content": "闲鱼商品文案润色持续推进，v3 画像/协议框架下完成三份画像的差异化描述生成，作为框架的具体执行实例。无新规则变更，仅补充当日产出。",
+      "change_reason": "三份画像差异化描述生成属于 v3 画像框架的具体执行实例，作为 v3→v4 的执行记录补全",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "xianyu-api-rate-limit",
+      "action": "ignore",
+      "existing_id": "xianyu-api-rate-limit",
+      "new_version": 1,
+      "headline": "闲鱼 3 个 itemId 持续接口超时疑似侧限流",
+      "content": "闲鱼 3 个 itemId 持续接口超时，疑似侧限流。当日新信息与现有 v1 内容一致，仅作事实强化，无新增 itemId 或时间窗口数据。",
+      "change_reason": "新信息与现有主题内容完全一致，仅强化既有事实，无需更新",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "quark-baocun",
+      "action": "supersede",
+      "existing_id": "quark-baocun",
+      "new_version": 11,
+      "headline": "夸克转存+分享累计更新（v11）",
+      "content": "夸克网盘批量转存累计更新至 v11：在 v10（14 条转存+短码分享+链接重试）基础上，新增当日具体转存记录与 share 命令实测数据，累计转存条目与短码分享继续增长。",
+      "change_reason": "v10→v11 累计版本号递增，补充当日具体转存记录与 share 命令实测，属重大累计更新",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "clippings-content-topics",
+      "action": "supersede",
+      "existing_id": "clippings-content-topics",
+      "new_version": 14,
+      "headline": "2026-06-23 Clippings 归档主题分布（v14）",
+      "content": "2026-06-23 Clippings 归档主题分布快照 v14：v13 仅记 7+ 篇，v14 新增至 30+ 篇归档，主题列表显著扩展，覆盖更多细分领域。",
+      "change_reason": "v13→v14 归档篇数从 7+ 跃升至 30+，主题列表大幅扩展，属重大版本更新",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "theo-digest-timezone-bug",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "theo-digest.js 时区 bug 待合并到 main",
+      "content": "theo-digest.js 存在时区 bug，修复方案已准备好但尚未合并到 main 分支。属于方法论层面的待合并变更，需在合并后更新状态。",
+      "change_reason": "theo-digest 时区 bug 是新主题，现有列表中无对应 id，与 multivar-diag 等方法论主题无直接关联，按 create 处理",
+      "confidence": "medium"
+    },
+    {
+      "candidate_id": "xianyu-paqu-skill",
+      "action": "update",
+      "existing_id": "xianyu-paqu-skill",
+      "new_version": 4,
+      "headline": "早报 06-05 至 06-22 共 14 天原样推送（验证按原文不总结规则）",
+      "content": "图片/早报按原文不总结归档推送的规则新增执行验证：2026-06-05 至 2026-06-22 共 14 天早报按原文原样推送，作为按原文归档规则的实际执行证据。",
+      "change_reason": "14 天早报原样推送作为 v3 规则的实际执行验证记录，从 v3 升级到 v4",
+      "confidence": "high"
+    }
+  ]
+}

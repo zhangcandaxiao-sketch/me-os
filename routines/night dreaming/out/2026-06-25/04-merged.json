@@ -1,0 +1,94 @@
+{
+  "decisions": [
+    {
+      "candidate_id": "clippings-path",
+      "action": "ignore",
+      "existing_id": "clippings-path",
+      "new_version": 7,
+      "headline": "Clippings 路径统一到 E:\\Desktop\\大灿的知识库\\Clippings",
+      "content": "飞书图片原样归档到 Clippings 路径（E:\\Desktop\\大灿的知识库\\Clippings），与现有 v7 事实一致，无需更新。",
+      "change_reason": "再次确认归档路径，与现有事实完全一致，无新信息",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "xianyu-paqu-skill",
+      "action": "supersede",
+      "existing_id": "xianyu-paqu-skill",
+      "new_version": 11,
+      "headline": "早报 06-05 至 06-24 共 14 天原样推送完成（含 429 限流重发）",
+      "content": "14 天早报（06-05 至 06-24）原样推送完成，期间遇 429 限流触发重发并按原文不总结规则验证。",
+      "change_reason": "推送日期范围扩展至 06-24，补充 429 限流重发细节，重大事实更新",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "nightly-compress-cron",
+      "action": "supersede",
+      "existing_id": "nightly-compress-cron",
+      "new_version": 23,
+      "headline": "nightly-compress 定时任务路径修复（任务 id 重建 4a655237→0fc7b351）",
+      "content": "nightly-compress 定时任务路径错误再次定位，删除旧任务（id 4a655237）后重建新任务（id 0fc7b351），路径含空格目录已正确处理。",
+      "change_reason": "定时任务 id 重建与路径再次修正，属重大变更",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "daily-summary-7steps",
+      "action": "supersede",
+      "existing_id": "daily-summary-7steps",
+      "new_version": 4,
+      "headline": "summary 写作改为功能/路径/失败案例导向的紧凑条目",
+      "content": "daily summary 写作方向再次调整：在 v3 模型自用紧凑条目基础上，新增功能、路径、失败案例导向，确保每条 entry 直击执行要点而非给人阅读。",
+      "change_reason": "summary 写作方向增加功能/路径/失败案例导向，方法论重大调整",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "xianyu-quark-bridge",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "xianyu-quark-bridge: clean.js 增加 orphan 兜底逻辑修复 AUTO_SECTION 畸形",
+      "content": "在 xianyu-quark-bridge 项目的 clean.js 中增加 orphan 兜底逻辑，用于修复 AUTO_SECTION 解析畸形问题，确保 Quark 自动归档分区在条目缺失时仍能稳定生成。",
+      "change_reason": "新主题，原 xianyu-quark-bridge 是 Clawdia 身份事实，与本条项目技术修复无关",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "xianyu-product-polish",
+      "action": "supersede",
+      "existing_id": "xianyu-product-polish",
+      "new_version": 5,
+      "headline": "闲鱼商品 QuadRemesher 文案迭代至 v4（替换宝子话术+SKILL.md 三处规则更新）",
+      "content": "闲鱼商品文案使用 QuadRemesher 框架迭代 3 版至 v4，全面替换'宝子'话术，并同步更新 SKILL.md 中三处规则条目。",
+      "change_reason": "文案框架版本升级至 v4 且 SKILL.md 规则同步更新，方法论重大变更",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "xianyu-image-gen-skill",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "xianyu-imag-gen 切换到纯 MiniMax 全中文方案",
+      "content": "xianyu-imag-gen 图片生成 skill 切换到纯 MiniMax 全中文提示词方案，弃用其他混合方案，统一调用 MiniMax 文生图接口。",
+      "change_reason": "新主题，候选 id 不在现有列表中",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "rss-interest-profile",
+      "action": "ignore",
+      "existing_id": "rss-interest-profile",
+      "new_version": 1,
+      "headline": "RSS 用户兴趣画像提示词定稿",
+      "content": "TrendRadar 新增 baoyu.io RSS 源，属于 RSS 兴趣画像应用层细节，不改变提示词定稿事实。",
+      "change_reason": "新增 RSS 源是应用层变更，无需触动定稿主题",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "xianyu-product-rule",
+      "action": "supersede",
+      "existing_id": "xianyu-product-rule",
+      "new_version": 2,
+      "headline": "闲鱼商品出单方法论：环境/技巧/细节（图片）+ 文案润色规则",
+      "content": "闲鱼商品出单三要点：环境（拍摄场景/光线/背景）、技巧（构图/角度/对比图）、细节（边缘/瑕疵/卖点标注）；图片出单方法论与原有文案润色规则并存。",
+      "change_reason": "原条目聚焦文案润色，新信息补充图片出单方法论，主题范围扩展",
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "results": [
+    {
+      "new_topic_id": "clippings-path",
+      "candidates": [
+        {
+          "candidate_id": "clippings-path",
+          "relation": "update",
+          "severity": "high",
+          "reason": "第五次强化飞书图片原样归档事实，2026-06-30 新证据",
+          "suggested_action": "supersede"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息沿用既有 path-sync 规则，未变更",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "该主题关于 Clawdia 身份，与归档流程无关",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "nightly-compress-cron",
+      "candidates": [
+        {
+          "candidate_id": "nightly-compress-cron",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息确认路径修正与 7 天过期机制，与 v25 一致",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息是路径错误导致 cron 失败，符合路径同步规则案例",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息与闲鱼/quark 桥接及身份主题均无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "clippings-morning-summary",
+      "candidates": [
+        {
+          "candidate_id": "clippings-morning-summary",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息与 v2 内容一致，14 天积压补推细节补充",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "与路径切换主题无关",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息属于 clippings 早报，与 xianyu-quark-bridge / clawdia-identity 无关",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "huangshi-pcb-report",
+      "candidates": [
+        {
+          "candidate_id": "huangshi-pcb-report",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "6/30 再次搜索未命中，延续 v2 替代结论",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "与路径同步主题无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "与身份主题无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    }
+  ]
+}

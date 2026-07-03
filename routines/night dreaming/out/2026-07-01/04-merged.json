@@ -1,0 +1,184 @@
+{
+  "decisions": [
+    {
+      "candidate_id": "clippings-path",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "Clippings 图片原样归档至统一目录",
+      "content": "飞书图片素材统一原样落盘到 E:\\Desktop\\大灿的知识库\\Clippings，路径规则已写入 memory/LONG-TERM.md、新建 memory/clippings_save_location.md 与 MEMORY.md 索引。Session 1 新增 10+ 篇、Session 2 新增 22 篇原文 md，覆盖 Noah Brier AI 工作流、寄生创业、AI Agent JD 等主题。",
+      "change_reason": "step 4 fallback 决策",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "nightly-compress-cron",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "nightly-compress 定时任务路径修正与过期",
+      "content": "cron 任务多次重建并修正路径至 routines/night dreaming/nightly-compress.js，任务 id bc77de22 因 7 天自动过期需周期性重建。save_session_summary.py 本次输出 18 条有效记录。",
+      "change_reason": "step 4 fallback 决策",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "huangshi-pcb-report",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "学习强国黄石 PCB 原文未搜到，湖北日报替代",
+      "content": "学习强国《以\"一板\"兴一城》精确标题未搜到，仅匹配到同主题 3 篇，改用 6 月 4 日湖北日报原文呈现。",
+      "change_reason": "step 4 fallback 决策",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "weibo-video-grab",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "微博视频抓取受 JS 验证保护无法自动登录",
+      "content": "命令行抓取微博视频链接失败，回退让用户截图。Session 2 中 70 分钟 Anthropic Workshop 视频改由用户截图后学习落盘摘要。",
+      "change_reason": "step 4 fallback 决策",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "daily-morning-brief",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "补推 14 天积压早报",
+      "content": "原样推送 06-05 至 06-30 多日积压早报批。",
+      "change_reason": "step 4 fallback 决策",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "clippings-morning-summary",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "Clippings 早报总结功能补充 14 天积压推送",
+      "content": "补推 14 天积压早报细节补充完毕。",
+      "change_reason": "step 4 fallback 决策",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "skills-symlink-setup",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "me-os skills 通过 junction 共享至闲鱼商品项目",
+      "content": "在 E:\\Desktop\\闲鱼商品\\.claude\\skills\\ 下用 mklink /J /D 建 11 个 junction 指向 me-os skill 子目录。junction 兼容性未验证，需在闲鱼商品目录重启 Claude Code 确认；若失败改用 mklink /D 重试。",
+      "change_reason": "step 4 fallback 决策",
+      "confidence": "medium"
+    },
+    {
+      "candidate_id": "xianyu-paqu-skill",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "xianyu-* skill 加载失败根因：目录命名应为 .claude/skills/",
+      "content": "项目里写成 skills/ 导致三个 xianyu-* skill 加载不到，复制到 C:\\Users\\16008\\.claude\\skills\\ 后识别正常。删除项目里冗余 skills/ 副本并同步 CLAUDE.md 描述。",
+      "change_reason": "step 4 fallback 决策",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "xianyu-product-polish",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "AI 电商白皮书两版描述迭代三轮收敛",
+      "content": "画像三·电商运营副业党、画像一·CS/AI 求职者两版描述迭代三轮：删自检报告区+对照表、加 tag 区、改\"双盘发货\"+时效性、去\"收尾\"、颜文字 5-7 个、tag 收敛为 5 个固定池（3 分类+2 地域，每次从 4 地域里选 2）。",
+      "change_reason": "step 4 fallback 决策",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "xianyu-product-rule",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "闲鱼商品工作流锚定\"商品子文件夹\"最小单元",
+      "content": "skill 工作目录锚定 E:\\Desktop\\闲鱼商品，每商品一个子文件夹为最小单元。新建 AI电商白皮书/ 商品子文件夹，把散落素材迁回。",
+      "change_reason": "step 4 fallback 决策",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "xianyu-product-publish-skill",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "封装闲鱼商品发布 skill 端到端跑通",
+      "content": "在 C:\\Users\\16008\\.claude\\skills\\xianyu-product-publish\\ 封装 publish.py / prepare_product.py / step_* 拆分，用纯 UI 填表 + eval 注入图片绕开 formValidate 校验，端到端跑通 Excel练习题库与劳务合同模板，AI 电商白皮书发布 2 次共 4 条商品成功。标题超 30 字自动截断。",
+      "change_reason": "step 4 fallback 决策",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "quark-baocun",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "夸克网盘批量转存 14 条资源入库",
+      "content": "夸克一条龙批量转存 2 批共 14 条资源到 夸克网盘/2026-06-08/（save_count 45,420 + 6,261）和 /2026-06-23/（21,622 文件），返回新 share_url。一建两条分享链接过期未转存。",
+      "change_reason": "step 4 fallback 决策",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "wechat-channels-publish-skill",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "微信视频号上传方案仅做能力探测未真正跑流程",
+      "content": "Session 5 调研 opencli 微信视频号适配器，仅做能力探测，未真正跑流程。Session 2 端到端发表首跑通为半自动。",
+      "change_reason": "step 4 fallback 决策",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "kb-port-and-packaging",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "kb-ingest Electron 工具移植与 NSIS 打包完成",
+      "content": "修 path.txt 末尾换行导致 electron.exe 死循环的坑；用 markitdown 替换 DocWenCLI，electron-builder + PyInstaller 打出 330 MB NSIS 安装包 + 228 MB 后端 exe，新增首启向导 wizard.js。signing/auto-update/macOS·Linux 打包明确不做。",
+      "change_reason": "step 4 fallback 决策",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "sag-research",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "政务知识库引入 SAG 方案调研中",
+      "content": "调研 SAG（SQL-Augmented Generation）方案：PostgreSQL + pgvector 全栈，event + entities 多跳推理，已建分支 sag-research/ 进入研究。尚未产出本地知识库的落地计划。",
+      "change_reason": "step 4 fallback 决策",
+      "confidence": "medium"
+    },
+    {
+      "candidate_id": "opencli-version-audit",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "opencli 1.8.5 与 6 skill/0 plugin 状态确认",
+      "content": "opencli 主体版本 1.8.5 已为最新；自带 6 个 skill（adapter-author/autofix/browser/browser-sitemap/sitemap-author/usage）及 0 个 plugin，无独立版本号随 1.8.5 同步。本地 adapter 覆盖 7 个 quark + 1 个 wechat-channels，按设计优先于 npm 版本。",
+      "change_reason": "step 4 fallback 决策",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "wechat-video-question-extraction",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "微信视频 42 道题提取 Q30–Q40 区间缺失",
+      "content": "调用 video-learning skill 处理 83a9dbd9f8632fa9faba4b41872cf0db_raw.mp4，按截断分段抓取题目，Q30–Q40 区间未截到，42 道题尚未完整提取与写入 MD。",
+      "change_reason": "step 4 fallback 决策",
+      "confidence": "high"
+    },
+    {
+      "candidate_id": "gaokao-zhiyuan-share-archive",
+      "action": "create",
+      "existing_id": null,
+      "new_version": 1,
+      "headline": "2026 高考志愿夸克网盘 share 链接项目文件待整理",
+      "content": "根目录 24 个散落文件（share_list_06-23.txt 等）属一次性工作产物，入口在 context/quark-share-2026-gaokao.md。规划归到 context/projects/ 下对应项目目录，删除 raw 副本 5 个、临时脚本 1 个，日志命名统一为 share_2026-MM-DD.log。用户尚未拍板命名与执行。",
+      "change_reason": "step 4 fallback 决策",
+      "confidence": "medium"
+    }
+  ]
+}

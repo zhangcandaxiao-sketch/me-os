@@ -1,0 +1,190 @@
+{
+  "topics": [
+    {
+      "id": "clippings-path",
+      "type": "fact",
+      "headline": "Clippings 图片原样归档至统一目录",
+      "content": "飞书图片素材统一原样落盘到 E:\\Desktop\\大灿的知识库\\Clippings，路径规则已写入 memory/LONG-TERM.md、新建 memory/clippings_save_location.md 与 MEMORY.md 索引。Session 1 新增 10+ 篇、Session 2 新增 22 篇原文 md，覆盖 Noah Brier AI 工作流、寄生创业、AI Agent JD 等主题。",
+      "confidence": "high",
+      "evidence": "改记忆规则把图片保存路径统一到 E:\\Desktop\\大灿的知识库\\Clippings"
+    },
+    {
+      "id": "nightly-compress-cron",
+      "type": "fact",
+      "headline": "nightly-compress 定时任务路径修正与过期",
+      "content": "cron 任务多次重建并修正路径至 routines/night dreaming/nightly-compress.js，任务 id bc77de22 因 7 天自动过期需周期性重建。save_session_summary.py 本次输出 18 条有效记录。",
+      "confidence": "high",
+      "evidence": "多次重建 nightly-compress 定时任务并修正路径"
+    },
+    {
+      "id": "huangshi-pcb-report",
+      "type": "fact",
+      "headline": "学习强国黄石 PCB 原文未搜到，湖北日报替代",
+      "content": "学习强国《以\"一板\"兴一城》精确标题未搜到，仅匹配到同主题 3 篇，改用 6 月 4 日湖北日报原文呈现。",
+      "confidence": "high",
+      "evidence": "改用同主题湖北日报 6 月 4 日原文呈现"
+    },
+    {
+      "id": "weibo-video-grab",
+      "type": "fact",
+      "headline": "微博视频抓取受 JS 验证保护无法自动登录",
+      "content": "命令行抓取微博视频链接失败，回退让用户截图。Session 2 中 70 分钟 Anthropic Workshop 视频改由用户截图后学习落盘摘要。",
+      "confidence": "high",
+      "evidence": "微博视频链接命令行抓取受 JS 验证保护，无法自动登录"
+    },
+    {
+      "id": "daily-morning-brief",
+      "type": "fact",
+      "headline": "补推 14 天积压早报",
+      "content": "原样推送 06-05 至 06-30 多日积压早报批。",
+      "confidence": "high",
+      "evidence": "原样推送 14 天积压早报（06-05 至 06-30 多日批）"
+    },
+    {
+      "id": "clippings-morning-summary",
+      "type": "fact",
+      "headline": "Clippings 早报总结功能补充 14 天积压推送",
+      "content": "补推 14 天积压早报细节补充完毕。",
+      "confidence": "high",
+      "evidence": "补推 14 天积压早报细节补充"
+    },
+    {
+      "id": "skills-symlink-setup",
+      "type": "fact",
+      "headline": "me-os skills 通过 junction 共享至闲鱼商品项目",
+      "content": "在 E:\\Desktop\\闲鱼商品\\.claude\\skills\\ 下用 mklink /J /D 建 11 个 junction 指向 me-os skill 子目录。junction 兼容性未验证，需在闲鱼商品目录重启 Claude Code 确认；若失败改用 mklink /D 重试。",
+      "confidence": "medium",
+      "evidence": "遍历 me-os 源目录逐个用 mklink 建链接，最终 11 个全部建好"
+    },
+    {
+      "id": "xianyu-paqu-skill",
+      "type": "fact",
+      "headline": "xianyu-* skill 加载失败根因：目录命名应为 .claude/skills/",
+      "content": "项目里写成 skills/ 导致三个 xianyu-* skill 加载不到，复制到 C:\\Users\\16008\\.claude\\skills\\ 后识别正常。删除项目里冗余 skills/ 副本并同步 CLAUDE.md 描述。",
+      "confidence": "high",
+      "evidence": "目录命名应是 .claude/skills/ 而项目里写成了 skills/"
+    },
+    {
+      "id": "xianyu-product-polish",
+      "type": "fact",
+      "headline": "AI 电商白皮书两版描述迭代三轮收敛",
+      "content": "画像三·电商运营副业党、画像一·CS/AI 求职者两版描述迭代三轮：删自检报告区+对照表、加 tag 区、改\"双盘发货\"+时效性、去\"收尾\"、颜文字 5-7 个、tag 收敛为 5 个固定池（3 分类+2 地域，每次从 4 地域里选 2）。",
+      "confidence": "high",
+      "evidence": "tag 收敛为 5 个固定池（3 分类+2 地域，每次从 4 地域里选 2）"
+    },
+    {
+      "id": "xianyu-product-rule",
+      "type": "fact",
+      "headline": "闲鱼商品工作流锚定\"商品子文件夹\"最小单元",
+      "content": "skill 工作目录锚定 E:\\Desktop\\闲鱼商品，每商品一个子文件夹为最小单元。新建 AI电商白皮书/ 商品子文件夹，把散落素材迁回。",
+      "confidence": "high",
+      "evidence": "skill 工作目录锚定 E:\\Desktop\\闲鱼商品，每商品一个子文件夹为最小单元"
+    },
+    {
+      "id": "xianyu-product-publish-skill",
+      "type": "capability",
+      "headline": "封装闲鱼商品发布 skill 端到端跑通",
+      "content": "在 C:\\Users\\16008\\.claude\\skills\\xianyu-product-publish\\ 封装 publish.py / prepare_product.py / step_* 拆分，用纯 UI 填表 + eval 注入图片绕开 formValidate 校验，端到端跑通 Excel练习题库与劳务合同模板，AI 电商白皮书发布 2 次共 4 条商品成功。标题超 30 字自动截断。",
+      "confidence": "high",
+      "evidence": "封装 skill 到 C:\\Users\\16008\\.claude\\skills\\xianyu-product-publish\\"
+    },
+    {
+      "id": "quark-baocun",
+      "type": "fact",
+      "headline": "夸克网盘批量转存 14 条资源入库",
+      "content": "夸克一条龙批量转存 2 批共 14 条资源到 夸克网盘/2026-06-08/（save_count 45,420 + 6,261）和 /2026-06-23/（21,622 文件），返回新 share_url。一建两条分享链接过期未转存。",
+      "confidence": "high",
+      "evidence": "夸克一条龙批量转存 2 批共 14 条资源"
+    },
+    {
+      "id": "wechat-channels-publish-skill",
+      "type": "fact",
+      "headline": "微信视频号上传方案仅做能力探测未真正跑流程",
+      "content": "Session 5 调研 opencli 微信视频号适配器，仅做能力探测，未真正跑流程。Session 2 端到端发表首跑通为半自动。",
+      "confidence": "high",
+      "evidence": "微信视频号上传方案仅做能力探测，未真正跑流程"
+    },
+    {
+      "id": "kb-port-and-packaging",
+      "type": "fact",
+      "headline": "kb-ingest Electron 工具移植与 NSIS 打包完成",
+      "content": "修 path.txt 末尾换行导致 electron.exe 死循环的坑；用 markitdown 替换 DocWenCLI，electron-builder + PyInstaller 打出 330 MB NSIS 安装包 + 228 MB 后端 exe，新增首启向导 wizard.js。signing/auto-update/macOS·Linux 打包明确不做。",
+      "confidence": "high",
+      "evidence": "dist/KB Ingest-Setup-0.1.0.exe（330 MB）、backend/dist/kb-ingest-daemon.exe（228 MB）"
+    },
+    {
+      "id": "sag-research",
+      "type": "project",
+      "headline": "政务知识库引入 SAG 方案调研中",
+      "content": "调研 SAG（SQL-Augmented Generation）方案：PostgreSQL + pgvector 全栈，event + entities 多跳推理，已建分支 sag-research/ 进入研究。尚未产出本地知识库的落地计划。",
+      "confidence": "medium",
+      "evidence": "调研 SAG 方案...已建分支进入研究"
+    },
+    {
+      "id": "opencli-version-audit",
+      "type": "fact",
+      "headline": "opencli 1.8.5 与 6 skill/0 plugin 状态确认",
+      "content": "opencli 主体版本 1.8.5 已为最新；自带 6 个 skill（adapter-author/autofix/browser/browser-sitemap/sitemap-author/usage）及 0 个 plugin，无独立版本号随 1.8.5 同步。本地 adapter 覆盖 7 个 quark + 1 个 wechat-channels，按设计优先于 npm 版本。",
+      "confidence": "high",
+      "evidence": "opencli 主体版本为 1.8.5 已为最新"
+    },
+    {
+      "id": "wechat-video-question-extraction",
+      "type": "fact",
+      "headline": "微信视频 42 道题提取 Q30–Q40 区间缺失",
+      "content": "调用 video-learning skill 处理 83a9dbd9f8632fa9faba4b41872cf0db_raw.mp4，按截断分段抓取题目，Q30–Q40 区间未截到，42 道题尚未完整提取与写入 MD。",
+      "confidence": "high",
+      "evidence": "Q30–Q40 区间未截到"
+    },
+    {
+      "id": "gaokao-zhiyuan-share-archive",
+      "type": "project",
+      "headline": "2026 高考志愿夸克网盘 share 链接项目文件待整理",
+      "content": "根目录 24 个散落文件（share_list_06-23.txt 等）属一次性工作产物，入口在 context/quark-share-2026-gaokao.md。规划归到 context/projects/ 下对应项目目录，删除 raw 副本 5 个、临时脚本 1 个，日志命名统一为 share_2026-MM-DD.log。用户尚未拍板命名与执行。",
+      "confidence": "medium",
+      "evidence": "识别出这批文件是 2026 高考志愿夸克网盘 share 链接批量生成项目的一次性工作产物"
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "open-2026-07-01-1",
+      "question": "xianyu-paqu / xianyu-imag-gen / xianyu-desc-gen 三个 skill 的 SKILL.md 是否按\"商品子文件夹\"工作流重写？",
+      "context": "Session 8 指出三个 skill 的 SKILL.md 这次未重写，下次需要按商品子文件夹工作流改造"
+    },
+    {
+      "id": "open-2026-07-01-2",
+      "question": "AI 电商白皮书发布后标题/描述/图片实际是否完整进库是否需肉眼复核？",
+      "context": "Session 4 发布后 state 校验显示 'info': '【一句...'，标题/描述/图片实际是否完整进库未肉眼复核"
+    },
+    {
+      "id": "open-2026-07-01-3",
+      "question": "闲鱼 3 个 itemId 持续接口超时未抓取（光刻机/四级词汇/B站下载器/待润色）何时重试？",
+      "context": "Session 2 闲鱼 3 个 itemId 941194734752 / 1043321750721 / 1015932346450 / 1056934754508 持续接口超时未抓取"
+    },
+    {
+      "id": "open-2026-07-01-4",
+      "question": "junction 兼容性与 Claude Code skill 扫描器是否正常？",
+      "context": "Session 7 在闲鱼商品下用 mklink /J 建 11 个 junction，用户反馈在该目录仍看不到 skill，需重启 Claude Code 确认或改用 mklink /D 重试"
+    },
+    {
+      "id": "open-2026-07-01-5",
+      "question": "2026 高考志愿夸克网盘 share 链接项目目录命名是否拍板并执行整理？",
+      "context": "Session 9 规划 24 个散落文件归到 context/projects/ 下，删除 raw 副本与临时脚本，用户尚未确认命名"
+    },
+    {
+      "id": "open-2026-07-01-6",
+      "question": "SAG 方案在本地政务知识库的具体落地计划何时产出？",
+      "context": "Session 5 仅读完核心源码，尚未产出本地知识库的落地计划"
+    },
+    {
+      "id": "open-2026-07-01-7",
+      "question": "微信视频 42 道题 Q30–Q40 中间段何时补抓？",
+      "context": "Session 6 第一段到 05:15 覆盖 Q29，第二段从 06:30 进入 Q41，Q30–Q40 区间缺失需补抓"
+    },
+    {
+      "id": "open-2026-07-01-8",
+      "question": "本地 quark + wechat-channels adapter 上游变更如何跟进？",
+      "context": "Session 3 本地 adapter 不会随上游修复自动更新，需手动跟进 quark 与 wechat-channels 的上游变更"
+    }
+  ]
+}

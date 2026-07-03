@@ -1,0 +1,92 @@
+{
+  "topics": [
+    {
+      "id": "clippings-path",
+      "type": "fact",
+      "headline": "飞书图片原样归档至 Clippings 持续生效",
+      "content": "2026-06-30 当天再次把 10+ 张飞书图片原文落入 E:\\Desktop\\大灿的知识库\\Clippings（覆盖 Noah Brier AI 工作流、寄生创业、鹤岗买房、小红书副业、ProductHunt 挑战、招聘等主题）。路径与归档规范已第四次强化，沿用既有约定不变。",
+      "confidence": "high",
+      "evidence": "保存 10+ 张飞书图片原文至 Clippings"
+    },
+    {
+      "id": "nightly-compress-cron",
+      "type": "fact",
+      "headline": "nightly-compress cron 路径修正为带空格目录",
+      "content": "原 cron 失败根因是 routines/nightly-compress.js 路径不存在，实际在 routines/night dreaming/ 下（带空格目录）。删除旧任务，新建 cron id bc77de22 每天 00:00 跑修正路径。注意该任务 7 天后自动过期（失效日约 2026-07-05），到期需重建。",
+      "confidence": "high",
+      "evidence": "cron id `bc77de22` 跑 `routines/night dreaming/nightly-compress.js`"
+    },
+    {
+      "id": "clippings-morning-summary",
+      "type": "fact",
+      "headline": "Clippings 早报补推 14 天积压",
+      "content": "2026-06-30 当天把 06-05 至 06-28 共 14 天早报原样补推，途中遇 429 限流。功能持续稳定，仅为积压清理动作。",
+      "confidence": "high",
+      "evidence": "原样补推 06-05 至 06-28 共 14 天早报"
+    },
+    {
+      "id": "huangshi-pcb-report",
+      "type": "fact",
+      "headline": "黄石 PCB 6月18日原标题未命中以 6月4日湖北日报代偿",
+      "content": "用户要搜的 6月18日《以\"一板\"兴一城》在公开搜索中 7 次未命中。最终呈现 6月4日湖北日报《中部AI算力PCB第一城是这样炼成的》原文 + 3 篇同主题转载备选作为代偿。",
+      "confidence": "high",
+      "evidence": "6月18日《以\"一板\"兴一城》原标题未命中"
+    },
+    {
+      "id": "wechat-channels-publish-skill",
+      "type": "project",
+      "headline": "opencli 微信视频号端到端发表首跑通（半自动）",
+      "content": "基于 opencli 1.8.5 + Browser Bridge 扩展，跑通微信视频号网页端 publish 命令流：标题、描述、关联剧集、点击\"发表\"全通过，服务端返回发布成功。关键坑：CDP DOM.querySelector 不 pierce shadow root 导致 wujie 影子树里视频根本没上传，纯自动不行，最终采用 wait-existing-upload 模式由用户手动上传 + 脚本接管后续。已用关联剧集「她的底线」29 集验证。后续需封装成 skill（task #4）并接入批量模式（task #7）。",
+      "confidence": "high",
+      "evidence": "服务端返回 \"✅ 发布成功\""
+    },
+    {
+      "id": "english-vocab-apk",
+      "type": "project",
+      "headline": "英语词汇 app 端到端跑通并 APK 云端发布",
+      "content": "三阶段对齐 CET-4 词表选型，对抗性代码审查修 C1-C4/I9 + m1-m8 共 35 tests 通过，独立仓库 zhangcandaxiao-sketch/english-voc 推送 GitHub，GitHub Actions Run #28446337317 走云端 gradle 构建产出 english-voc-release/app-release.apk 41.7MB（17分52秒），流程已固化为 feedback-apk-release-flow.md 并入 MEMORY.md。注意 artifact 30 天过期，下次构建前确认。",
+      "confidence": "high",
+      "evidence": "app-release.apk 41.7MB, run #28446337317"
+    },
+    {
+      "id": "quark-html-publish",
+      "type": "project",
+      "headline": "夸克网盘一条龙 Phase 1 资源映射完成",
+      "content": "用夸克网盘一条龙 skill 把\"2026年0603\"文件夹下 17 个真实子文件夹名摸清并写入 daily 笔记的映射表（含招魂4/复仇者联盟/哥斯拉/W.无.🖐🏻.蛤.6/B 锛@爮&岜等 emoji、&、HDR10&杜比全景声参数串 3 类特殊名），index.html 改造方向定为保留主标题 + tab 切换。Phases 1.2/2/3 未推进：pwd_id 未跑、链接未回填、index.html 未改、resources.json 未更新。",
+      "confidence": "high",
+      "evidence": "daily 笔记新增 17 行 真实名→标题 映射表"
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "open-2026-06-30-1",
+      "question": "nightly-compress cron id bc77de22 约 2026-07-05 失效，届时是否需要重建并以\"绝不让 nightly-compress cron 再失效\"为硬规则固化？",
+      "context": "今天新建的 cron 7 天后过期，被动等失效容易再翻车；历史上的 nightly-compress-cron 主题已迭代 v25，本次仍是同一病灶复发"
+    },
+    {
+      "id": "open-2026-06-30-2",
+      "question": "微信视频号纯自动上传路径（不依赖 wait-existing-upload 手传兜底）何时修？setFileInput 跨 wujie shadow root 的问题是否有更优解（如用 input.dispatchEvent / DataTransfer 之外的其他 React 兼容通道）？",
+      "context": "今天只是首次端到端半自动跑通，skill 封装（task #4）和批量模式（task #7）都想基于全自动路径，但半自动只是兜底"
+    },
+    {
+      "id": "open-2026-06-30-3",
+      "question": "微信视频号 publish skill 封装（task #4）何时推进？skills 目录里今天的 publish.js / upload.js / 模板是否已经够用可直接封装？",
+      "context": "今天明确是\"首次跑通\"，封装未做，是下一步最直接的工作项"
+    },
+    {
+      "id": "open-2026-06-30-4",
+      "question": "GitHub Actions artifact 30 天过期机制下，english-vocab APK 是否需要长期保留？是否触发另存到夸克/网盘？",
+      "context": "今天明确指出 artifact 30 天过期，下次构建前需确认旧包是否还要保留，未给出处理方案"
+    },
+    {
+      "id": "open-2026-06-30-5",
+      "question": "夸克网盘一条龙 skill Phase 1.2/2/3 何时推进？17 个 pwd_id 是否可直接复用 opencli quark share 串行跑？",
+      "context": "今天只是Phase 1.1+1.2（识名+映射表），pwd_id、链接回填、index.html改造、resources.json更新都未做"
+    },
+    {
+      "id": "open-2026-06-30-6",
+      "question": "黄石 PCB 6月18日《以\"一板\"兴一城》是否仍有渠道（如学习强国APP内部搜索、地方党报合作群）能找到原标题？",
+      "context": "今天公开搜索 7 次全部未命中，以 6月4日同主题稿件代偿，是否真有必要补原标题"
+    }
+  ]
+}

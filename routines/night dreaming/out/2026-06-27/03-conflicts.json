@@ -1,0 +1,160 @@
+{
+  "results": [
+    {
+      "new_topic_id": "fb-2026-06-27-1",
+      "candidates": [
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是发言稿写作，与路径同步方法论无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是发言稿写作，与闲鱼夸克桥接项目无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "clippings-path",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是发言稿写作，与 Clippings 路径归档偏好无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "fb-2026-06-27-2",
+      "candidates": [
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "发言稿撰写与 Clippings 路径同步规则无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "发言稿撰写与闲鱼夸克转存链路修复无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "clippings-path",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "发言稿撰写与 Clippings 路径统一规则无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "fb-2026-06-27-3",
+      "candidates": [
+        {
+          "candidate_id": "path-sync",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "新信息按既定 Clippings 路径执行归档，与 path-sync 规则一致",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "微博视频归档与闲鱼夸克桥无关",
+          "suggested_action": ""
+        },
+        {
+          "candidate_id": "clippings-path",
+          "relation": "reinforce",
+          "severity": "none",
+          "reason": "微博视频归档到 Clippings，与 v7 路径事实一致",
+          "suggested_action": ""
+        }
+      ]
+    },
+    {
+      "new_topic_id": "fb-2026-06-27-4",
+      "candidates": [
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息关于早报脚本异常，与路径同步方法论无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是早报脚本修复，与闲鱼夸克桥接项目无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "clippings-path",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息关于早报脚本，与 Clippings 路径主题无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "fb-2026-06-27-5",
+      "candidates": [
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是 summarize-worker 过滤逻辑，与路径同步规则无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是 summarize-worker 过滤逻辑，与 xianyu-quark-bridge 项目无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "clippings-path",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息是 summarize-worker 过滤逻辑，与 Clippings 路径无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    },
+    {
+      "new_topic_id": "fb-2026-06-27-6",
+      "candidates": [
+        {
+          "candidate_id": "path-sync",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息关于会话污染排查，与路径同步规则无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "xianyu-quark-bridge",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息关于会话污染排查，与闲鱼夸克桥接修复无关",
+          "suggested_action": "ignore"
+        },
+        {
+          "candidate_id": "clippings-path",
+          "relation": "unrelated",
+          "severity": "none",
+          "reason": "新信息关于会话污染排查，与 Clippings 路径规则无关",
+          "suggested_action": "ignore"
+        }
+      ]
+    }
+  ]
+}

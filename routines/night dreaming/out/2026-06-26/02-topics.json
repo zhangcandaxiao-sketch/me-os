@@ -1,0 +1,111 @@
+{
+  "topics": [
+    {
+      "id": "clippings-path",
+      "type": "fact",
+      "headline": "Clippings 路径统一到 E:\\Desktop\\大灿的知识库\\Clippings",
+      "content": "Session 2 把图片保存路径从旧目录统一到 E:\\Desktop\\大灿的知识库\\Clippings，并在 LONG-TERM.md / clippings_save_location.md / MEMORY.md 三处登记变更。Session 1 已按新路径落盘 7+ 篇飞书图片原文（Noah Brier、寄生创业、鹤岗买房、小红书副业、ProductHunt、微信读书、AI News Daily 等），Session 2 再落盘 21 篇（含 FDE/Loop Engineering/WeKnora/OKF/Obscura/Ponytail/agency-agents/AliAbdaal/发芽报告系列）。",
+      "confidence": "high",
+      "evidence": "Clippings 路径正式切换并写入三处记忆"
+    },
+    {
+      "id": "summary-style",
+      "type": "preference",
+      "headline": "图片/早报按原文不总结归档推送",
+      "content": "用户在 Session 1 明确要求飞书发来的图片直接保存原文到 Clippings，不要自己总结；并要求把多日积压早报原样补推。Session 1 后续按此规则落盘 7+ 张图片，并补推 06-05 至 06-24 共 14 天早报。",
+      "confidence": "high",
+      "evidence": "飞书图片希望直接保存原文到 Clippings，不要自己总结"
+    },
+    {
+      "id": "daily-morning-brief",
+      "type": "fact",
+      "headline": "nightly-compress 定时任务路径修正为 night dreaming 子目录",
+      "content": "Session 1 定位 nightly-compress 定时任务路径错误（routines/nightly-compress.js 不存在，实际在 routines/night dreaming/），重建为新 cron（id 9c904cc5）每天 00:00 跑 routines/night dreaming/nightly-compress.js。但 Q44 发现的路径错误虽已修，每次 /compact 后任务仍会丢失，需注意。",
+      "confidence": "high",
+      "evidence": "cron id 9c904cc5（每天 00:00 跑 routines/night dreaming/nightly-compress.js）"
+    },
+    {
+      "id": "nightly-compress-cron",
+      "type": "fact",
+      "headline": "nightly-compress 定时任务路径修复（任务 id 重建 4a655237→9c904cc5）",
+      "content": "Session 1 中 cron 任务 id 从历史 4a655237 重建为新 id 9c904cc5。但 cron 7 天后会自动过期，到期需重建；每次 /compact 后任务也会丢失，需持续重建维护。",
+      "confidence": "high",
+      "evidence": "重建为新 cron（id 9c904cc5）"
+    },
+    {
+      "id": "xianyu-paqu-skill",
+      "type": "fact",
+      "headline": "早报 06-05 至 06-24 共 14 天原样补推完成",
+      "content": "Session 1 完成 14 天积压早报的原样补推（06-05 至 06-24），按 summary-style 规则不总结，直接落盘推送。涉及 429 限流重发机制。",
+      "confidence": "high",
+      "evidence": "原样补推 06-05 至 06-24 共 14 天早报"
+    },
+    {
+      "id": "xianyu-api-rate-limit",
+      "type": "fact",
+      "headline": "闲鱼 3 个 itemId 持续接口超时疑似侧限流",
+      "content": "Session 2 中闲鱼商品 3 个 itemId 持续接口超时（941194734752 光刻机 / 1043321750721 四级词汇 / 1015932346450 B 站下载器 / 1056934754508 润色未做），疑似侧限流，需后续关注或换账号重试。Q40 三张图中前 2 张原文件已被清理，OCR 质量差待重发。",
+      "confidence": "high",
+      "evidence": "闲鱼 3 个 itemId 持续接口超时疑似侧限流"
+    },
+    {
+      "id": "quark-baocun",
+      "type": "fact",
+      "headline": "夸克转存+分享累计更新（v12）",
+      "content": "Session 2 批量转存夸克 2 批共 14 条资源（第一批 11 条全部成功，第二批 2 条一建资源分享过期、3 条高考志愿全部成功 21,622 文件），按 quark-yitiaolong skill 返回带 pwd_id 的新分享链接。落盘到 夸克网盘\\2026-06-08\\ 共 2 条 / 2026-06-23\\ 共 3 条。",
+      "confidence": "high",
+      "evidence": "批量转存夸克 2 批共 14 条资源"
+    },
+    {
+      "id": "clippings-content-topics",
+      "type": "fact",
+      "headline": "2026-06-26 Clippings 归档主题分布（v15）",
+      "content": "Session 1+2 当日新增 28+ 篇 Clippings（飞书图片 7+ 篇 + 批量图片 21 篇），主题覆盖：Noah Brier 个人 AI 工作流、寄生创业、鹤岗买房、小红书家居博主副业、ProductHunt 微型 SaaS、微信读书活动、AI News Daily、FDE/Loop Engineering、腾讯 WeKnora、Obscura、Ponytail、agency-agents、AliAbdaal ClaudeCode 教程、发芽报告系列等。",
+      "confidence": "high",
+      "evidence": "E:\\Desktop\\大灿的知识库\\Clippings\\ 下新增 7+ 篇原文"
+    },
+    {
+      "id": "xianyu-product-polish",
+      "type": "fact",
+      "headline": "闲鱼商品抓取后按 xianyu-paqu skill 补做文案润色覆写",
+      "content": "Session 2 抓取闲鱼 3 个商品（资深工程师资料集、跨境电商 AI Skill、2026 高考志愿 excel），按 xianyu-paqu skill 规则补做文案润色覆写后落盘到 E:\\Desktop\\project\\闲鱼商品\\ 对应子目录。",
+      "confidence": "high",
+      "evidence": "按 xianyu-paqu skill 规则补做文案润色覆写"
+    },
+    {
+      "id": "speech-draft-15th-five-year",
+      "type": "project",
+      "headline": "青年干部大研讨发言稿《在大赛与招商之间》2000 字定稿",
+      "content": "Session 3 围绕奋进'十五五'支点建新功青年干部大研讨主题，从 1500 字扩写到 2000 字定稿（约 2100 字）。结构为学—做—悟—表态三段式 + 三个反思 + 三点打算，增加七个能级跃升、黄石科创底板数字、武汉心生科技磁驱溶栓纳米机器人案例、苏州低空考察段，每条打算配具体动作。已同步落盘到计划文件。",
+      "confidence": "high",
+      "evidence": "《在大赛与招商之间,把\"十五五\"写进每一份协议里》"
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "open-2026-06-26-1",
+      "question": "nightly-compress cron 7 天后自动过期、且 /compact 后任务丢失，是否需要写自动重建逻辑？",
+      "context": "Q44 发现的路径错误虽已修，但每次 /compact 后都丢任务；cron 也会 7 天后过期。当前靠手动重建维护。"
+    },
+    {
+      "id": "open-2026-06-26-2",
+      "question": "闲鱼 3 个 itemId（941194734752 / 1043321750721 / 1015932346450）持续接口超时，是否换账号或等限流解除？",
+      "context": "疑似侧限流；itemId 1056934754508 润色也未做。"
+    },
+    {
+      "id": "open-2026-06-26-3",
+      "question": "Q40 三张图中前 2 张原文件已被清理，OCR 质量差，是否需要用户重发？",
+      "context": "Session 2 提及 Q40 三张图中前 2 张原文件已被清理，需重发以保证 OCR 质量。"
+    },
+    {
+      "id": "open-2026-06-26-4",
+      "question": "夸克网盘第二批 2 条一建资源分享链接已过期，是否需要重新生成？",
+      "context": "Session 2 第二批 2 条一建资源分享链接已过期，无法转存，需用户重新提供。"
+    },
+    {
+      "id": "open-2026-06-26-5",
+      "question": "微博视频无法命令行抓取（需登录），是否考虑接入 cookie 鉴权或保持手动截图流程？",
+      "context": "Session 1 尝试抓取微博视频链接失败（需登录），让用户改发截图。"
+    }
+  ]
+}

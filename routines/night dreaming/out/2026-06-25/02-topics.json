@@ -1,0 +1,108 @@
+{
+  "topics": [
+    {
+      "id": "clippings-path",
+      "type": "fact",
+      "headline": "飞书图片原样归档到 Clippings 路径",
+      "content": "6 月 25 日再次执行飞书图片原样保存流程，将 Noah Brier 个人 AI 工作流、寄生创业、小红书家居博主副业、鹤岗 3700 元买房、微信读书邀请好友送书、ProductHunt 微型 SaaS 挑战、taste-skill-note 等 7+ 篇图片原文写入 E:\\Desktop\\大灿的知识库\\Clippings。",
+      "confidence": "high",
+      "evidence": "按'原文不总结'规则原样保存到 Clippings"
+    },
+    {
+      "id": "xianyu-paqu-skill",
+      "type": "fact",
+      "headline": "14 天早报原样推送完成",
+      "content": "6 月 25 日完成 06-05 至 06-24 共 14 天早报原样推送，期间遇 429 限流重发，验证按原文不总结规则执行。",
+      "confidence": "high",
+      "evidence": "原样推送 06-05 至 06-24 共 14 天早报"
+    },
+    {
+      "id": "nightly-compress-cron",
+      "type": "fact",
+      "headline": "nightly-compress 定时任务路径修复",
+      "content": "定位 nightly-compress 定时任务路径错误，实际脚本在 routines/night dreaming/nightly-compress.js（带空格目录），删除旧任务 id 4a655237、新建 id 0fc7b351 每天 00:00 跑修复后路径。",
+      "confidence": "high",
+      "evidence": "cron id 0fc7b351 修复路径后每天 00:00 跑"
+    },
+    {
+      "id": "daily-summary-7steps",
+      "type": "methodology",
+      "headline": "daily summary 改写为功能/路径/失败案例导向",
+      "content": "用户指出 daily summary 生成质量差，改造方向是突出功能新增、skill/agent 新建、跑通的路径、上数修改和失败案例，而非无意义章节结构；同步定位 nightly routine Step 6 summary 生成逻辑与 prompt 模板问题。",
+      "confidence": "high",
+      "evidence": "重点该突出功能新增、skill/agent 新建、跑通的路径"
+    },
+    {
+      "id": "xianyu-quark-bridge",
+      "type": "project",
+      "headline": "clean.js 增加 orphan 兜底逻辑修复 AUTO_SECTION 畸形",
+      "content": "dd9305a1/16ab48b3 session 总结丢失根因为 save-session hook 输出 raw daily 时 AUTO_SECTION 畸形（缺 BEGIN 标记），clean.js 完全跳过；重写 fix-missing-begin-markers.js 修复正则（去掉 ### 前缀要求），lib/clean.js 新增 parseOrphanSessions() 兜底抓取未被 AUTO_SECTION 覆盖的 session。",
+      "confidence": "high",
+      "evidence": "save-session hook 输出 raw daily 时 AUTO_SECTION 畸形"
+    },
+    {
+      "id": "xianyu-product-polish",
+      "type": "methodology",
+      "headline": "QuadRemesher 闲鱼文案迭代 3 版到 v4",
+      "content": "xianyu-desc-gen skill 为 Quad Remesher 1.40 插件迭代出 v2 姐妹安利体+显式版本号、v3 俏皮开场/专业中间/教程转赠品钩子、v4 全替'宝子'（闲鱼买家偏男生）；同步更新 SKILL.md 三处规则（标签只允许用户给的真标签、语气分层、钩子原则与赠品话术）。",
+      "confidence": "high",
+      "evidence": "v4 把称呼'姐妹'全部替换为'宝子'"
+    },
+    {
+      "id": "xianyu-image-gen-skill",
+      "type": "project",
+      "headline": "xianyu-imag-gen 切换到纯 MiniMax 全中文方案",
+      "content": "闲鱼主图生成从 AI 出布局 + PIL 叠中文两段式，切换为纯 MiniMax 一条龙全流程全中文渲染；并行出 3 张风格互斥场景：俯拍屏幕特写 / 工作室全景侧脸 / 第一人称手部；SKILL.md 骨架 + 5 篇参考 + 4 个脚本搭好。",
+      "confidence": "high",
+      "evidence": "切回纯 MiniMax 一条龙全中文方案"
+    },
+    {
+      "id": "rss-interest-profile",
+      "type": "fact",
+      "headline": "TrendRadar 新增 baoyu.io RSS 源",
+      "content": "TrendRadar 排查 lixiaolai.com RSS 源失效原因未明，怀疑站点 RSS 不可用或抓取超时；新增 s.baoyu.io/feed.xml 订阅源，id 待确认。",
+      "confidence": "high",
+      "evidence": "新增 s.baoyu.io/feed.xml 订阅源"
+    },
+    {
+      "id": "xianyu-product-rule",
+      "type": "methodology",
+      "headline": "闲鱼图片出单三要点：环境/技巧/细节",
+      "content": "学习闲鱼运营视频'什么样的图片容易出单'，提炼孔师傅三件事——环境（背光柔光、草地万能背景、黑色办公桌拍小件）、技巧（多角度全拍、效果对比图、场景化）、细节（实拍/无水印/白底）。",
+      "confidence": "high",
+      "evidence": "环境/技巧/细节三件事"
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "open-2026-06-25-1",
+      "question": "save-session hook 的 BEGIN 写入逻辑何时修复？",
+      "context": "根因是 save-session hook 输出 raw daily 时 AUTO_SECTION 畸形（缺 BEGIN 标记），导致 clean.js 完全跳过该段；目前 fix-missing-begin-markers.js 是事后修复，未根治"
+    },
+    {
+      "id": "open-2026-06-25-2",
+      "question": "cron id 0fc7b351 7 天过期后如何自动重建？",
+      "context": "nightly-compress 定时任务 cron 7 天后会过期，到期需手动重建，目前无自动续期机制"
+    },
+    {
+      "id": "open-2026-06-25-3",
+      "question": "6 月 18 日黄石 PCB 报道原文是否需要继续找？",
+      "context": "《以\"一板\"兴一城：黄石锻造中部 AI 算力 PCB 第一城》原文未找到精确匹配，仅提供 3 篇同主题替代"
+    },
+    {
+      "id": "open-2026-06-25-4",
+      "question": "闲鱼地域标签是否追加 #深圳 #武汉？",
+      "context": "QuadRemesher 文案先按 #北京 #上海 2 个出，#深圳 #武汉 是否加待用户确认"
+    },
+    {
+      "id": "open-2026-06-25-5",
+      "question": "lixiaolai.com RSS 源失效根因是什么？",
+      "context": "TrendRadar 排查后怀疑站点 RSS 不可用或抓取超时，未给明确结论，需进一步验证"
+    },
+    {
+      "id": "open-2026-06-25-6",
+      "question": "xianyu-imag-gen 3 张底图中文乱码如何解决？",
+      "context": "3 张图中文全部渲染成乱码（含'解百忧专用图请勿盗图'水印），需重出；中间遭遇一次 MiniMax 500 敏感图错误"
+    }
+  ]
+}
