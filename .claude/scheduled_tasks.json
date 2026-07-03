@@ -1,11 +1,11 @@
 {
   "tasks": [
     {
-      "id": "0fc7b351",
+      "id": "bc77de22",
       "cron": "0 0 * * *",
       "prompt": "cd \"E:/Desktop/me-os/routines/night dreaming\" && node nightly-compress.js",
-      "createdAt": 1781712034696,
-      "lastFiredAt": 1782145800109,
+      "createdAt": 1782662422140,
+      "lastFiredAt": 1783009800673,
       "recurring": true
     }
   ]
